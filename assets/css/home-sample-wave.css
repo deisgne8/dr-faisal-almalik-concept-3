@@ -1,0 +1,18 @@
+/* Animated gold waveform behind the homepage sample phone. */
+#sample .sample-device-column{isolation:isolate}
+#sample .sample-device-column::before{content:'';position:absolute;inset:-5% -15%;z-index:0;pointer-events:none;background-image:linear-gradient(#8091bd14 1px,transparent 1px),linear-gradient(90deg,#8091bd14 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at center,#000 12%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at center,#000 12%,transparent 75%)}
+#sample .sample-rings{z-index:0;pointer-events:none;border-color:#91a3d133;box-shadow:inset 0 0 0 50px transparent,inset 0 0 0 51px #a2b1d52e,inset 0 0 0 100px transparent,inset 0 0 0 101px #a2b1d51c}
+#sample .sample-wave{position:absolute;left:50%;right:auto;top:287px;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:3px;width:clamp(360px,42vw,660px);height:110px;transform:translate(-50%,-50%);background:none;opacity:1;pointer-events:none;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+#sample .sample-wave i{display:block;flex:1 1 0;min-width:1px;max-width:4px;height:var(--wave-height);border-radius:8px;background:#d5ad63;transform-origin:center;animation:home-sample-wave var(--wave-duration) ease-in-out var(--wave-delay) infinite;animation-play-state:paused;will-change:transform}
+#sample .sample-device-column.wave-visible .sample-wave i{animation-play-state:running}
+#sample .sample-phone,#sample .sample-handle,#sample .sample-tiktok{z-index:2}
+@keyframes home-sample-wave{0%,100%{transform:scaleY(.42)}30%{transform:scaleY(1)}65%{transform:scaleY(.58)}82%{transform:scaleY(.8)}}
+@media(max-width:760px){#sample .sample-wave{width:calc(100vw - 36px);max-width:540px}#sample .sample-wave i{max-width:3px}}
+@media(max-width:600px){#sample .sample-wave{top:min(287px,82.15vw)}#sample .sample-device-column::before{background-size:48px 48px}}
+@media(prefers-reduced-motion:reduce){#sample .sample-wave i{animation:none;will-change:auto;transform:none}}
+/* Fine concentric outlines, rather than filled rings. */
+#sample .sample-rings{border:0;box-shadow:none;background:radial-gradient(closest-side,transparent 0 64.2%,#a2b1d52e 64.4%,transparent 64.8%,transparent 81%,#a2b1d533 81.2%,transparent 81.6%,transparent 99.5%,#91a3d133 99.7%,transparent 100%)}
+/* Match the reference's rings around the center of the phone. */
+#sample .sample-rings{left:50%;top:287px;width:min(682px,calc(100vw - 20px));transform:translate(-50%,-50%);background:radial-gradient(closest-side,transparent 0 71.55%,#a2b1d530 71.8%,transparent 72.05%,transparent 85.05%,#a2b1d54d 85.3%,transparent 85.55%,transparent 99.55%,#91a3d166 99.75%,transparent 100%)}
+@media(max-width:760px){#sample .sample-rings{width:min(514px,calc(100vw - 20px));background:radial-gradient(closest-side,transparent 0 71.7%,#a2b1d530 72%,transparent 72.3%,transparent 85.4%,#a2b1d54d 85.7%,transparent 86%,transparent 99.4%,#91a3d166 99.7%,transparent 100%)}}
+@media(max-width:600px){#sample .sample-rings{top:min(287px,82.15vw)}}

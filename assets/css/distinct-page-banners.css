@@ -1,0 +1,39 @@
+/* Assign available, previously unused photographs to individual page banners. */
+main#content .page#archive { --banner-photo: url('../channel-7567482.jpg'); }
+main#content .page#analysis { --banner-photo: url('../channel-7567427.jpg'); }
+main#content .page#admin-pricing { --banner-photo: url('../channel-7567234.jpg'); }
+main#content .page#admin-content { --banner-photo: url('../consultation-8837247.jpg'); }
+main#content .page#admin-review { --banner-photo: url('../consultation-7693723.jpg'); }
+main#content .page#register { --banner-photo: url('../consultation-7793745.jpg'); }
+main#content .page#kyc { --banner-photo: url('../consultation-5816285.jpg'); }
+main#content .page#voice-workflow { --banner-photo: url('../stock-analysis-listening-hq-faisal.png'); }
+main#content .page#admin-portability { --banner-photo: url('../founder-professional-portrait.png'); }
+main#content .page#admin-portability::before { background-position: center, center 28%!important; }
+main#content .page#admin-feedback { --banner-photo: url('../dr-faisal-portrait.png'); }
+main#content .page#admin-feedback::before { background-position: center, center 25%!important; }
+main#content .page#admin-questions { --banner-photo: url('../founder-updated-portrait.png'); }
+main#content .page#admin-questions::before { background-position: center, center 25%!important; }
+/* Separate the remaining default chart banners using supplied project imagery. */
+main#content .page#survey-confirmation { --banner-photo: url('../dashboard-podcast-01-saudi-grain.png'); }
+main#content .page#invoice { --banner-photo: url('../channel-12899112.jpg'); }
+main#content .page#contact-confirmation { --banner-photo: url('../founder-cream-pants.png'); }
+main#content .page#terms { --banner-photo: url('../hero-brand-background.png'); }
+main#content .page#privacy { --banner-photo: url('../cta-globe-background.png'); }
+main#content .page#risk { --banner-photo: url('../images/stock/market-risk.jpg'); }
+main#content .page#cancel-renewal { --banner-photo: url('../about-card.png'); }
+main#content .page#nonrenewal-survey { --banner-photo: url('../dashboard-podcast-02-saudi-grain.png'); }
+main#content .page#contact-confirmation::before { background-position: center, center 25%!important; }
+/* Individual stock photographs for the subscriber clarification and upgrade views. */
+main#content .page#clarifications { --banner-photo: url('../images/stock/clarifications-discussion.jpg'); }
+main#content .page#upgrade-payment { --banner-photo: url('../images/stock/addition-payment-review.jpg'); }
+main#content .page#upgrade-confirmation { --banner-photo: url('../images/stock/addition-confirmation.jpg'); }
+/* Distinct stock photographs for payment, subscriber and contact views. */
+main#content .page#payment-confirmation { --banner-photo: url('../images/stock/payment-confirmation.jpg'); }
+main#content .page#payment-failed { --banner-photo: url('../images/stock/payment-failed.jpg'); }
+main#content .page#kyc-document { --banner-photo: url('../images/stock/signed-document-review.jpg'); }
+main#content .page#dashboard { --banner-photo: url('../images/stock/subscriber-dashboard.jpg'); }
+main#content .page#questions { --banner-photo: url('../images/stock/subscriber-questions.jpg'); }
+main#content .page#payment { --banner-photo: url('../images/stock/subscription-payment.jpg'); }
+main#content .page#status { --banner-photo: url('../images/stock/application-status.jpg'); }
+main#content .page#contact { --banner-photo: url('../images/stock/contact-discussion.jpg'); }
+main#content .page#sample { --banner-photo: url('../images/stock/sample-analysis.jpg'); }

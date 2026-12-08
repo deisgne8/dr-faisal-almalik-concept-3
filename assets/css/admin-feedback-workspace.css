@@ -1,0 +1,28 @@
+/* Image-led feedback dashboard with live demo results. */
+main#content .page#admin-feedback > .feedback-workspace { max-width:none; padding:clamp(20px,3vw,36px); border:1px solid #e1e8ec; border-radius:22px; background:#fff; box-shadow:0 24px 70px rgba(16,43,70,.09); }
+main#content .page#admin-feedback > .feedback-workspace::before { display:none; }
+main#content .page#admin-feedback .feedback-intro { min-height:220px; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding:clamp(28px,3vw,44px); border-radius:15px; background:linear-gradient(90deg,rgba(7,25,46,.96),rgba(7,25,46,.76) 60%,rgba(7,25,46,.38)),url('../next-step-meeting.png') center/cover; color:#fff; }
+main#content .page#admin-feedback .feedback-intro .feedback-kicker { display:inline-block; margin:0 0 16px; padding:7px 12px; border-inline-start:3px solid #d5ad63; border-radius:0 5px 5px 0; background:rgba(213,173,99,.15); color:#f0d39d; font:700 .7rem/1.35 Montserrat,system-ui,sans-serif; letter-spacing:.07em; }
+main#content .page#admin-feedback .feedback-intro h2 { margin:0 0 14px; color:#fff; font:700 clamp(1.75rem,2.8vw,2.6rem)/1.15 Montserrat,system-ui,sans-serif!important; letter-spacing:-.035em; }
+main#content .page#admin-feedback .feedback-intro > p:not(.feedback-kicker) { max-width:570px; margin:0; color:#edf2f5; font:400 .95rem/1.65 Montserrat,system-ui,sans-serif; }
+main#content .page#admin-feedback .feedback-results { padding:clamp(26px,3vw,40px) 6px 4px; }
+main#content .page#admin-feedback .feedback-heading { display:flex; align-items:end; justify-content:space-between; flex-wrap:wrap; gap:8px 18px; }
+main#content .page#admin-feedback .feedback-heading h3 { margin:0; color:#102b46; font:700 clamp(1.25rem,1.8vw,1.65rem)/1.25 Montserrat,system-ui,sans-serif!important; }
+main#content .page#admin-feedback .feedback-heading p { margin:0; color:#60788b; font-size:.85rem; line-height:1.5; }
+main#content .page#admin-feedback #feedback-stats { max-width:none; gap:12px; margin:22px 0 28px; }
+main#content .page#admin-feedback #feedback-stats>p { display:flex; align-items:center; min-height:54px; padding:14px 18px; border:1px solid #ead9b8; border-inline-start:3px solid #d5ad63; border-radius:0 10px 10px 0; background:#faf5eb; color:#66512e; font-size:.87rem; font-weight:700; }
+main#content .page#admin-feedback #feedback-stats>.wf-stat { display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:76px; padding:18px 20px; border:1px solid #dfe7eb; border-radius:12px; background:#f8fafb; color:#40566b; font-size:.9rem; line-height:1.5; }
+main#content .page#admin-feedback #feedback-stats>.wf-stat strong { flex:none; padding:7px 11px; border:1px solid #e8d8bb; border-radius:999px; background:#fff; color:#102b46; font-size:.8rem; }
+main#content .page#admin-feedback #feedback-stats>.wf-row { grid-column:1/-1; padding:18px 20px; border:1px solid #dfe7eb; border-radius:12px; background:#f8fafb; color:#40566b; overflow-wrap:anywhere; }
+main#content .page#admin-feedback .feedback-results>a { display:inline-flex; align-items:center; gap:12px; }
+@media(max-width:680px) { main#content .page#admin-feedback > .feedback-workspace { padding:14px; } main#content .page#admin-feedback .feedback-intro { min-height:200px; padding:26px 22px; } main#content .page#admin-feedback .feedback-results { padding:26px 8px 8px; } main#content .page#admin-feedback #feedback-stats { grid-template-columns:1fr; } }
+
+/* Response breakdown */
+main#content .page#admin-feedback #feedback-stats{gap:14px;margin-top:26px}
+main#content .page#admin-feedback #feedback-stats>p{max-width:none;margin:0 0 4px;padding:18px 20px;background:#faf5eb;color:#66512e}
+main#content .page#admin-feedback #feedback-stats>.wf-stat{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;min-height:112px;padding:22px;border:1px solid #dce5ea;border-radius:16px;background:#fff;box-shadow:0 8px 24px rgba(16,43,70,.035)}
+main#content .page#admin-feedback #feedback-stats>.wf-stat>span{color:#102b46;font:700 .92rem/1.45 Montserrat,system-ui,sans-serif;overflow-wrap:anywhere}
+main#content .page#admin-feedback #feedback-stats>.wf-stat strong{padding:7px 11px;border:0;border-radius:999px;background:#f5ead5;color:#765923;font-size:.73rem;white-space:nowrap}
+main#content .page#admin-feedback #feedback-stats .feedback-bar{grid-column:1/-1;height:5px;overflow:hidden;border-radius:999px;background:#e8edf0}
+main#content .page#admin-feedback #feedback-stats .feedback-bar span{display:block;height:100%;border-radius:inherit;background:#d5ad63}
+@media(max-width:680px){main#content .page#admin-feedback #feedback-stats>.wf-stat{min-height:0;padding:20px}main#content .page#admin-feedback #feedback-stats>.wf-stat strong{white-space:normal;text-align:center}}

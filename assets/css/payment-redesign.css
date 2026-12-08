@@ -1,0 +1,34 @@
+/* Payment demonstration: branded selection and clear implementation note. */
+.page#payment:target{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(290px,.7fr);column-gap:clamp(22px,3vw,40px);align-items:start}
+.page#payment>.eyebrow{grid-column:1/-1;grid-row:1;justify-self:start}
+.page#payment>h1{grid-column:1/-1;grid-row:2}
+.page#payment>.breadcrumbs{grid-column:1/-1;grid-row:3}
+.page#payment>p:not(.eyebrow){grid-column:1/-1;grid-row:4;max-width:760px;margin:0 0 34px;color:#40566b;font-size:1.05rem;line-height:1.65}
+.page#payment>.notice{grid-column:2;grid-row:5;min-width:0;max-width:none;margin:0;padding:clamp(28px,3vw,40px);border:1px solid #d5ad634d;border-radius:24px;background:radial-gradient(ellipse at 88% 0%,#d5ad632b,transparent 55%),#102b46;color:#fff;box-shadow:0 20px 50px #102b4621;font-size:.98rem;line-height:1.75}
+.page#payment>.notice::before{content:'';display:block;width:42px;height:4px;margin-bottom:24px;border-radius:4px;background:#d5ad63}
+.page#payment .payment-methods{grid-column:1;grid-row:5;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;min-width:0;max-width:none;margin:0;padding:clamp(28px,4vw,48px);border:1px solid #dfe7ea;border-radius:24px;background:#fff;box-shadow:0 16px 44px #102b460d}
+.page#payment .payment-methods legend{max-width:100%;padding:0 8px;color:#102b46;font:700 clamp(1.7rem,2.5vw,2.2rem)/1.2 Montserrat,system-ui,sans-serif!important;letter-spacing:-.035em}
+.page#payment .payment-methods label{display:flex;align-items:center;gap:12px;min-width:0;min-height:96px;margin:8px 0 0;padding:18px;border:1px solid #d5e0e5;border-radius:16px;background:#f9fbfc;color:#102b46;font-size:.95rem;font-weight:700;line-height:1.4;cursor:pointer;transition:border-color .2s,background .2s,box-shadow .2s}
+.page#payment .payment-methods label:hover{border-color:#d5ad63;background:#fff;box-shadow:0 10px 25px #102b460d}
+.page#payment .payment-methods label:has(input:checked){border-color:#102b46;background:#f5ead5;box-shadow:inset 0 0 0 1px #102b46}
+.page#payment .payment-methods label:focus-within{outline:3px solid #d5ad63;outline-offset:3px}
+.page#payment .payment-methods input[type=radio]{flex:none;width:20px;height:20px;margin:0;accent-color:#102b46}
+.page#payment .payment-methods>p{grid-column:1/-1;margin:10px 0 0;padding:18px 20px;border-left:3px solid #d5ad63;border-radius:10px;background:#f5ead5;color:#40566b;font-size:.9rem;line-height:1.65}
+.page#payment .payment-demo-actions{grid-column:1;grid-row:6;display:flex;align-items:center;gap:16px 24px;margin:24px 0 0}
+.page#payment .payment-demo-actions .button{min-height:52px;margin:0}
+.page#payment .payment-demo-actions .text-link{color:#102b46;border-color:#d5ad63;font-weight:700}
+@media(max-width:900px){.page#payment:target{grid-template-columns:minmax(0,1fr) minmax(250px,.7fr)}.page#payment .payment-methods{grid-template-columns:1fr}.page#payment .payment-methods label{min-height:72px}}
+@media(max-width:680px){.page#payment:target{grid-template-columns:1fr}.page#payment>p:not(.eyebrow){grid-column:1;grid-row:4;margin-bottom:28px}.page#payment>.notice{grid-column:1;grid-row:5;padding:26px}.page#payment .payment-methods{grid-column:1;grid-row:6;grid-template-columns:1fr;margin-top:22px;padding:24px 20px}.page#payment .payment-demo-actions{grid-column:1;grid-row:7;align-items:stretch;flex-direction:column;margin-top:22px}.page#payment .payment-demo-actions .button{width:100%}.page#payment .payment-demo-actions .text-link{align-self:flex-start}}
+
+/* Payment preview card */
+main#content .page#payment>.notice{padding:clamp(28px,3vw,40px);border-radius:20px;background:linear-gradient(0deg,rgba(7,25,46,.96),rgba(16,43,70,.82)),url('../next-step-meeting.png') center/cover}
+main#content .page#payment>.notice::before{display:none}
+main#content .page#payment .payment-notice-label{display:inline-block;margin:0 0 20px;padding:8px 13px;border-left:3px solid #d5ad63;border-radius:0 5px 5px 0;background:#ffffff1c;color:#e1b76c;font:700 .72rem/1.3 Montserrat,system-ui,sans-serif;letter-spacing:.04em}
+main#content .page#payment .notice h2{margin:0 0 16px;color:#fff;font:700 clamp(1.55rem,2.1vw,2.1rem)/1.15 Montserrat,system-ui,sans-serif;letter-spacing:-.035em}
+main#content .page#payment .notice p{margin:0;color:#fff;font-size:.95rem;line-height:1.7}
+main#content .page#payment .notice .payment-notice-note{margin-top:20px;padding-top:18px;border-top:1px solid #ffffff42;color:#dce6ed;font-size:.83rem;line-height:1.6}
+
+/* Secondary payment action */
+main#content .page#payment .payment-demo-actions .text-link{display:inline-flex;align-items:center;justify-content:center;min-height:52px;margin:0;padding:11px 24px;border:1px solid #102b46;border-radius:999px;background:transparent;color:#102b46;text-decoration:none;cursor:pointer;transition:background-color .2s,color .2s}
+main#content .page#payment .payment-demo-actions .text-link:hover{background:#102b46;color:#fff}
+@media(max-width:680px){main#content .page#payment .payment-demo-actions .text-link{align-self:stretch;width:100%}}

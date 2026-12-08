@@ -1,0 +1,36 @@
+/* Invoice details: clear demonstration document and supporting notice. */
+main#content .page#invoice>.wf-card{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(260px,.75fr);grid-template-rows:auto auto auto 1fr;column-gap:clamp(30px,4vw,60px);align-items:start;max-width:none;margin:0;padding:clamp(28px,4vw,52px);overflow:hidden;border:1px solid #dfe7eb;border-radius:24px;background:#fff;box-shadow:0 18px 50px #102b460e}
+main#content .page#invoice>.wf-card>h2{grid-column:1;grid-row:1;margin:0 0 24px;color:#102b46;font:700 clamp(1.9rem,3vw,2.8rem)/1.15 Montserrat,system-ui,sans-serif!important;letter-spacing:-.035em}
+main#content .page#invoice>.wf-card>.wf-note{grid-column:2;grid-row:1 / span 4;align-self:stretch;display:flex;align-items:flex-end;min-height:350px;margin:0;padding:clamp(26px,3vw,38px);border:1px solid #d5ad634d;border-radius:18px;background:linear-gradient(0deg,rgba(7,25,46,.98),rgba(16,43,70,.78) 58%,rgba(16,43,70,.38)),url('../next-step-meeting.png') center/cover;color:#fff;font:700 clamp(1.15rem,1.7vw,1.4rem)/1.5 Montserrat,system-ui,sans-serif}
+main#content .page#invoice #demo-invoice-details{grid-column:1;grid-row:2;min-width:0;overflow:hidden;border:1px solid #dfe7eb;border-radius:16px;background:#f9fbfc}
+main#content .page#invoice #demo-invoice-details>.wf-stat{display:grid;grid-template-columns:minmax(130px,.8fr) minmax(0,1.2fr);gap:18px;margin:0;padding:16px 20px;border:0;border-top:1px solid #e2e9ed;color:#40566b;font:400 .9rem/1.5 Montserrat,system-ui,sans-serif}
+main#content .page#invoice #demo-invoice-details>.wf-stat:first-child{border-top:0}
+main#content .page#invoice #demo-invoice-details>.wf-stat span{color:#60778a}
+main#content .page#invoice #demo-invoice-details>.wf-stat strong{color:#102b46;font-weight:700;text-align:right;overflow-wrap:anywhere}
+main#content .page#invoice #demo-invoice-details>.wf-stat:last-child{background:#f5ead5}
+main#content .page#invoice #demo-invoice-details>p{margin:0;padding:26px 24px 0;color:#40566b;font:500 .96rem/1.65 Montserrat,system-ui,sans-serif}
+main#content .page#invoice #demo-invoice-details>a{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;margin:20px 24px 26px;padding:12px 20px;border:1px solid #d5ad63;border-radius:999px;background:#d5ad63;color:#102b46;font:700 .92rem/1.3 Montserrat,system-ui,sans-serif;text-decoration:none;transition:transform .25s,background .25s}
+main#content .page#invoice #demo-invoice-details>a:hover{transform:translateY(-2px);background:#e5c889;color:#102b46}
+main#content .page#invoice>.wf-card>p:not(.wf-note){grid-column:1;grid-row:3;max-width:650px;margin:20px 0 0;color:#60778a;font:400 .88rem/1.6 Montserrat,system-ui,sans-serif}
+main#content .page#invoice>.wf-card>a.text-link{grid-column:1;grid-row:4;justify-self:start;min-height:44px;margin:18px 0 0;color:#102b46;border-color:#d5ad63;font-weight:700}
+main#content .page#invoice :is(.wf-card>a,#demo-invoice-details>a):focus-visible{outline:3px solid #b07818;outline-offset:4px}
+@media(max-width:900px){main#content .page#invoice>.wf-card{grid-template-columns:minmax(0,1fr) minmax(220px,.62fr);column-gap:24px}}
+@media(max-width:680px){main#content .page#invoice>.wf-card{grid-template-columns:1fr;grid-template-rows:auto auto auto auto auto;gap:0;padding:26px 22px}main#content .page#invoice>.wf-card>h2{grid-column:1;grid-row:1;margin-bottom:20px}main#content .page#invoice>.wf-card>.wf-note{grid-column:1;grid-row:2;min-height:160px;margin:0 0 22px;padding:24px;background:linear-gradient(90deg,rgba(7,25,46,.96),rgba(16,43,70,.7)),url('../next-step-meeting.png') center/cover}main#content .page#invoice #demo-invoice-details{grid-column:1;grid-row:3}main#content .page#invoice>.wf-card>p:not(.wf-note){grid-column:1;grid-row:4}main#content .page#invoice>.wf-card>a.text-link{grid-column:1;grid-row:5}main#content .page#invoice #demo-invoice-details>.wf-stat{grid-template-columns:1fr;gap:5px}main#content .page#invoice #demo-invoice-details>.wf-stat strong{text-align:left}}
+@media(prefers-reduced-motion:reduce){main#content .page#invoice #demo-invoice-details>a{transition:none}main#content .page#invoice #demo-invoice-details>a:hover{transform:none}}
+
+/* Invoice workspace */
+main#content .page#invoice>.wf-card{grid-template-columns:minmax(0,1.25fr) minmax(280px,.65fr);column-gap:clamp(26px,4vw,54px);padding:clamp(28px,4vw,52px);border-radius:20px;background:linear-gradient(135deg,#fff 65%,#faf7f0)}
+main#content .page#invoice>.wf-card>h2{margin-bottom:26px}
+main#content .page#invoice>.wf-card>h2::before{content:'BILLING DETAILS';display:table;margin:0 0 22px;padding:8px 14px;border-left:3px solid #d5ad63;border-radius:0 5px 5px 0;background:#f5ead5;color:#102b46;font:700 .72rem/1.3 Montserrat,system-ui,sans-serif;letter-spacing:.04em}
+main#content .page#invoice>.wf-card>.wf-note{position:relative;display:flex;align-items:flex-end;min-height:300px;padding:clamp(28px,3vw,40px);border:1px solid #d5ad634d;border-radius:18px;background:linear-gradient(0deg,rgba(7,25,46,.97),rgba(16,43,70,.75) 58%,rgba(16,43,70,.38)),url('../next-step-meeting.png') center/cover;color:#fff;font:600 clamp(1rem,1.4vw,1.2rem)/1.6 Montserrat,system-ui,sans-serif}
+main#content .page#invoice #demo-invoice-details{border:1px solid #dce5ea;border-radius:14px;background:#f7f9fa}
+main#content .page#invoice #demo-invoice-details>.wf-stat{padding:17px 22px;border-color:#e3e9ed}
+main#content .page#invoice #demo-invoice-details>.wf-stat:last-child{background:transparent}
+main#content .page#invoice #demo-invoice-details>.wf-stat:nth-last-child(2){background:#f8eedc}
+main#content .page#invoice #demo-invoice-details>.wf-stat:nth-last-child(2) strong{font-size:1.05rem}
+main#content .page#invoice #demo-invoice-details>p{max-width:500px;padding:28px 26px 0}
+main#content .page#invoice #demo-invoice-details>a{margin:20px 26px 28px}
+main#content .page#invoice>.wf-card>a.text-link{display:inline-flex;align-items:center;justify-content:center;min-height:48px;margin-top:24px;padding:11px 23px;border:1px solid #102b46;border-radius:999px;color:#102b46;text-decoration:none;transition:background-color .2s,color .2s}
+main#content .page#invoice>.wf-card>a.text-link:hover{background:#102b46;color:#fff}
+@media(max-width:900px){main#content .page#invoice>.wf-card{grid-template-columns:minmax(0,1fr) minmax(220px,.65fr);column-gap:24px}}
+@media(max-width:680px){main#content .page#invoice>.wf-card{grid-template-columns:1fr;padding:26px 22px}main#content .page#invoice>.wf-card>.wf-note{min-height:180px}main#content .page#invoice>.wf-card>a.text-link{justify-self:stretch;text-align:center}}

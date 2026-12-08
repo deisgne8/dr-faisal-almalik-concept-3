@@ -1,0 +1,38 @@
+/* Channel selector and content, aligned with the updated homepage. */
+main#content .page#channel .channel-identity{gap:10px;margin-bottom:20px;color:#526579;font-size:.92rem}
+main#content .page#channel .channel-identity strong{color:#102b46}
+main#content .page#channel .channel-example-note{border-color:#d5ad63}
+main#content .page#channel>.channel-nav{gap:12px;margin-bottom:clamp(28px,4vw,46px)}
+main#content .page#channel .channel-nav-label{margin-bottom:8px;color:#87652d;font-size:.72rem;font-weight:700;letter-spacing:.09em}
+main#content .page#channel .channel-nav a{min-height:88px;padding:20px;border:1px solid #d7e0e6;border-radius:16px;background:#fff;color:#102b46;box-shadow:0 10px 28px #102b4609}
+main#content .page#channel .channel-nav a:hover{border-color:#d5ad63;box-shadow:0 12px 30px #102b4614}
+main#content .page#channel .channel-nav a[aria-current="true"],main#content .page#channel .channel-nav a[aria-selected="true"]{border-color:#d5ad63;background:#102b46;color:#fff}
+main#content .page#channel .channel-nav a[aria-current="true"]::after,main#content .page#channel .channel-nav a[aria-selected="true"]::after{color:#d5ad63}
+main#content .page#channel .channel-overview{min-height:400px;border:1px solid #d5ad633d;background:#102b46}
+main#content .page#channel .channel-overview::before{inset:0;background:linear-gradient(90deg,rgba(16,43,70,.98),rgba(16,43,70,.9) 48%,rgba(16,43,70,.58)),url('../market-insights-studio.png') center/cover}
+main#content .page#channel .channel-overview-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+main#content .page#channel .channel-overview-copy .channel-kicker{padding:9px 14px;border:0;border-inline-start:3px solid #d5ad63;border-radius:0 6px 6px 0;background:#d5ad631f;color:#d5ad63}
+main#content .page#channel .channel-selected{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px;color:#f1f4f6;font-size:.9rem;line-height:1.5}
+main#content .page#channel .channel-selected strong{color:#d5ad63;font-weight:700}
+main#content .page#channel .channel-access{border:1px solid #d5ad6366;border-radius:18px;background:rgba(7,25,46,.84);color:#fff;box-shadow:0 18px 42px #0003}
+main#content .page#channel .channel-access .channel-kicker{color:#d5ad63}
+main#content .page#channel .channel-access h3{color:#fff}
+main#content .page#channel .channel-access .notice{padding:18px 0 0;border:0;border-top:1px solid #d5ad6355;border-radius:0;background:transparent;color:#e6edf2}
+main#content .page#channel .channel-access .notice a{display:flex;width:fit-content;max-width:100%;align-items:center;gap:10px;min-height:44px;margin:16px 0 0;padding:11px 18px;border:1px solid #d5ad63;border-radius:999px;background:#d5ad63;color:#102b46;font-weight:700;text-decoration:none}
+main#content .page#channel .channel-access .notice a::after{content:'→';font-size:1.1em}
+main#content .page#channel .channel-access .notice a:hover{background:#e5c889;border-color:#e5c889}
+main#content .page#channel .channel-section-heading .channel-kicker{display:inline-flex;margin:0 0 8px;padding:8px 13px;border-inline-start:3px solid #d5ad63;border-radius:0 6px 6px 0;background:#f5ead5;color:#84632f}
+main#content .page#channel .channel-section-heading > a.text-link{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:13px 24px;border:1px solid #102b46;border-radius:999px;background:transparent;color:#102b46;font:700 .95rem/1 Montserrat,system-ui,sans-serif;letter-spacing:-.01em;text-decoration:none;transition:background .3s,border-color .3s,transform .3s}
+main#content .page#channel .channel-section-heading > a.text-link:hover{background:#f5ead5;border-color:#d5ad63;color:#102b46}
+main#content .page#channel .channel-section-heading > a.text-link:focus-visible{outline:3px solid #b07818;outline-offset:3px}
+main#content .page#channel .channel-feature{min-height:420px;border:1px solid #dfe7eb;border-radius:24px;background:#fff;box-shadow:0 18px 50px #102b460e}
+main#content .page#channel .channel-feature-visual{min-height:420px;background-image:linear-gradient(140deg,rgba(16,43,70,.08),rgba(16,43,70,.3)),url('../stock-perspectives-podcast-hq-faisal.png')}
+main#content .page#channel .channel-feature-copy{padding:clamp(30px,4vw,60px);background:#fff}
+main#content .page#channel .channel-feature-copy .tag{padding:8px 13px;border:0;border-inline-start:3px solid #d5ad63;border-radius:0 6px 6px 0;background:#f5ead5;color:#795c2e}
+main#content .page#channel .channel-feature-copy h3{margin:20px 0 16px;color:#102b46}
+main#content .page#channel .channel-feature-copy .text-link{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;margin-top:20px;padding:13px 24px;border:1px solid #d5ad63;border-radius:999px;background:#d5ad63;color:#102b46;font-weight:700;text-decoration:none;transition:transform .3s,background .3s}
+main#content .page#channel .channel-feature-copy .text-link:hover{transform:translateY(-2px);background:#e5c889;color:#102b46}
+main#content .page#channel :is(.channel-nav a,.channel-access a,.channel-feature-copy a):focus-visible{outline:3px solid #b07818;outline-offset:3px}
+@media(max-width:900px){main#content .page#channel .channel-nav a{min-height:72px}}
+@media(max-width:680px){main#content .page#channel .channel-nav a{min-height:64px;padding:14px}main#content .page#channel .channel-overview{min-height:0}main#content .page#channel .channel-overview-copy{padding:32px 24px 8px}main#content .page#channel .channel-access{margin:18px 20px 24px}main#content .page#channel .channel-feature{min-height:0}main#content .page#channel .channel-feature-visual{min-height:240px}main#content .page#channel .channel-feature-copy{padding:28px 24px 34px}}
+@media(prefers-reduced-motion:reduce){main#content .page#channel :is(.channel-nav a,.channel-feature-copy .text-link){transition:none}main#content .page#channel :is(.channel-nav a,.channel-feature-copy .text-link):hover{transform:none}}

@@ -1,0 +1,31 @@
+/* Sign-in: branded form and account-creation panel. */
+main#content .page#signin:target{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(280px,.95fr);column-gap:clamp(24px,3.2vw,48px);align-items:start}
+main#content .page#signin>.eyebrow{grid-column:1/-1;grid-row:1;justify-self:start}
+main#content .page#signin>h1{grid-column:1/-1;grid-row:2}
+main#content .page#signin>.breadcrumbs{grid-column:1/-1;grid-row:3}
+main#content .page#signin>p:not(.eyebrow):not(.notice){grid-column:1/-1;grid-row:4;max-width:760px;margin:0 0 28px;color:#40566b;font:400 1.05rem/1.7 Montserrat,system-ui,sans-serif}
+main#content .page#signin>.notice{grid-column:1;grid-row:5;max-width:none;margin:0 0 18px;padding:18px 22px;border:0;border-inline-start:3px solid #d5ad63;border-radius:12px;background:#f5ead5;color:#30475c;font:500 .92rem/1.65 Montserrat,system-ui,sans-serif}
+main#content .page#signin>form.fields.demo{grid-column:1;grid-row:6;display:grid;gap:0;max-width:none;width:100%;margin:0;padding:clamp(28px,4vw,52px);border:1px solid #dfe7eb;border-radius:24px;background:#fff;box-shadow:0 18px 50px #102b460d}
+main#content .page#signin>form.fields.demo::before{content:'Sign in to your account.';display:block;margin:0 0 12px;color:#102b46;font:700 clamp(1.8rem,2.6vw,2.5rem)/1.15 Montserrat,system-ui,sans-serif;letter-spacing:-.035em}
+main#content .page#signin>form.fields.demo label{margin:22px 0 9px;color:#102b46;font:700 .87rem/1.4 Montserrat,system-ui,sans-serif;letter-spacing:0;text-transform:none}
+main#content .page#signin>form.fields.demo input{width:100%;min-height:56px;padding:14px 16px;border:1px solid #bdcbd4;border-radius:12px;background:#fff;color:#102b46;font:400 1rem Montserrat,system-ui,sans-serif}
+main#content .page#signin>form.fields.demo input:focus-visible{outline:3px solid #d5ad63;outline-offset:3px}
+main#content .page#signin>form.fields.demo .button{justify-self:start;margin:28px 0 0;min-height:52px}
+main#content .page#signin>.signin-register{grid-column:2;grid-row:5 / span 2;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:20px;position:relative;overflow:hidden;width:100%;max-width:none;min-height:100%;margin:0;padding:clamp(30px,4vw,52px);border:1px solid #d5ad6350;border-radius:24px;background:linear-gradient(0deg,rgba(7,25,46,.97),rgba(16,43,70,.78) 60%,rgba(16,43,70,.35)),url('../next-step-meeting.png') center/cover;box-shadow:0 18px 50px #102b461b}
+main#content .page#signin>.signin-register strong{display:block;margin:0;color:#fff;font:700 clamp(1.8rem,2.8vw,2.7rem)/1.16 Montserrat,system-ui,sans-serif;letter-spacing:-.035em}
+main#content .page#signin>.signin-register p{max-width:420px;margin:16px 0 0;color:#e7eef3;font:400 .97rem/1.7 Montserrat,system-ui,sans-serif}
+main#content .page#signin>.signin-register .text-link{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:13px 24px;border:1px solid #d5ad63;border-radius:999px;background:#d5ad63;color:#102b46;font:700 .95rem/1.2 Montserrat,system-ui,sans-serif;text-decoration:none;transition:transform .3s,background .3s}
+main#content .page#signin>.signin-register .text-link:hover{transform:translateY(-2px);background:#e5c889;color:#102b46}
+main#content .page#signin>.signin-register .text-link:focus-visible{outline:3px solid #fff;outline-offset:4px}
+@media(max-width:800px){main#content .page#signin:target{grid-template-columns:1fr}main#content .page#signin>.notice{grid-column:1;grid-row:5}main#content .page#signin>form.fields.demo{grid-column:1;grid-row:6}main#content .page#signin>.signin-register{grid-column:1;grid-row:7;min-height:270px;margin:20px 0 0}}
+@media(max-width:680px){main#content .page#signin>form.fields.demo{padding:26px 22px}main#content .page#signin>form.fields.demo .button{width:100%;justify-self:stretch}main#content .page#signin>.signin-register{min-height:250px;padding:28px 24px}main#content .page#signin>p:not(.eyebrow):not(.notice){font-size:1rem}}
+@media(prefers-reduced-motion:reduce){main#content .page#signin>.signin-register .text-link{transition:none}main#content .page#signin>.signin-register .text-link:hover{transform:none}}
+
+/* Sign-in banner uses an existing market-analysis image. */
+main#content .page#signin { --banner-photo: url('../faq-analysis.jpg'); }
+
+/* Keep the preview notice inside the form instead of a separate card. */
+main#content .page#signin > form.fields.demo { grid-row: 5; }
+main#content .page#signin > .signin-register { grid-row: 5; }
+main#content .page#signin .signin-preview-note { margin: 0; color: #526a7d; font-size: .84rem; line-height: 1.5; }
+@media (max-width:800px) { main#content .page#signin > form.fields.demo { grid-row: 5; } main#content .page#signin > .signin-register { grid-row: 6; } }

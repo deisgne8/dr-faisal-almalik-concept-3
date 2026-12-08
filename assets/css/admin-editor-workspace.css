@@ -1,0 +1,17 @@
+/* Content editor workspace, aligned with the admin and subscriber dashboards. */
+main#content .page#admin-content .editor-workspace { overflow:hidden; margin-top:34px; border:1px solid #e1e8ec; border-radius:22px; background:#fff; box-shadow:0 24px 70px rgba(16,43,70,.09); }
+main#content .page#admin-content .editor-workspace-header { display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:72px; padding:12px clamp(22px,3vw,40px); border-bottom:1px solid #e5ebef; }
+main#content .page#admin-content .editor-workspace-header strong { padding-inline-start:13px; border-inline-start:3px solid #d5ad63; color:#102b46; font-size:1rem; }
+main#content .page#admin-content .editor-workspace-header span { padding:8px 14px; border:1px solid #ead9b8; border-radius:999px; background:#fbf7ef; color:#6f5426; font-size:.75rem; font-weight:700; }
+main#content .page#admin-content .editor-workspace > .wf-layout { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(270px,.62fr); gap:clamp(20px,3vw,36px); align-items:start; margin:0; padding:clamp(22px,3vw,40px); background:#f6f8fa; }
+main#content .page#admin-content .editor-workspace .wf-layout>.wf-card { margin:0; padding:clamp(26px,3vw,42px); border:1px solid #e1e8ec; border-radius:16px; background:#fff; box-shadow:0 8px 30px rgba(16,43,70,.04); }
+main#content .page#admin-content .editor-workspace .wf-card>h2:first-child { font-size:clamp(1.55rem,2vw,2rem)!important; }
+main#content .page#admin-content .editor-workspace #content-form { gap:10px 18px; margin-top:26px; }
+main#content .page#admin-content #content-type + .brand-select { grid-column:1; grid-row:2; }
+main#content .page#admin-content #content-channel + .brand-select { grid-column:2; grid-row:2; }
+main#content .page#admin-content .editor-workspace #content-media { border-radius:14px; background:#faf6ee; border-color:#ebdcc1; }
+main#content .page#admin-content .editor-workspace .wf-layout>.wf-aside { position:sticky; top:96px; min-height:320px; padding:clamp(28px,3vw,38px); border-radius:16px; background:linear-gradient(0deg,rgba(7,25,46,.98),rgba(16,43,70,.85) 62%,rgba(16,43,70,.65)),url('../next-step-meeting.png') center/cover; }
+main#content .page#admin-content .editor-workspace .wf-aside .text-link { display:inline-flex; margin-top:4px; }
+main#content .page#admin-content .editor-workspace #content-list .wf-empty { margin:0; border-radius:0 10px 10px 0; background:#f8f4ec; }
+@media(max-width:900px) { main#content .page#admin-content .editor-workspace > .wf-layout { grid-template-columns:1fr; } main#content .page#admin-content .editor-workspace .wf-layout>.wf-aside { position:static; min-height:260px; } }
+@media(max-width:680px) { main#content .page#admin-content .editor-workspace > .wf-layout { padding:16px; } main#content .page#admin-content .editor-workspace .wf-layout>.wf-card,main#content .page#admin-content .editor-workspace .wf-layout>.wf-aside { padding:24px 20px; } main#content .page#admin-content #content-type + .brand-select,main#content .page#admin-content #content-channel + .brand-select { grid-column:1; grid-row:auto; } }

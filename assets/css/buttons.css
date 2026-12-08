@@ -1,0 +1,82 @@
+/* Shared button system */
+.button {
+  min-height: 52px;
+  padding: 14px 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  border: 1px solid #202321;
+  border-radius: 2px;
+  background: #202321;
+  color: #fff;
+  font: 600 13px/1.3 Arial, sans-serif;
+  letter-spacing: .025em;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color .18s ease, border-color .18s ease, color .18s ease;
+}
+.button:hover { background:#454a46; border-color:#454a46; color:#fff; transform:none; }
+.button:active { background:#0b0d0c; border-color:#0b0d0c; }
+.button:focus-visible,.menu-toggle:focus-visible,.text-link:focus-visible,.market-link:focus-visible {
+  outline: 3px solid #739d8d;
+  outline-offset: 4px;
+}
+.button:disabled { opacity:.5; cursor:not-allowed; }
+.button span { font-size:18px; line-height:1; }
+.button-small { min-height:44px; padding:11px 17px; }
+.button-light,.market-home .button-light { background:#f8f8f4; border-color:#f8f8f4; color:#202321; }
+.button-light:hover,.market-home .button-light:hover { background:#dedfda; border-color:#dedfda; color:#202321; }
+.market-link,.text-link { min-height:44px; display:inline-flex; align-items:center; gap:12px; font-weight:600; text-decoration:none; }
+.menu-toggle { min-width:72px; min-height:44px; cursor:pointer; }
+.language-pending{min-height:44px;padding:8px 0;border:0;background:none;color:#5e6961;font:600 13px Arial,sans-serif;white-space:nowrap;cursor:not-allowed}
+.language-pending span{display:block;font:400 9px Arial,sans-serif;color:#707a72;letter-spacing:.02em;margin-top:3px}
+@media(max-width:900px) {
+  .primary-nav.is-open .button-small { display:inline-flex; }
+}
+@media(max-width:680px) {
+  .primary-nav.is-open .button-small { margin-top:16px; width:100%; }
+  .page form .button { width:100%; }
+  .market-home .button { max-width:100%; }
+}
+@media(prefers-reduced-motion:reduce) { .button { transition:none; } }
+
+/* Give directional marks consistent spacing and a subtle hover response. */
+.button span,.text-link span {
+  display:inline-block;
+  flex:none;
+  font-family:Arial,sans-serif;
+  font-size:18px;
+  font-weight:400;
+  line-height:1;
+  transition:transform .18s ease;
+}
+.button:hover span,.text-link:hover span { transform:translateX(3px); }
+.market-link,.text-link { letter-spacing:.01em; }
+.market-link:hover,.text-link:hover { color:#55776b; }
+.market-dark .market-link:hover { color:#c2d7cd; }
+@media(prefers-reduced-motion:reduce) {
+  .button span,.text-link span { transition:none; }
+  .button:hover span,.text-link:hover span { transform:none; }
+}
+
+.direction-arrow {
+  display:inline-block;
+  flex:none;
+  margin-left:.35em;
+  font:400 1.2em/1 Arial,sans-serif;
+  text-decoration:none;
+  transition:transform .18s ease;
+}
+.button .direction-arrow,.text-link .direction-arrow { margin-left:0; }
+a:hover .direction-arrow,button:hover .direction-arrow { transform:translateX(3px); }
+@media(prefers-reduced-motion:reduce) {
+  .direction-arrow { transition:none; }
+  a:hover .direction-arrow,button:hover .direction-arrow { transform:none; }
+}
+
+/* The shared navigation uses the homepage's white surface on every view. */
+.site-header { background:#fff; }
+@media(max-width:680px) {
+  .primary-nav { background:#fff; }
+}

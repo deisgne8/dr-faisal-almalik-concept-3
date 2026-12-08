@@ -1,0 +1,46 @@
+/* Preference confirmation: image-led summary with a clear ranked list. */
+main#content .page#survey-confirmation .preference-confirmation {
+  display:grid;
+  grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);
+  grid-template-areas:"intro ranking" "intro actions";
+  grid-template-rows:1fr auto;
+  gap:0 clamp(32px,4vw,64px);
+  max-width:none;
+  min-height:480px;
+  margin:0;
+  padding:clamp(22px,3vw,38px);
+  border:1px solid #dce5e9;
+  border-radius:24px;
+  background:#fff;
+  color:#102b46;
+  box-shadow:0 20px 50px rgba(16,43,70,.08);
+}
+main#content .page#survey-confirmation .preference-confirmation-header {
+  grid-area:intro;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  min-height:400px;
+  padding:clamp(28px,3.5vw,48px);
+  overflow:hidden;
+  border-radius:16px;
+  background:linear-gradient(180deg,rgba(8,29,50,.12) 0%,rgba(8,29,50,.88) 78%,#102b46 100%),url('../faq-analysis.jpg') center/cover;
+}
+main#content .page#survey-confirmation .preference-kicker { align-self:flex-start; margin-bottom:18px; }
+main#content .page#survey-confirmation .preference-confirmation h2 { max-width:16ch; margin:0 0 14px; color:#fff; }
+main#content .page#survey-confirmation .preference-confirmation-header>p:not(.preference-kicker) { max-width:38ch; color:#edf2f5; }
+main#content .page#survey-confirmation .preference-summary-list { grid-area:ranking; align-self:start; max-width:none; margin:8px 0 0; padding:0; border:0; counter-reset:preference; }
+main#content .page#survey-confirmation .preference-summary-list li { display:flex; align-items:center; gap:18px; min-height:70px; margin:0 0 10px; padding:12px 18px; border:1px solid #dfe7eb; border-radius:13px; background:#f8fafb; color:#102b46; }
+main#content .page#survey-confirmation .preference-summary-list li::before { width:40px; height:40px; border-radius:50%; background:#102b46; color:#efc978; }
+main#content .page#survey-confirmation .preference-actions { grid-area:actions; margin:28px 0 0; padding-top:24px; border-top:1px solid #e3e9ec; }
+main#content .page#survey-confirmation .preference-actions .text-link { color:#102b46; }
+@media(max-width:800px) {
+  main#content .page#survey-confirmation .preference-confirmation { grid-template-columns:1fr; grid-template-areas:"intro" "ranking" "actions"; grid-template-rows:auto; gap:0; min-height:0; padding:20px; }
+  main#content .page#survey-confirmation .preference-confirmation-header { min-height:300px; }
+  main#content .page#survey-confirmation .preference-summary-list { margin-top:24px; }
+}
+@media(max-width:480px) {
+  main#content .page#survey-confirmation .preference-confirmation { padding:14px; border-radius:18px; }
+  main#content .page#survey-confirmation .preference-confirmation-header { min-height:260px; padding:26px; }
+  main#content .page#survey-confirmation .preference-actions { padding:22px 8px 8px; }
+}

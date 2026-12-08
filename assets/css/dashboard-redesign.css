@@ -1,0 +1,67 @@
+/* Subscriber dashboard: brand-led overview and account action cards. */
+.page#dashboard{position:relative;isolation:isolate;padding:clamp(44px,5vw,72px) 0 clamp(80px,8vw,120px)}
+.page#dashboard::before{content:'';display:block!important;position:absolute;z-index:-1;left:50%;right:auto;top:0;transform:translateX(-50%);width:100vw;height:370px;background:radial-gradient(ellipse at 84% 15%,rgba(213,173,99,.20),transparent 44%),linear-gradient(120deg,#102b46,#071f3b);border-radius:0;box-shadow:none}
+.page#dashboard>.brand-hero-visual{display:none}
+.page#dashboard>.eyebrow:first-child{margin:0 0 20px;padding:8px 15px;background:rgba(213,173,99,.1);border-color:#d5ad63;color:#d5ad63}
+.page#dashboard>h1{display:block;max-width:100%;min-height:0;margin:0 0 18px;color:#fff;font-size:clamp(2.8rem,5vw,4.7rem);line-height:1.05}
+.page#dashboard>.breadcrumbs{max-width:100%;margin:0 0 20px;color:#e7edf2}
+.page#dashboard>.breadcrumbs :is(a,li,span){color:#e7edf2}
+.page#dashboard>p:not(.eyebrow){max-width:700px;margin:0;color:#e5ebef;font-size:1rem;line-height:1.65}
+.page#dashboard .dashboard-layout{display:block;grid-template-columns:none;gap:0;margin:clamp(90px,10vw,145px) 0 0}
+.page#dashboard .dashboard-main{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+.page#dashboard .dashboard-main>section,.page#dashboard .dashboard-main>.dashboard-sidebar{grid-column:1/-1;margin:0}
+.page#dashboard .dashboard-block:first-child{padding:clamp(26px,4vw,48px);border:1px solid #e0e7ea;border-radius:24px;background:#fff;box-shadow:0 16px 45px #102b460e}
+.page#dashboard .dashboard-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin:0 0 24px}
+.page#dashboard .dashboard-heading h2{margin:0;color:#102b46;font:700 clamp(1.9rem,3vw,2.8rem)/1.1 Montserrat,system-ui,sans-serif!important;letter-spacing:-.035em}
+.page#dashboard .dashboard-section-copy{margin:10px 0 0;color:#536a7d;font-size:.95rem;line-height:1.6}
+.page#dashboard .dashboard-channels{display:block;padding:0;overflow:hidden;border:0;border-radius:18px;background:radial-gradient(ellipse at 85% 0%,#d5ad632b,transparent 55%),#102b46;color:#fff}
+.page#dashboard .dashboard-channel-copy{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:clamp(26px,3.5vw,42px)}
+.page#dashboard #dashboard-channels{max-width:700px;color:#fff;font-size:1rem;line-height:1.65}
+.page#dashboard .dashboard-channel-copy .button{flex:none;margin:0;white-space:nowrap}
+.page#dashboard .dashboard-sidebar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding:0;border:0;background:transparent;box-shadow:none}
+.page#dashboard .dashboard-sidebar>.dashboard-side-block{display:flex;flex-direction:column;align-items:flex-start;min-width:0;min-height:230px;margin:0;padding:26px;border:1px solid #dce4e8;border-radius:20px;background:#fff;box-shadow:0 12px 30px #102b4609}
+.page#dashboard .dashboard-sidebar>.dashboard-side-block:first-child{background:#f5ead5;border-color:#f0e0c3}
+.page#dashboard .dashboard-sidebar h2{margin:0 0 14px;color:#102b46;font:700 1.2rem/1.2 Montserrat,system-ui,sans-serif!important;letter-spacing:-.025em}
+.page#dashboard .dashboard-sidebar p:not(.dashboard-kicker){margin:0 0 14px;color:#425b70;font-size:.9rem;line-height:1.6}
+.page#dashboard .dashboard-sidebar .dashboard-status{display:inline-flex;padding:6px 10px;border:1px solid #d5ad6380;border-radius:999px;color:#102b46!important;font-size:.75rem!important;font-weight:700}
+.page#dashboard .dashboard-sidebar a.text-link{display:inline-flex;margin-top:auto;padding:8px 0;color:#102b46;border-color:#d5ad63;font-size:.88rem;font-weight:700}
+.page#dashboard .dashboard-sidebar a.text-link+a.text-link{margin-top:4px}
+.page#dashboard .dashboard-analysis{padding-top:clamp(28px,4vw,50px)}
+.page#dashboard .dashboard-analysis .dashboard-heading .text-link{flex:none;color:#102b46;border-color:#d5ad63;font-weight:700}
+.page#dashboard .dashboard-feature{display:grid;grid-template-columns:1.05fr .95fr;overflow:hidden;min-height:320px;border:0;border-radius:24px;background:#f5ead5}
+.page#dashboard .dashboard-feature-visual{min-height:320px;background:linear-gradient(145deg,rgba(16,43,70,.25),rgba(16,43,70,.35)),url('../hero-market-chart.jpg') center/cover}
+.page#dashboard .dashboard-feature-visual span{padding:8px 12px;border:1px solid #d5ad6388;border-radius:999px;background:#102b46e8;color:#fff;font:700 .7rem Montserrat,system-ui,sans-serif}
+.page#dashboard .dashboard-feature-copy{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:clamp(30px,4vw,58px);background:#f5ead5}
+.page#dashboard .dashboard-feature-copy .dashboard-kicker{color:#87652d;font-size:.75rem;font-weight:700;letter-spacing:.08em}
+.page#dashboard .dashboard-feature-copy h3{margin:16px 0;color:#102b46;font:700 clamp(1.6rem,2.5vw,2.3rem)/1.16 Montserrat,system-ui,sans-serif!important}
+.page#dashboard .dashboard-feature-copy p:not(.dashboard-kicker){color:#40566b;font-size:1rem;line-height:1.65}
+.page#dashboard .dashboard-feature-copy a{color:#102b46;border-color:#d5ad63;font-weight:700}
+@media(max-width:1000px){.page#dashboard .dashboard-sidebar{grid-template-columns:repeat(2,minmax(0,1fr))}.page#dashboard .dashboard-sidebar>.dashboard-side-block{min-height:200px}}
+@media(max-width:680px){.page#dashboard{padding-top:42px}.page#dashboard::before{height:330px}.page#dashboard>h1{margin:0 0 18px!important;font-size:clamp(2.3rem,10vw,3.1rem)}.page#dashboard .dashboard-layout{margin-top:100px}.page#dashboard .dashboard-main{gap:20px}.page#dashboard .dashboard-block:first-child{padding:24px}.page#dashboard .dashboard-channel-copy{align-items:flex-start;flex-direction:column;padding:24px}.page#dashboard .dashboard-sidebar{grid-template-columns:1fr;gap:12px}.page#dashboard .dashboard-sidebar>.dashboard-side-block{min-height:0;padding:24px}.page#dashboard .dashboard-sidebar a.text-link{margin-top:4px}.page#dashboard .dashboard-feature{grid-template-columns:1fr}.page#dashboard .dashboard-feature-visual{min-height:220px}.page#dashboard .dashboard-feature-copy{padding:28px 24px 34px}.page#dashboard .dashboard-analysis .dashboard-heading{align-items:flex-start;flex-direction:column;gap:14px}}
+/* Dashboard overview: channel and subscription priority, then quick actions. */
+.page#dashboard .dashboard-layout{margin-top:40px!important}
+.page#dashboard .dashboard-main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.page#dashboard .dashboard-main>.dashboard-block:first-child{grid-column:1 / span 2;grid-row:1;margin:0;padding:clamp(26px,3vw,42px);border:1px solid #e2e9ed;border-radius:24px;background:#fff;box-shadow:0 14px 40px #102b460d}
+.page#dashboard .dashboard-heading h2{font-size:clamp(1.8rem,2.7vw,2.6rem)!important}
+.page#dashboard .dashboard-channels{height:auto;min-height:175px;background:linear-gradient(100deg,rgba(16,43,70,.96),rgba(16,43,70,.76)),url('../hero-market-chart.jpg') center/cover}
+.page#dashboard .dashboard-channel-copy{min-height:175px}
+.page#dashboard .dashboard-sidebar{display:contents}
+.page#dashboard .dashboard-sidebar>.dashboard-side-block{position:relative;display:flex;flex-direction:column;align-items:flex-start;min-height:210px;padding:28px;border:1px solid #dce4e8;border-radius:22px;background:#fff;box-shadow:0 12px 32px #102b460b}
+.page#dashboard .dashboard-sidebar>.dashboard-side-block::before{content:'';display:block;width:42px;height:4px;margin-bottom:24px;border-radius:4px;background:#d5ad63}
+.page#dashboard .dashboard-sidebar>.dashboard-side-block:first-child{grid-column:3;grid-row:1;min-height:100%;background:#102b46;border-color:#102b46;color:#fff}
+.page#dashboard .dashboard-sidebar>.dashboard-side-block:first-child h2,.page#dashboard .dashboard-sidebar>.dashboard-side-block:first-child p,.page#dashboard .dashboard-sidebar>.dashboard-side-block:first-child a{color:#fff!important}
+.page#dashboard .dashboard-sidebar>.dashboard-side-block:first-child .dashboard-status{color:#102b46!important;background:#f5ead5;border:0}
+.page#dashboard .dashboard-sidebar>.dashboard-side-block:first-child a{border-color:#d5ad63}
+.page#dashboard .dashboard-sidebar>.dashboard-side-block:nth-child(2){grid-column:1;grid-row:2;background:#f5ead5;border-color:#f0e1c6}
+.page#dashboard .dashboard-sidebar>.dashboard-side-block:nth-child(3){grid-column:2;grid-row:2}
+.page#dashboard .dashboard-sidebar>.dashboard-side-block:nth-child(4){grid-column:3;grid-row:2}
+.page#dashboard .dashboard-sidebar h2{font-size:1.22rem!important;margin-bottom:12px}
+.page#dashboard .dashboard-sidebar p:not(.dashboard-kicker){font-size:.93rem;line-height:1.6}
+.page#dashboard .dashboard-sidebar a.text-link{margin-top:auto;min-height:38px}
+.page#dashboard .dashboard-sidebar a.text-link+a.text-link{margin-top:0}
+.page#dashboard .dashboard-main>.dashboard-analysis{grid-column:1/-1;grid-row:3;padding-top:clamp(36px,4vw,64px)}
+.page#dashboard .dashboard-feature{min-height:370px;border-radius:24px}
+.page#dashboard .dashboard-feature-visual{min-height:370px;background-image:linear-gradient(145deg,rgba(16,43,70,.1),rgba(16,43,70,.35)),url('../faq-analysis.jpg')}
+.page#dashboard .dashboard-feature-copy{padding:clamp(32px,4vw,60px)}
+@media(max-width:1000px){.page#dashboard .dashboard-main{grid-template-columns:repeat(2,minmax(0,1fr))}.page#dashboard .dashboard-main>.dashboard-block:first-child{grid-column:1;grid-row:1}.page#dashboard .dashboard-sidebar>.dashboard-side-block:first-child{grid-column:2;grid-row:1}.page#dashboard .dashboard-sidebar>.dashboard-side-block:nth-child(2){grid-column:1;grid-row:2}.page#dashboard .dashboard-sidebar>.dashboard-side-block:nth-child(3){grid-column:2;grid-row:2}.page#dashboard .dashboard-sidebar>.dashboard-side-block:nth-child(4){grid-column:1/-1;grid-row:3}.page#dashboard .dashboard-main>.dashboard-analysis{grid-column:1/-1;grid-row:4}}
+@media(max-width:680px){.page#dashboard .dashboard-main{grid-template-columns:1fr;gap:14px}.page#dashboard .dashboard-main>.dashboard-block:first-child,.page#dashboard .dashboard-sidebar>.dashboard-side-block:first-child,.page#dashboard .dashboard-sidebar>.dashboard-side-block:nth-child(2),.page#dashboard .dashboard-sidebar>.dashboard-side-block:nth-child(3),.page#dashboard .dashboard-sidebar>.dashboard-side-block:nth-child(4),.page#dashboard .dashboard-main>.dashboard-analysis{grid-column:1;grid-row:auto}.page#dashboard .dashboard-sidebar>.dashboard-side-block{min-height:0;padding:24px}.page#dashboard .dashboard-sidebar>.dashboard-side-block::before{margin-bottom:18px}.page#dashboard .dashboard-channels,.page#dashboard .dashboard-channel-copy{min-height:0}.page#dashboard .dashboard-main>.dashboard-analysis{padding-top:36px}.page#dashboard .dashboard-feature,.page#dashboard .dashboard-feature-visual{min-height:0}.page#dashboard .dashboard-feature-visual{min-height:220px}}

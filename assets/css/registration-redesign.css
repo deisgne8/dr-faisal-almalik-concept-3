@@ -1,0 +1,31 @@
+/* Registration and verification: clear branded form cards. */
+.page:is(#register,#kyc)>p:not(.eyebrow){max-width:850px;color:#40566b;font-size:1.02rem;line-height:1.65}
+.page#register>.notice{max-width:850px;margin:20px 0 26px;padding:18px 22px;border-left:3px solid #d5ad63;border-radius:12px;background:#f5ead5;color:#102b46}
+.page#register form.fields.demo{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.82fr);column-gap:clamp(32px,5vw,70px);max-width:none;margin:30px 0 0;padding:clamp(28px,4vw,56px);overflow:hidden;border:1px solid #e0e7ea;border-radius:26px;background:#fff;box-shadow:0 18px 50px #102b4610}
+.page#register form.fields.demo::after{content:'';grid-column:2;grid-row:1 / span 7;min-height:420px;border-radius:20px;background:linear-gradient(135deg,rgba(16,43,70,.2),rgba(16,43,70,.55)),url('../consultation-5816290.jpg') center/cover}
+.page#register form.fields.demo>label,.page#register form.fields.demo>input,.page#register form.fields.demo>button{grid-column:1;min-width:0}
+.page#register form.fields.demo>label{margin:20px 0 8px;color:#102b46;font-size:.85rem;font-weight:700;letter-spacing:.02em;text-transform:none}
+.page#register form.fields.demo>label:first-child{margin-top:0}
+.page#register form.fields.demo>input{width:100%;min-height:56px;padding:14px 16px;border:1px solid #b9c8d1;border-radius:12px;background:#fff;color:#102b46}
+.page#register form.fields.demo>button{justify-self:start;margin:28px 0 0;min-height:52px}
+.page#kyc #kyc-form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;align-items:start;max-width:none;margin:32px 0 0;padding:0;border:0;border-radius:0;background:transparent}
+.page#kyc #kyc-form>fieldset,.page#kyc #kyc-form>fieldset+fieldset{min-width:0;height:100%;margin:0;padding:clamp(24px,3vw,36px);border:1px solid #dfe7ea;border-radius:22px;background:#fff;box-shadow:0 14px 40px #102b460a}
+.page#kyc #kyc-form>fieldset:nth-of-type(1),.page#kyc #kyc-form>fieldset:nth-of-type(2){grid-column:1/-1}
+.page#kyc #kyc-form>fieldset:nth-of-type(1){background:#f5ead5;border-color:#f0e1c6;box-shadow:none}
+.page#kyc #kyc-form legend{max-width:100%;padding:0 9px;color:#102b46;font:700 clamp(1.3rem,2vw,1.7rem)/1.25 Montserrat,system-ui,sans-serif!important;letter-spacing:-.03em}
+.page#kyc #kyc-form fieldset>p,.page#kyc .wf-kyc-example>p{max-width:850px;color:#435c70;font-size:.92rem;line-height:1.65}
+.page#kyc #kyc-form fieldset>label:not(:has(input[type=checkbox])){margin:18px 0 8px;color:#102b46;font-size:.87rem;font-weight:700}
+.page#kyc #kyc-language{min-height:56px;padding:12px 16px;border:1px solid #b9c8d1;border-radius:12px;background:#fff;color:#102b46}
+.page#kyc .wf-kyc-example{margin-top:22px;padding:22px;border-radius:16px;background:#f7fafb}
+.page#kyc .wf-kyc-group{gap:16px 20px;margin-top:24px;padding-top:22px;border-color:#dfe7ea}
+.page#kyc .wf-kyc-group h3{color:#102b46;font:700 1.1rem/1.25 Montserrat,system-ui,sans-serif!important}
+.page#kyc .wf-kyc-group label{color:#40566b;font-size:.85rem;font-weight:700}
+.page#kyc .wf-kyc-group input:disabled{min-height:50px;border:1px solid #d4dfe5;border-radius:10px;background:#edf2f4;color:#566d7e;opacity:1}
+.page#kyc #kyc-form fieldset>label:has(input[type=checkbox]){display:flex;align-items:flex-start;gap:12px;margin:16px 0 0;padding:16px;border:1px solid #d8e2e6;border-radius:13px;background:#f7fafb;color:#102b46;font-size:.92rem;font-weight:600;line-height:1.5}
+.page#kyc #kyc-form fieldset>label input[type=checkbox]{flex:none;width:20px!important;height:20px;margin-top:2px;accent-color:#102b46}
+.page#kyc #kyc-form .wf-note{margin-top:18px;padding:16px 18px;border-left:3px solid #d5ad63;border-radius:10px;background:#f5ead5;color:#30475c;font-size:.87rem;line-height:1.6}
+.page#kyc #kyc-form .text-link{margin-top:16px;color:#102b46;border-color:#d5ad63;font-weight:700}
+.page#kyc #kyc-form>.button{grid-column:1/-1;justify-self:start;min-height:54px;margin:4px 0 0}
+.page#kyc #kyc-form>p{grid-column:1/-1;margin:0;color:#40566b;font-size:.9rem;line-height:1.6}
+@media(max-width:900px){.page#kyc #kyc-form{grid-template-columns:repeat(2,minmax(0,1fr))}.page#kyc #kyc-form>fieldset:nth-of-type(5){grid-column:1/-1}}
+@media(max-width:680px){.page#register form.fields.demo{grid-template-columns:1fr;padding:26px 22px}.page#register form.fields.demo::after{grid-column:1;grid-row:auto;min-height:210px;margin-top:26px}.page#register form.fields.demo>button{width:100%}.page#kyc #kyc-form{grid-template-columns:1fr;gap:20px}.page#kyc #kyc-form>fieldset,.page#kyc #kyc-form>fieldset:nth-of-type(5){grid-column:1;padding:22px 20px}.page#kyc #kyc-form>.button{width:100%}.page#kyc .wf-kyc-group{grid-template-columns:1fr}}

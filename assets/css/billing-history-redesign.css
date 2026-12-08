@@ -1,0 +1,32 @@
+/* Billing history: a branded record area with clearly illustrative states. */
+main#content .page#billing-history>p:not(.eyebrow){max-width:830px;margin:0;color:#40566b;font:400 1.05rem/1.7 Montserrat,system-ui,sans-serif}
+main#content .page#billing-history>.wf-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.72fr);grid-template-rows:auto auto 1fr;column-gap:clamp(30px,4vw,60px);align-items:start;max-width:none;margin:32px 0 0;padding:clamp(28px,4vw,52px);overflow:hidden;border:1px solid #dfe7eb;border-radius:24px;background:#fff;box-shadow:0 18px 50px #102b460e}
+main#content .page#billing-history>.wf-card::after{content:'';grid-column:2;grid-row:1 / span 3;align-self:stretch;min-height:360px;border-radius:18px;background:linear-gradient(145deg,rgba(16,43,70,.22),rgba(16,43,70,.62)),url('../next-step-meeting.png') center/cover}
+main#content .page#billing-history>.wf-card>h2{grid-column:1;grid-row:1;margin:0 0 14px;color:#102b46;font:700 clamp(1.9rem,3vw,2.8rem)/1.15 Montserrat,system-ui,sans-serif!important;letter-spacing:-.035em}
+main#content .page#billing-history>.wf-card>p{grid-column:1;grid-row:2;max-width:600px;margin:0 0 26px;padding:16px 18px;border-inline-start:3px solid #d5ad63;border-radius:0 10px 10px 0;background:#f5ead5;color:#30475c;font:500 .92rem/1.65 Montserrat,system-ui,sans-serif}
+main#content .page#billing-history #demo-billing-history{grid-column:1;grid-row:3;min-width:0}
+main#content .page#billing-history #demo-billing-history .wf-empty{margin:0;padding:clamp(26px,3vw,36px);border:1px solid #d8e2e7;border-radius:16px;background:#f7fafb;color:#40566b;font:500 .98rem/1.6 Montserrat,system-ui,sans-serif}
+main#content .page#billing-history #demo-billing-history .wf-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 20px;align-items:start;margin:0 0 12px;padding:22px;border:1px solid #dfe7eb;border-radius:16px;background:#f9fbfc;color:#102b46}
+main#content .page#billing-history #demo-billing-history .wf-row strong{grid-column:1;color:#102b46;font:700 1rem/1.4 Montserrat,system-ui,sans-serif;overflow-wrap:anywhere}
+main#content .page#billing-history #demo-billing-history .wf-row p{grid-column:1;margin:0;color:#40566b;font:400 .9rem/1.6 Montserrat,system-ui,sans-serif;overflow-wrap:anywhere}
+main#content .page#billing-history #demo-billing-history .wf-row span{grid-column:1;justify-self:start;padding:6px 10px;border-radius:8px;background:#f5ead5;color:#765923;font:700 .72rem/1.4 Montserrat,system-ui,sans-serif}
+main#content .page#billing-history #demo-billing-history .wf-row br{display:none}
+main#content .page#billing-history #demo-billing-history .wf-row a{grid-column:2;grid-row:1 / span 3;align-self:center;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 18px;border:1px solid #d5ad63;border-radius:999px;background:#d5ad63;color:#102b46;font:700 .85rem/1.3 Montserrat,system-ui,sans-serif;text-decoration:none;transition:transform .25s,background .25s}
+main#content .page#billing-history #demo-billing-history .wf-row a:hover{transform:translateY(-2px);background:#e5c889;color:#102b46}
+main#content .page#billing-history #demo-billing-history .wf-row a:focus-visible{outline:3px solid #b07818;outline-offset:4px}
+@media(max-width:900px){main#content .page#billing-history>.wf-card{grid-template-columns:minmax(0,1fr) minmax(220px,.6fr);column-gap:24px}main#content .page#billing-history #demo-billing-history .wf-row{grid-template-columns:1fr}main#content .page#billing-history #demo-billing-history .wf-row a{grid-column:1;grid-row:auto;justify-self:start;margin-top:8px}}
+@media(max-width:680px){main#content .page#billing-history>p:not(.eyebrow){font-size:1rem}main#content .page#billing-history>.wf-card{grid-template-columns:1fr;margin-top:26px;padding:26px 22px}main#content .page#billing-history>.wf-card::after{grid-column:1;grid-row:4;min-height:200px;margin-top:26px}main#content .page#billing-history>.wf-card>h2,main#content .page#billing-history>.wf-card>p,main#content .page#billing-history #demo-billing-history{grid-column:1}main#content .page#billing-history #demo-billing-history .wf-row{padding:20px}}
+@media(prefers-reduced-motion:reduce){main#content .page#billing-history #demo-billing-history .wf-row a{transition:none}main#content .page#billing-history #demo-billing-history .wf-row a:hover{transform:none}}
+
+/* Billing record */
+main#content .page#billing-history #demo-billing-history .wf-row{gap:10px 24px;padding:clamp(22px,2.5vw,30px);border:1px solid #dce5ea;border-radius:16px;background:#f8fafb}
+main#content .page#billing-history #demo-billing-history .wf-row strong{font-size:1.05rem;line-height:1.4}
+main#content .page#billing-history #demo-billing-history .wf-row p{line-height:1.65}
+main#content .page#billing-history #demo-billing-history .wf-row>span{display:inline-flex;align-items:center;gap:8px;margin-top:2px;padding:7px 11px;border-radius:999px;background:#f5ead5;color:#765923}
+main#content .page#billing-history #demo-billing-history .wf-row>span::before{content:'';width:7px;height:7px;border-radius:50%;background:#bb8834;flex:none}
+main#content .page#billing-history #demo-billing-history .wf-row a{min-height:48px;padding:12px 22px}
+main#content .page#billing-history #demo-billing-history .wf-row a .direction-arrow{display:inline-block;grid-column:auto;justify-self:auto;margin:0;padding:0;border:0;border-radius:0;background:transparent;color:inherit;font:inherit;line-height:1}
+@media(max-width:680px){main#content .page#billing-history #demo-billing-history .wf-row{padding:22px}main#content .page#billing-history #demo-billing-history .wf-row a{width:100%}}
+
+/* Billing banner uses existing account-consultation imagery. */
+main#content .page#billing-history { --banner-photo: url('../consultation-7731323.jpg'); }

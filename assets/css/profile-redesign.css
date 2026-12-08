@@ -1,0 +1,16 @@
+/* Profile form: image-led layout using the homepage's account styling. */
+main#content .page#profile>p:not(.eyebrow):not(.notice){max-width:780px;margin:0;color:#40566b;font:400 1.05rem/1.7 Montserrat,system-ui,sans-serif}
+main#content .page#profile>.notice{max-width:850px;margin:24px 0 26px;padding:18px 22px;border:0;border-inline-start:3px solid #d5ad63;border-radius:12px;background:#f5ead5;color:#30475c;font:500 .92rem/1.65 Montserrat,system-ui,sans-serif}
+main#content .page#profile>form.fields.demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.84fr);column-gap:clamp(30px,4.5vw,68px);align-items:start;max-width:none;width:100%;margin:0;padding:clamp(28px,4vw,54px);overflow:hidden;border:1px solid #dfe7eb;border-radius:24px;background:#fff;box-shadow:0 18px 50px #102b460d}
+main#content .page#profile>form.fields.demo::before{content:'Your profile.';grid-column:1;grid-row:1;display:block;margin:0 0 12px;color:#102b46;font:700 clamp(1.8rem,2.7vw,2.5rem)/1.16 Montserrat,system-ui,sans-serif;letter-spacing:-.035em}
+main#content .page#profile>form.fields.demo::after{content:'';grid-column:2;grid-row:1 / span 6;align-self:stretch;min-height:380px;border-radius:18px;background:linear-gradient(135deg,rgba(16,43,70,.15),rgba(16,43,70,.52)),url('../next-step-meeting.png') center/cover}
+main#content .page#profile>form.fields.demo>label,main#content .page#profile>form.fields.demo>input,main#content .page#profile>form.fields.demo>button{grid-column:1;min-width:0}
+main#content .page#profile>form.fields.demo>label{margin:22px 0 9px;color:#102b46;font:700 .87rem/1.4 Montserrat,system-ui,sans-serif;letter-spacing:0;text-transform:none}
+main#content .page#profile>form.fields.demo>input{width:100%;min-height:56px;padding:14px 16px;border:1px solid #bdcbd4;border-radius:12px;background:#fff;color:#102b46;font:400 1rem Montserrat,system-ui,sans-serif}
+main#content .page#profile>form.fields.demo>input:focus-visible{outline:3px solid #d5ad63;outline-offset:3px}
+main#content .page#profile>form.fields.demo>.button{justify-self:start;min-height:52px;margin:28px 0 0}
+@media(max-width:800px){main#content .page#profile>form.fields.demo{grid-template-columns:minmax(0,1fr) minmax(220px,.75fr);column-gap:24px}}
+@media(max-width:680px){main#content .page#profile>p:not(.eyebrow):not(.notice){font-size:1rem}main#content .page#profile>.notice{margin:22px 0}main#content .page#profile>form.fields.demo{grid-template-columns:1fr;padding:26px 22px}main#content .page#profile>form.fields.demo::after{grid-column:1;grid-row:auto;min-height:200px;margin-top:28px}main#content .page#profile>form.fields.demo>.button{width:100%;justify-self:stretch}}
+
+/* Profile banner uses existing consultation imagery. */
+main#content .page#profile { --banner-photo: url('../consultation-7792863.jpg'); }

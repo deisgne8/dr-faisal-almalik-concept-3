@@ -1,0 +1,9 @@
+/* Keep a single selected border and reserve focus rings for keyboard use. */
+html.using-pointer :is(a,button,input,select,textarea,[tabindex]):focus { outline:none!important; }
+html.using-pointer #contact .follow-pick input:focus-visible + span { outline:none!important; }
+main#content .page :is(.payment-methods label,.package-options label):focus-within { outline:none!important; }
+main#content .page :is(.payment-methods label,.package-options label):has(input:checked) { box-shadow:none; }
+html.using-pointer main#content .page .brand-select-trigger[aria-expanded="true"] { outline:none!important; }
+html.using-pointer main#content .page .archive-item:focus-within { outline:none!important; }
+main#content .page:is(#payment,#upgrade-payment) .payment-methods label:has(input:checked),
+main#content .page#package .package-options label:has(input:checked) { box-shadow:none; }

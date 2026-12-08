@@ -1,0 +1,37 @@
+/* A more structured, image-led verification workspace. */
+main#content .page#kyc .kyc-workspace { grid-template-columns:minmax(240px,300px) minmax(0,1fr); gap:clamp(24px,3vw,44px); align-items:start; margin-top:42px; }
+main#content .page#kyc .kyc-step-nav { gap:9px; padding:30px 24px; border-radius:20px; background:linear-gradient(180deg,rgba(8,29,50,.84),rgba(8,29,50,.98)),url('../faq-analysis.jpg') center/cover; }
+main#content .page#kyc .kyc-step-nav::before { width:36px; height:3px; margin-bottom:10px; }
+main#content .page#kyc .kyc-step-nav h2 { margin-bottom:18px; font-size:1.35rem!important; }
+main#content .page#kyc .kyc-step-nav button { min-height:50px; padding:12px 14px; border:1px solid rgba(255,255,255,.15); border-radius:10px; background:rgba(255,255,255,.06); line-height:1.4; }
+main#content .page#kyc .kyc-step-nav button:hover,main#content .page#kyc .kyc-step-nav button:focus-visible { background:rgba(213,173,99,.18); border-color:#d5ad63; }
+main#content .page#kyc .kyc-workspace #kyc-form { grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px 20px; }
+main#content .page#kyc .kyc-workspace #kyc-form>fieldset,main#content .page#kyc .kyc-workspace #kyc-form>fieldset+fieldset { grid-column:auto; padding:clamp(24px,2.7vw,36px); border-radius:18px; background:#fff; }
+main#content .page#kyc .kyc-workspace #kyc-form>fieldset:nth-of-type(1),main#content .page#kyc .kyc-workspace #kyc-form>fieldset:nth-of-type(2),main#content .page#kyc .kyc-workspace #kyc-form>fieldset:nth-of-type(5) { grid-column:1/-1; }
+main#content .page#kyc .kyc-workspace #kyc-form>fieldset:first-of-type { background:#f8f2e7; border-color:#ead9b9; }
+main#content .page#kyc .kyc-workspace #kyc-form legend { padding:0 10px; font-size:clamp(1.25rem,1.55vw,1.55rem)!important; }
+main#content .page#kyc .kyc-workspace .wf-kyc-group { border-radius:12px; background:#f8fafb; }
+main#content .page#kyc .kyc-workspace #kyc-form fieldset>label:has(input[type=checkbox]) { border-color:#e9dbbf; background:#fbf7ef; }
+main#content .page#kyc .kyc-workspace #kyc-form>.button,main#content .page#kyc .kyc-workspace #kyc-form>p { grid-column:1/-1; }
+main#content .page#kyc .kyc-workspace #kyc-form>p { margin-top:-8px; }
+@media(max-width:1100px) { main#content .page#kyc .kyc-workspace #kyc-form { grid-template-columns:1fr; } main#content .page#kyc .kyc-workspace #kyc-form>fieldset,main#content .page#kyc .kyc-workspace #kyc-form>fieldset+fieldset { grid-column:1; } }
+@media(max-width:680px) { main#content .page#kyc .kyc-workspace { grid-template-columns:1fr; margin-top:28px; gap:26px; } main#content .page#kyc .kyc-step-nav { position:static; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); padding:24px 20px; } main#content .page#kyc .kyc-step-nav h2,main#content .page#kyc .kyc-step-nav::before { grid-column:1/-1; } main#content .page#kyc .kyc-workspace #kyc-form>fieldset,main#content .page#kyc .kyc-workspace #kyc-form>fieldset+fieldset { padding:24px 20px; } }
+
+/* Compact introductory copy and a quieter demonstration notice. */
+main#content .page#kyc > p.kyc-intro { max-width:760px; margin:0; color:#304b63; font-size:1.05rem; line-height:1.7; }
+main#content .page#kyc > p.kyc-demo-notice { max-width:760px; margin:18px 0 0; padding:15px 18px; border-inline-start:3px solid #d5ad63; border-radius:0 10px 10px 0; background:#f8f3e9; color:#52677a; font-size:.86rem; line-height:1.6; }
+@media(max-width:680px) { main#content .page#kyc > p.kyc-demo-notice { margin-top:16px; padding:14px 16px; } }
+/* Balance the introduction across the available desktop width. */
+@media(min-width:901px) {
+  main#content .page#kyc > p.kyc-intro,
+  main#content .page#kyc > p.kyc-demo-notice { display:inline-block; box-sizing:border-box; width:48%; max-width:none; vertical-align:middle; }
+  main#content .page#kyc > p.kyc-demo-notice { margin:0 0 0 3%; }
+}
+
+/* One unified editorial introduction rather than two disconnected columns. */
+main#content .page#kyc .kyc-intro-panel { position:relative; overflow:hidden; padding:clamp(28px,3vw,44px); border:1px solid #e5e2d9; border-radius:20px; background:#f8f4ec; }
+main#content .page#kyc .kyc-intro-panel::before { content:""; position:absolute; inset:0 0 0 48%; background:linear-gradient(90deg,#f8f4ec 0%,rgba(248,244,236,.68) 26%,rgba(16,43,70,.16) 100%),url('../faq-analysis.jpg') center/cover; pointer-events:none; }
+main#content .page#kyc .kyc-intro-panel > p { position:relative; max-width:58%; }
+main#content .page#kyc .kyc-intro-panel .kyc-intro { margin:0; color:#102b46; font:700 clamp(1.25rem,1.7vw,1.65rem)/1.4 Montserrat,system-ui,sans-serif; letter-spacing:-.025em; }
+main#content .page#kyc .kyc-intro-panel .kyc-demo-notice { margin:18px 0 0; padding:0 0 0 16px; border-inline-start:3px solid #d5ad63; background:transparent; color:#435b70; font:400 .85rem/1.65 Montserrat,system-ui,sans-serif; }
+@media(max-width:800px) { main#content .page#kyc .kyc-intro-panel::before { inset:0; opacity:.16; } main#content .page#kyc .kyc-intro-panel > p { max-width:100%; } }

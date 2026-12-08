@@ -1,0 +1,6 @@
+const menuToggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.primary-nav');
+menuToggle?.addEventListener('click',()=>{const open=menuToggle.getAttribute('aria-expanded')==='true';menuToggle.setAttribute('aria-expanded',String(!open));nav.classList.toggle('is-open',!open)});
+document.querySelectorAll('.nav-link').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('is-open');menuToggle?.setAttribute('aria-expanded','false')}));
+const form=document.querySelector('.contact-form');form?.addEventListener('submit',event=>{event.preventDefault();let valid=true;form.querySelectorAll('[required]').forEach(input=>{const row=input.closest('.form-row');const ok=input.type==='email'?input.validity.valid&&input.value.trim():input.value.trim();row.classList.toggle('invalid',!ok);if(!ok)valid=false});if(valid){form.querySelector('.form-success').style.display='block';form.reset()}});
+document.querySelector('.nav-link[href="../index.html"]')?.setAttribute('aria-current','page');
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menuToggle?.getAttribute('aria-expanded')==='true'){nav.classList.remove('is-open');menuToggle.setAttribute('aria-expanded','false');menuToggle.focus()}});

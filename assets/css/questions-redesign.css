@@ -1,0 +1,108 @@
+/* Subscriber support: editorial form and readable clarification cards. */
+.page#questions>.wf-layout{display:block;margin:38px 0 0}
+.page#questions .wf-layout>.wf-card{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-rows:auto auto auto 1fr;column-gap:clamp(28px,5vw,72px);align-items:start;padding:clamp(28px,4vw,52px);border:1px solid #dfe7eb;border-radius:26px;background:#fff;box-shadow:0 16px 44px #102b460d}
+.page#questions .wf-card>h2{grid-column:1;grid-row:1;margin:0 0 18px;color:#102b46;font:700 clamp(2rem,3.3vw,3.2rem)/1.1 Montserrat,system-ui,sans-serif!important;letter-spacing:-.035em}
+.page#questions .wf-card>p:not(.wf-note){grid-column:1;grid-row:2;max-width:520px;margin:0 0 20px;color:#40566b;font-size:1rem;line-height:1.7}
+.page#questions .wf-card>.wf-note{grid-column:1;grid-row:3;margin:0;padding:17px 19px;border-left:3px solid #d5ad63;border-radius:12px;background:#f5ead5;color:#30475c;font-size:.9rem;line-height:1.6}
+.page#questions .wf-card::after{content:'';grid-column:1;grid-row:4;align-self:stretch;min-height:190px;margin-top:22px;border-radius:18px;background:linear-gradient(145deg,#102b4655,#102b4677),url('../faq-analysis.jpg') center/cover}
+.page#questions #question-form{grid-column:2;grid-row:1 / span 4;display:grid;gap:10px;min-width:0;margin:0;padding:clamp(24px,3vw,36px);border-radius:20px;background:#f5ead5}
+.page#questions #question-form label{margin:14px 0 0;color:#102b46;font-size:.9rem;font-weight:700}
+.page#questions #question-form label:first-child{margin-top:0}
+.page#questions #question-form :is(select,textarea){width:100%;min-width:0;min-height:54px;padding:14px 16px;border:1px solid #b9c8d1;border-radius:12px;background:#fff;color:#102b46;font:inherit}
+.page#questions #question-form textarea{min-height:150px;resize:vertical}
+.page#questions #question-form .button{justify-self:start;min-height:52px;margin:14px 0 0}
+.page#questions #question-message{margin:0;color:#102b46;font-size:.9rem}
+.page#questions .wf-layout>.wf-aside{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,.8fr);align-items:center;gap:12px 36px;margin:20px 0 0;padding:clamp(28px,4vw,46px);border:1px solid #d5ad634d;border-radius:24px;background:radial-gradient(ellipse at 90% 0%,#d5ad6328,transparent 55%),#102b46;color:#fff;box-shadow:0 18px 44px #102b461a}
+.page#questions .wf-aside h2{grid-column:1;grid-row:1;margin:0;color:#fff!important;font:700 clamp(1.6rem,2.7vw,2.4rem)/1.15 Montserrat,system-ui,sans-serif!important}
+.page#questions .wf-aside p{grid-column:1;grid-row:2;margin:0;color:#e5edf1!important;font-size:.95rem;line-height:1.65}
+.page#questions .wf-aside .text-link{grid-column:2;grid-row:1 / span 2;justify-self:end;color:#fff;border-color:#d5ad63;font-weight:700}
+.page#clarifications>.clarifications-intro{max-width:760px;margin:0;color:#40566b;font-size:1.05rem;line-height:1.65}
+.page#clarifications .clarifications-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(300px,.65fr);align-items:start;gap:clamp(22px,3vw,40px);margin:36px 0 0}
+.page#clarifications .clarifications-main{min-width:0;padding:clamp(28px,4vw,48px);border:1px solid #dfe7eb;border-radius:24px;background:#fff;box-shadow:0 16px 44px #102b460d}
+.page#clarifications .clarifications-label{display:inline-flex;margin:0 0 16px;padding:7px 13px;border:1px solid #d5ad6380;border-radius:999px;background:#f5ead5;color:#102b46;font:700 .72rem/1.3 Montserrat,system-ui,sans-serif;letter-spacing:.07em}
+.page#clarifications .clarifications-main h2,.page#clarifications .clarifications-aside h2{margin:0 0 16px;color:#102b46;font:700 clamp(1.8rem,3vw,2.6rem)/1.12 Montserrat,system-ui,sans-serif!important;letter-spacing:-.035em}
+.page#clarifications .clarifications-main>p:not(.clarifications-label){color:#40566b;font-size:1rem;line-height:1.65}
+.page#clarifications #clarification-list{margin-top:24px;padding-top:24px;border-top:1px solid #dfe7eb}
+.page#clarifications #clarification-list .wf-empty{margin:0;padding:22px;border-left:3px solid #d5ad63;border-radius:12px;background:#f5ead5;color:#30475c;line-height:1.65}
+.page#clarifications #clarification-list .wf-row{margin:0 0 14px;padding:22px;border:1px solid #dfe7eb;border-radius:15px;background:#f8fafb}
+.page#clarifications #clarification-list .wf-row strong{color:#87652d;font:700 .78rem Montserrat,system-ui,sans-serif}
+.page#clarifications #clarification-list .wf-row p:first-of-type{color:#102b46;font:700 1.25rem/1.3 Montserrat,system-ui,sans-serif}
+.page#clarifications .clarifications-aside{position:sticky;top:96px;min-width:0;padding:clamp(28px,3vw,40px);border:1px solid #d5ad634d;border-radius:24px;background:radial-gradient(ellipse at 88% 0%,#d5ad632b,transparent 55%),#102b46;color:#fff;box-shadow:0 20px 50px #102b4621}
+.page#clarifications .clarifications-aside .clarifications-label{background:#ffffff0d;border-color:#d5ad6373;color:#d5ad63}
+.page#clarifications .clarifications-aside h2{color:#fff!important;font-size:clamp(1.6rem,2.3vw,2.1rem)!important}
+.page#clarifications .clarifications-aside>p:not(.clarifications-label){color:#e5edf1;font-size:.95rem;line-height:1.65}
+.page#clarifications .clarifications-aside .button{margin-top:18px;min-height:52px}.page#clarifications .clarifications-aside .text-link{margin-top:20px;color:#fff;border-color:#d5ad63;font-weight:700}
+@media(max-width:900px){.page#questions .wf-layout>.wf-card{grid-template-columns:1fr;gap:0}.page#questions #question-form{grid-column:1;grid-row:auto;margin-top:24px}.page#questions .wf-card::after{display:none}.page#clarifications .clarifications-layout{grid-template-columns:minmax(0,1fr) minmax(250px,.7fr);gap:20px}}
+@media(max-width:680px){.page#questions .wf-layout>.wf-card{padding:24px}.page#questions #question-form{padding:22px}.page#questions #question-form .button{width:100%}.page#questions .wf-layout>.wf-aside{grid-template-columns:1fr;padding:26px}.page#questions .wf-aside h2,.page#questions .wf-aside p,.page#questions .wf-aside .text-link{grid-column:1;grid-row:auto;justify-self:start}.page#questions .wf-aside .text-link{margin-top:8px}.page#clarifications .clarifications-layout{grid-template-columns:1fr;gap:22px;margin-top:28px}.page#clarifications .clarifications-main,.page#clarifications .clarifications-aside{padding:26px}.page#clarifications .clarifications-aside{position:static}.page#clarifications .clarifications-aside .button{width:100%}}
+
+/* Explain why subscriber-only controls are unavailable in a new demo session. */
+main#content .page#questions #question-form .question-access-notice { padding:18px 20px; border:1px solid #e5d0a9; border-radius:12px; background:#fffaf0; color:#102b46; }
+main#content .page#questions #question-form .question-access-notice[hidden] { display:none; }
+main#content .page#questions #question-form .question-access-notice strong { font-size:.93rem; }
+main#content .page#questions #question-form .question-access-notice p { margin:8px 0 12px; color:#40566b; font-size:.86rem; line-height:1.6; }
+main#content .page#questions #question-form .question-access-notice a { color:#102b46; font-size:.85rem; font-weight:700; text-underline-offset:4px; }
+main#content .page#questions #question-form :is(textarea,button):disabled { opacity:.55; cursor:not-allowed; }
+
+/* Closing CTA follows the homepage next-step banner. */
+main#content .page#questions{padding-bottom:0!important}
+main#content .page#questions .wf-layout>.questions-next{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:0;width:100vw;max-width:none;min-height:486px;margin:60px 0 0 calc(50% - 50vw);padding:48px max(20px,calc((100vw - 1650px)/2));overflow:hidden;border:0;border-top:1px solid #d5ad63;border-bottom:1px solid #d5ad63;border-radius:0;background:linear-gradient(90deg,rgba(16,43,70,.99) 0%,rgba(16,43,70,.94) 30%,rgba(16,43,70,.58) 67%,rgba(16,43,70,.5) 100%),url('../next-step-meeting.png') center/cover;box-shadow:none}
+main#content .page#questions .questions-next-label{display:inline-flex;margin:0 0 24px;padding:10px 16px;border-left:3px solid #d5ad63;border-radius:0 5px 5px 0;background:#ffffff1a;color:#e1b76c;font:700 .75rem/1.3 Montserrat,system-ui,sans-serif;letter-spacing:.03em}
+main#content .page#questions .questions-next h2{max-width:600px;margin:0 0 20px;color:#fff;font-size:clamp(2.6rem,4vw,4.5rem)!important;line-height:1.08!important;letter-spacing:-.04em}
+main#content .page#questions .questions-next p{max-width:590px;margin:0;color:#fff!important;font-size:1rem;line-height:1.7}
+main#content .page#questions .questions-next .button{align-self:flex-start;margin:26px 0 0}
+@media(max-width:680px){main#content .page#questions .wf-layout>.questions-next{min-height:430px;margin-top:40px;padding:56px 20px;background:linear-gradient(90deg,rgba(16,43,70,.97),rgba(16,43,70,.72)),url('../next-step-meeting.png') center/cover}main#content .page#questions .questions-next h2{font-size:clamp(2.3rem,9vw,3.2rem)!important}}
+
+/* Question form and subscription guidance */
+main#content .page#questions #question-form{gap:10px;padding:clamp(24px,3vw,38px);border:1px solid #e6dfd1;border-radius:20px;background:#faf6ee}
+main#content .page#questions #question-form .question-access-notice:not([hidden]){display:block;margin:0 0 12px;padding:24px;border:1px solid #ead9ba;border-left:3px solid #d5ad63;border-radius:0 14px 14px 0;background:#fff;box-shadow:0 8px 24px rgba(16,43,70,.04)}
+main#content .page#questions #question-form .question-access-notice strong{display:block;color:#102b46;font:700 1.08rem/1.35 Montserrat,system-ui,sans-serif}
+main#content .page#questions #question-form .question-access-notice p{max-width:50ch;margin:10px 0 18px;color:#40566b;font-size:.9rem;line-height:1.6}
+main#content .page#questions #question-form .question-access-notice a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 19px;border:1px solid #d5ad63;border-radius:999px;background:#d5ad63;color:#102b46;font:700 .85rem/1.3 Montserrat,system-ui,sans-serif;text-decoration:none;transition:background-color .2s,border-color .2s}
+main#content .page#questions #question-form .question-access-notice a:hover{background:#e5c889;border-color:#e5c889}
+main#content .page#questions #question-form label{margin-top:12px;font-size:.88rem}
+main#content .page#questions #question-form textarea{min-height:150px;line-height:1.6}
+main#content .page#questions #question-form :is(textarea,button):disabled{opacity:.68}
+main#content .page#questions #question-form .brand-select-trigger:disabled{opacity:.72;background:#f4f6f7;color:#526779}
+main#content .page#questions #question-form textarea:disabled{background:#f4f6f7;color:#526779}
+main#content .page#questions #question-form .button{margin-top:14px}
+@media(max-width:680px){main#content .page#questions #question-form{padding:22px}main#content .page#questions #question-form .question-access-notice:not([hidden]){padding:20px}main#content .page#questions #question-form .question-access-notice a{width:100%}}
+@media(prefers-reduced-motion:reduce){main#content .page#questions #question-form .question-access-notice a{transition:none}}
+main#content .page#questions #question-form .question-access-notice a{gap:10px}
+
+/* Integrate the access message into the form rather than a nested card. */
+main#content .page#questions #question-form .question-access-notice:not([hidden]){margin:0 0 12px;padding:0 0 24px;border:0;border-bottom:1px solid #e2d5bf;border-radius:0;background:transparent;box-shadow:none}
+main#content .page#questions #question-form .question-access-notice strong::before{content:'';display:block;width:38px;height:3px;margin-bottom:16px;border-radius:2px;background:#d5ad63}
+@media(max-width:680px){main#content .page#questions #question-form .question-access-notice:not([hidden]){padding:0 0 22px}}
+
+/* Align the next action alongside the subscription message. */
+main#content .page#questions #question-form .question-access-notice:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:24px;align-items:center}
+main#content .page#questions #question-form .question-access-notice strong{grid-column:1;grid-row:1}
+main#content .page#questions #question-form .question-access-notice p{grid-column:1;grid-row:2;margin:10px 0 0}
+main#content .page#questions #question-form .question-access-notice a{grid-column:2;grid-row:1 / span 2;align-self:center;white-space:nowrap}
+@media(max-width:1100px){main#content .page#questions #question-form .question-access-notice:not([hidden]){grid-template-columns:1fr}main#content .page#questions #question-form .question-access-notice a{grid-column:1;grid-row:3;justify-self:start;margin-top:18px}}
+@media(max-width:680px){main#content .page#questions #question-form .question-access-notice a{justify-self:stretch}}
+
+/* Clarifications workspace */
+main#content .page#clarifications .clarifications-intro{max-width:720px;line-height:1.7}
+main#content .page#clarifications .clarifications-layout{grid-template-columns:minmax(0,1.25fr) minmax(300px,.65fr);gap:24px;margin-top:36px;align-items:stretch}
+main#content .page#clarifications .clarifications-main{min-height:360px;padding:clamp(30px,4vw,52px);border:1px solid #dce5ea;border-radius:20px;background:linear-gradient(135deg,#fff 65%,#faf6ee);box-shadow:0 18px 48px rgba(16,43,70,.07)}
+main#content .page#clarifications .clarifications-label{display:inline-flex;margin:0 0 22px;padding:8px 14px;border:0;border-left:3px solid #d5ad63;border-radius:0 5px 5px 0;background:#f5ead5;color:#102b46;font:700 .72rem/1.3 Montserrat,system-ui,sans-serif;letter-spacing:.04em}
+main#content .page#clarifications .clarifications-main h2{margin:0 0 16px;color:#102b46;font-size:clamp(2rem,3vw,2.8rem)!important;letter-spacing:-.04em}
+main#content .page#clarifications .clarifications-main>p:not(.clarifications-label){max-width:54ch;margin:0;color:#40566b;line-height:1.7}
+main#content .page#clarifications #clarification-list{margin-top:30px;padding-top:26px;border-top:1px solid #dce5ea}
+main#content .page#clarifications #clarification-list .wf-empty{margin:0;padding:22px 24px;border:1px solid #ead9ba;border-left:3px solid #d5ad63;border-radius:0 12px 12px 0;background:#fbf5e9;color:#30475c;font-size:.95rem;line-height:1.7}
+main#content .page#clarifications #clarification-list .wf-empty a{color:#102b46;font-weight:700;text-underline-offset:4px}
+main#content .page#clarifications #clarification-list .wf-row{margin:0 0 16px;padding:clamp(22px,2.5vw,30px);border:1px solid #dce5ea;border-radius:16px;background:#f8fafb}
+main#content .page#clarifications #clarification-list .wf-row strong{display:inline-block;padding:7px 11px;border-radius:5px;background:#f5ead5;color:#785922;font-size:.72rem;letter-spacing:.04em}
+main#content .page#clarifications #clarification-list .wf-row p:first-of-type{margin:16px 0 10px;color:#102b46;font:700 clamp(1.2rem,1.7vw,1.5rem)/1.25 Montserrat,system-ui,sans-serif}
+main#content .page#clarifications #clarification-list .wf-row p:not(:first-of-type){margin:0;color:#40566b;line-height:1.7}
+main#content .page#clarifications .clarifications-aside{position:relative;top:auto;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:360px;padding:clamp(30px,3.5vw,46px);border-radius:20px;background:linear-gradient(0deg,rgba(7,25,46,.97),rgba(16,43,70,.78)),url('../next-step-meeting.png') center/cover;box-shadow:0 18px 48px rgba(16,43,70,.15)}
+main#content .page#clarifications .clarifications-aside .clarifications-label{background:#ffffff1a;color:#e1b76c}
+main#content .page#clarifications .clarifications-aside h2{margin:0 0 16px;color:#fff!important;font-size:clamp(1.8rem,2.5vw,2.3rem)!important}
+main#content .page#clarifications .clarifications-aside>p:not(.clarifications-label){margin:0;color:#e5edf1;line-height:1.7}
+main#content .page#clarifications .clarifications-aside .button{margin:26px 0 0}
+main#content .page#clarifications .clarifications-aside .text-link{display:inline-flex;align-items:center;justify-content:center;min-height:48px;margin:12px 0 0;padding:11px 22px;border:1px solid #fff;border-radius:999px;color:#fff;text-decoration:none;transition:background-color .2s,color .2s}
+main#content .page#clarifications .clarifications-aside .text-link:hover{background:#fff;color:#102b46}
+@media(max-width:850px){main#content .page#clarifications .clarifications-layout{grid-template-columns:1fr;gap:20px}main#content .page#clarifications .clarifications-aside{min-height:300px}}
+@media(max-width:680px){main#content .page#clarifications .clarifications-main,main#content .page#clarifications .clarifications-aside{padding:26px}main#content .page#clarifications .clarifications-aside .button,main#content .page#clarifications .clarifications-aside .text-link{width:100%;text-align:center}}
+@media(prefers-reduced-motion:reduce){main#content .page#clarifications .clarifications-aside .text-link{transition:none}}

@@ -1,0 +1,20 @@
+/* Give every inner-page banner a matching content gap on all breakpoints. */
+.page.section{--banner-height:360px;--banner-top:96px;--banner-gap:48px}
+.page.section::before{height:var(--banner-height)}
+.page.section>h1{min-height:calc(var(--banner-height) - var(--banner-top) - 48px);margin-bottom:var(--banner-gap)!important}
+.page:is(#package,#checkout,#payment,#signin,#register,#kyc,#status,#admin-review,#dashboard,#survey,#survey-confirmation,#account,#profile,#subscription,#billing-history,#contact,#contact-confirmation){--banner-height:320px;--banner-top:64px}
+.page:is(#package,#checkout,#payment,#signin,#register,#kyc,#status,#admin-review,#dashboard,#survey,#survey-confirmation,#account,#profile,#subscription,#billing-history,#contact,#contact-confirmation)::before{height:var(--banner-height)}
+.page:is(#package,#checkout,#payment,#signin,#register,#kyc,#status,#admin-review,#dashboard,#survey,#survey-confirmation,#account,#profile,#subscription,#billing-history,#contact,#contact-confirmation)>h1{min-height:calc(var(--banner-height) - var(--banner-top) - 48px);margin-bottom:var(--banner-gap)}
+.page#contact-confirmation>h1{min-height:calc(var(--banner-height) - var(--banner-top) - 48px)}
+.page#survey-confirmation::before{height:calc(var(--banner-height) + 8px)}
+.page#about>.about-intro{margin-top:0}
+@media(min-width:681px) and (max-width:900px){.page.section{--banner-height:320px}}
+@media(max-width:680px){.page.section{--banner-height:300px;--banner-top:64px;--banner-gap:32px}.page:is(#package,#checkout,#payment,#signin,#register,#kyc,#status,#admin-review,#dashboard,#survey,#survey-confirmation,#account,#profile,#subscription,#billing-history,#contact,#contact-confirmation){--banner-height:280px;--banner-top:48px}.page#about>.about-intro{margin-top:0}}
+
+.breadcrumbs{margin:0 0 32px;font:500 13px/1.5 Arial,sans-serif;color:#68766d}
+.breadcrumbs ol{display:flex;flex-wrap:wrap;align-items:center;gap:8px;list-style:none;padding:0;margin:0}
+.breadcrumbs li+li::before{content:'/';color:#a0aaa1;margin-right:8px}
+.page .breadcrumbs a{color:#50665a;text-decoration:none!important}
+.page .breadcrumbs a:hover{text-decoration:underline!important;text-underline-offset:3px}
+.breadcrumbs [aria-current="page"]{color:#27332b}
+@media(max-width:680px){.breadcrumbs{font-size:12px;margin-bottom:24px}}

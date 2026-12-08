@@ -1,0 +1,40 @@
+/* Dashboard-style pricing workspace; form fields retain their existing behavior. */
+main#content .page#admin-pricing .pricing-workspace { overflow:hidden; margin-top:34px; border:1px solid #e1e8ec; border-radius:22px; background:#fff; box-shadow:0 24px 70px rgba(16,43,70,.09); }
+main#content .page#admin-pricing .pricing-workspace-header { display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:72px; padding:12px clamp(22px,3vw,40px); border-bottom:1px solid #e5ebef; }
+main#content .page#admin-pricing .pricing-workspace-header strong { padding-inline-start:13px; border-inline-start:3px solid #d5ad63; color:#102b46; font-size:1rem; }
+main#content .page#admin-pricing .pricing-workspace-header span { padding:8px 14px; border:1px solid #ead9b8; border-radius:999px; background:#fbf7ef; color:#6f5426; font-size:.75rem; font-weight:700; }
+main#content .page#admin-pricing .pricing-workspace .admin-pricing-layout { display:grid; grid-template-columns:minmax(0,1.45fr) minmax(270px,.65fr); gap:clamp(20px,3vw,36px); align-items:start; margin:0; padding:clamp(22px,3vw,40px); background:#f6f8fa; }
+main#content .page#admin-pricing .pricing-workspace form.fields { max-width:none; margin:0; padding:clamp(26px,3vw,42px); border:1px solid #e1e8ec; border-radius:16px; background:#fff; box-shadow:0 8px 30px rgba(16,43,70,.04); }
+main#content .page#admin-pricing .pricing-workspace form fieldset { min-width:0; }
+main#content .page#admin-pricing .pricing-workspace form fieldset+fieldset { margin-top:30px; padding-top:30px; }
+main#content .page#admin-pricing .pricing-workspace form legend { font-size:clamp(1.25rem,1.6vw,1.55rem)!important; }
+main#content .page#admin-pricing .pricing-workspace form input { box-sizing:border-box; background:#fff; }
+main#content .page#admin-pricing .pricing-workspace .admin-discount-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; clear:both; }
+main#content .page#admin-pricing .pricing-workspace .admin-discount-grid label { min-width:0; margin:0; padding:14px; border:1px solid #e1e8ec; border-radius:12px; background:#f8fafb; }
+main#content .page#admin-pricing .pricing-workspace .admin-discount-grid input { margin-top:9px; }
+main#content .page#admin-pricing .pricing-workspace .admin-period-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-top:18px; }
+main#content .page#admin-pricing .pricing-workspace .admin-period-grid>div { min-width:0; padding:16px; border:1px solid #e1e8ec; border-radius:12px; background:#f8fafb; }
+main#content .page#admin-pricing .pricing-workspace .admin-period-grid label:first-child { margin-top:0; }
+main#content .page#admin-pricing .pricing-workspace .admin-actions { display:flex; align-items:center; flex-wrap:wrap; gap:14px 24px; margin-top:30px; }
+main#content .page#admin-pricing .pricing-workspace #admin-pricing-message { margin:14px 0 0; }
+main#content .page#admin-pricing .pricing-workspace .admin-pricing-aside { position:sticky; top:96px; min-height:320px; padding:clamp(28px,3vw,40px); border-radius:16px; background:linear-gradient(0deg,rgba(7,25,46,.98),rgba(16,43,70,.84) 62%,rgba(16,43,70,.62)),url('../next-step-meeting.png') center/cover; }
+main#content .page#admin-pricing .pricing-workspace .admin-pricing-aside p:not(.checkout-label) { margin:0 0 16px; }
+main#content .page#admin-pricing .pricing-workspace .admin-pricing-aside a { display:inline-flex; margin-top:8px; }
+@media(max-width:1000px) { main#content .page#admin-pricing .pricing-workspace .admin-pricing-layout { grid-template-columns:1fr; } main#content .page#admin-pricing .pricing-workspace .admin-pricing-aside { position:static; min-height:0; } }
+@media(max-width:680px) { main#content .page#admin-pricing .pricing-workspace .admin-pricing-layout { padding:16px; } main#content .page#admin-pricing .pricing-workspace form.fields,main#content .page#admin-pricing .pricing-workspace .admin-pricing-aside { padding:24px 20px; } main#content .page#admin-pricing .pricing-workspace .admin-discount-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } main#content .page#admin-pricing .pricing-workspace .admin-period-grid { grid-template-columns:1fr; } main#content .page#admin-pricing .pricing-workspace .admin-actions { align-items:stretch; flex-direction:column; } main#content .page#admin-pricing .pricing-workspace .admin-actions .button { width:100%; } }
+main#content .page#admin-pricing .pricing-workspace .pricing-aside-actions { display:flex; align-items:center; flex-wrap:wrap; gap:12px; margin-top:24px; }
+main#content .page#admin-pricing .pricing-workspace .pricing-aside-actions a { display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:48px; margin:0; padding:12px 18px; border:1px solid; border-radius:999px; font:700 .83rem/1.25 Montserrat,system-ui,sans-serif; text-decoration:none; text-align:center; transition:background-color .25s,color .25s,transform .25s; }
+main#content .page#admin-pricing .pricing-workspace .pricing-aside-actions .pricing-aside-primary { background:#d5ad63; border-color:#d5ad63; color:#102b46; }
+main#content .page#admin-pricing .pricing-workspace .pricing-aside-actions .pricing-aside-secondary { background:transparent; border-color:#fff; color:#fff; }
+main#content .page#admin-pricing .pricing-workspace .pricing-aside-actions .pricing-aside-primary:hover { background:#e5c889; border-color:#e5c889; transform:translateY(-2px); }
+main#content .page#admin-pricing .pricing-workspace .pricing-aside-actions .pricing-aside-secondary:hover { background:#fff; color:#102b46; transform:translateY(-2px); }
+main#content .page#admin-pricing .pricing-workspace .pricing-aside-actions a:focus-visible { outline:3px solid #f3d59a; outline-offset:4px; }
+@media(max-width:400px) { main#content .page#admin-pricing .pricing-workspace .pricing-aside-actions { align-items:stretch; flex-direction:column; } main#content .page#admin-pricing .pricing-workspace .pricing-aside-actions a { width:100%; } }
+@media(prefers-reduced-motion:reduce) { main#content .page#admin-pricing .pricing-workspace .pricing-aside-actions a { transition:none; } main#content .page#admin-pricing .pricing-workspace .pricing-aside-actions a:hover { transform:none; } }
+@media(min-width:1001px) { main#content .page#admin-pricing .pricing-workspace .admin-pricing-layout { grid-template-columns:minmax(0,1.15fr) minmax(390px,.85fr); } }
+/* Secondary reset action aligned with the primary save action. */
+main#content .page#admin-pricing .pricing-workspace .admin-actions #admin-pricing-reset { display:inline-flex; align-items:center; justify-content:center; min-height:48px; margin:0; padding:12px 22px; border:1px solid #102b46; border-radius:999px; background:transparent; color:#102b46; font:700 .9rem/1.2 Montserrat,system-ui,sans-serif; text-align:center; text-decoration:none; cursor:pointer; transition:background-color .25s,color .25s,transform .25s; }
+main#content .page#admin-pricing .pricing-workspace .admin-actions #admin-pricing-reset:hover { background:#102b46; color:#fff; transform:translateY(-2px); }
+main#content .page#admin-pricing .pricing-workspace .admin-actions #admin-pricing-reset:focus-visible { outline:3px solid #b07818; outline-offset:3px; }
+@media(max-width:680px) { main#content .page#admin-pricing .pricing-workspace .admin-actions #admin-pricing-reset { width:100%; } }
+@media(prefers-reduced-motion:reduce) { main#content .page#admin-pricing .pricing-workspace .admin-actions #admin-pricing-reset { transition:none; } main#content .page#admin-pricing .pricing-workspace .admin-actions #admin-pricing-reset:hover { transform:none; } }

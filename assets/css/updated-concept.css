@@ -1,0 +1,32 @@
+/* Shared details from the updated homepage concept. */
+main#content .page.section>.eyebrow:first-child,main#content .page#admin-content>.admin-content-label{border:0!important;border-inline-start:3px solid #d5ad63!important;border-radius:0 6px 6px 0!important;background:rgba(213,173,99,.12)!important;padding:9px 16px!important;letter-spacing:.06em!important}
+main#content .page.section::before{background-image:linear-gradient(90deg,rgba(7,25,46,.97) 0%,rgba(7,25,46,.87) 48%,rgba(7,25,46,.58) 100%),var(--banner-photo)!important}
+main#content .page:is(#channel,#archive,#analysis,#sample){--banner-photo:url('../stock-perspectives-podcast-hq-faisal.png')}
+main#content .page:is(#dashboard,#questions,#clarifications){--banner-photo:url('../index-insights-podcast-hq-faisal.png')}
+main#content .page:is(#contact,#register,#kyc,#status,#payment,#admin-review){--banner-photo:url('../next-step-meeting.png')}
+main#content .page#about{--banner-photo:url('../founder-refined-portrait.png')}
+main#content .page#about::before{background-position:center,center 35%!important}
+.page#channel .channel-feature-visual{background-image:linear-gradient(140deg,rgba(16,43,70,.08),rgba(16,43,70,.3)),url('../stock-perspectives-podcast-hq-faisal.png')}
+.page#dashboard .dashboard-feature-visual{background-image:linear-gradient(145deg,rgba(16,43,70,.1),rgba(16,43,70,.32)),url('../dashboard-podcast-01-saudi-grain.png')}
+.page#archive .archive-item[data-format="Video"] .archive-thumb{background-image:linear-gradient(145deg,#102b4655,#102b4677),url('../index-insights-podcast-hq-faisal.png')}
+.page#analysis .wf-media-placeholder{background-image:linear-gradient(135deg,#102b46dd,#102b4666),url('../stock-perspectives-podcast-hq-faisal.png')}
+@media(max-width:680px){main#content .page.section::before{background-image:linear-gradient(90deg,rgba(7,25,46,.94),rgba(7,25,46,.78)),var(--banner-photo)!important}}
+
+/* Keep the full portrait visible inside the About banner. */
+main#content .page#about::before{background-color:#07192e!important;background-size:cover,auto 100%!important;background-position:center,right 10% center!important;background-repeat:no-repeat!important}
+@media(max-width:680px){main#content .page#about::before{background-position:center,center center!important}}
+
+/* Extend the portrait's surroundings across the wide banner. */
+main#content .page#about::before{z-index:-2;background-image:linear-gradient(90deg,rgba(7,25,46,.98),rgba(7,25,46,.92) 48%,rgba(7,25,46,.88)),url('../founder-refined-portrait.png')!important;background-size:cover,cover!important;background-position:center,center 32%!important}
+main#content .page#about::after{content:'';display:block!important;position:absolute;top:0;left:auto;right:calc(50% - 50vw);z-index:-1;width:min(720px,100vw);height:600px;pointer-events:none;background:linear-gradient(90deg,rgba(7,25,46,.38),rgba(7,25,46,.34)),url('../founder-refined-portrait.png') center center/auto 100% no-repeat;mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent)}
+@media(max-width:680px){main#content .page#about::before{background-position:center,center 24%!important}main#content .page#about::after{width:100vw;right:calc(50% - 50vw);background-image:linear-gradient(90deg,rgba(7,25,46,.8),rgba(7,25,46,.55)),url('../founder-refined-portrait.png');mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}}
+
+/* Blend the portrait into a continuous, softly lit banner background. */
+main#content .page#about::before{background-image:linear-gradient(90deg,rgba(7,25,46,.96),rgba(7,25,46,.88)),url('../cta-globe-background.png')!important;background-size:cover,cover!important;background-position:center,center!important}
+main#content .page#about::after{width:min(550px,100vw);right:calc(50% - 50vw + 4vw);background-size:cover,auto 100%;mask-image:linear-gradient(90deg,transparent,#000 13%,#000 87%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 13%,#000 87%,transparent)}
+@media(max-width:680px){main#content .page#about::after{width:100vw;right:calc(50% - 50vw);background-size:cover,auto 100%}}
+
+/* Full-width extended About portrait. */
+main#content .page#about::before{z-index:-1;background-image:linear-gradient(90deg,rgba(7,25,46,.96) 0%,rgba(7,25,46,.83) 39%,rgba(7,25,46,.4) 100%),url('../about-banner-formal.png')!important;background-size:cover,cover!important;background-position:center,center center!important}
+main#content .page#about::after{display:none!important}
+@media(max-width:680px){main#content .page#about::before{background-image:linear-gradient(90deg,rgba(7,25,46,.92),rgba(7,25,46,.56)),url('../about-banner-formal.png')!important;background-position:center,68% center!important}}

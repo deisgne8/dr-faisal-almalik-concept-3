@@ -1,0 +1,38 @@
+/* A consistent banner for every inner view. */
+.page.section{--banner-height:330px;position:relative;isolation:isolate;padding-top:48px!important}
+.page.section::before{content:'';display:block!important;position:absolute;z-index:-1;top:0;left:50%;right:auto;transform:translateX(-50%);width:100vw;height:var(--banner-height)!important;background:radial-gradient(ellipse at 85% 15%,rgba(213,173,99,.2),transparent 44%),linear-gradient(120deg,#102b46,#071f3b)!important;border:0;border-radius:0;box-shadow:none}
+.page.section::after,.page.section>.brand-hero-visual{display:none!important}
+.page.section>.eyebrow:first-child,.page#admin-content>.admin-content-label{display:inline-flex!important;align-items:center;margin:0 0 18px!important;padding:7px 15px!important;border:1px solid #d5ad63!important;border-radius:999px;background:rgba(213,173,99,.1)!important;color:#d5ad63!important;font:700 .75rem/1.4 Montserrat,system-ui,sans-serif!important;letter-spacing:.05em!important}
+.page.section>h1,.page#admin-content>h2{display:flex!important;align-items:center;max-width:1200px!important;min-height:112px!important;margin:0 0 14px!important;color:#fff!important;font:800 clamp(2.5rem,4vw,3.8rem)/1.08 Montserrat,system-ui,sans-serif!important;letter-spacing:-.04em!important}
+.page.section>.breadcrumbs{display:block;max-width:100%!important;margin:0 0 83px!important;padding:0!important;color:#e7edf2!important}
+.page.section>.breadcrumbs :is(a,li,span){color:#e7edf2!important}
+.page.section>p:not(.eyebrow):not(.admin-content-label){color:#30475c!important}
+.page#dashboard .dashboard-layout{margin-top:40px!important}
+.page#admin-content>p:not(.admin-content-label){max-width:700px;margin:0 0 40px!important;padding-top:83px;color:#30475c!important}
+@media(max-width:680px){.page.section{--banner-height:320px;padding-top:34px!important}.page.section>.eyebrow:first-child,.page#admin-content>.admin-content-label{font-size:.7rem!important;margin-bottom:14px!important}.page.section>h1,.page#admin-content>h2{min-height:145px!important;margin:0 0 10px!important;font-size:clamp(2rem,8vw,2.7rem)!important}.page.section>.breadcrumbs{margin-bottom:75px!important}.page#admin-content>p:not(.admin-content-label){padding-top:75px}}
+/* Override older page-specific banner and heading dimensions. */
+main#content .page.section::before{height:330px!important}
+main#content .page.section>h1,main#content .page#admin-content>h2{min-height:112px!important}
+@media(max-width:680px){main#content .page.section::before{height:320px!important}main#content .page.section>h1,main#content .page#admin-content>h2{min-height:145px!important}}
+
+.page#admin-content>p:not(.admin-content-label){padding-top:0!important}
+/* Uniform 600px banner at every viewport width. */
+main#content .page.section{padding-top:185px!important}
+main#content .page.section::before{height:600px!important}
+main#content .page.section>.breadcrumbs{margin-bottom:255px!important}
+@media(max-width:680px){main#content .page.section{padding-top:120px!important}main#content .page.section>.breadcrumbs{margin-bottom:290px!important}}
+/* Supplied homepage imagery beneath a consistent navy readability overlay. */
+main#content .page.section{--banner-photo:url('../hero-market-chart.jpg')}
+main#content .page:is(#channel,#questions,#clarifications){--banner-photo:url('../channel-12899112.jpg')}
+main#content .page:is(#archive,#analysis,#sample){--banner-photo:url('../faq-analysis.jpg')}
+main#content .page:is(#package,#checkout,#subscription,#upgrade-payment,#upgrade-confirmation){--banner-photo:url('../cta-trading-chart.jpg')}
+main#content .page:is(#register,#kyc,#kyc-document,#status,#payment,#payment-confirmation,#payment-failed,#admin-review){--banner-photo:url('../consultation-5816290.jpg')}
+main#content .page#about{--banner-photo:url('../cta-globe-background.png')}
+main#content .page.section::before{background-image:linear-gradient(90deg,rgba(7,31,59,.94) 0%,rgba(7,31,59,.83) 48%,rgba(7,31,59,.58) 100%),var(--banner-photo)!important;background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important}
+main#content .page#about::before{background-position:center,center!important}
+@media(max-width:680px){main#content .page.section::before{background-image:linear-gradient(90deg,rgba(7,31,59,.91),rgba(7,31,59,.76)),var(--banner-photo)!important}}
+/* Keep the content-management banner aligned with the shared banner origin. */
+main#content .page#admin-content::before{top:0!important}
+/* The homepage's cursor-following dot field, confined to the shared banner. */
+.inner-banner-dots{position:absolute;top:0;left:50%;z-index:1;width:100vw;height:600px;transform:translateX(-50%);pointer-events:none;background-image:radial-gradient(circle,rgba(255,255,255,.8) 1.2px,transparent 1.6px);background-size:22px 22px;mask-image:radial-gradient(circle 220px at var(--dot-x,-300px) var(--dot-y,-300px),#000,transparent);-webkit-mask-image:radial-gradient(circle 220px at var(--dot-x,-300px) var(--dot-y,-300px),#000,transparent);opacity:.7}
+@media (hover:none),(prefers-reduced-motion:reduce){.inner-banner-dots{display:none}}

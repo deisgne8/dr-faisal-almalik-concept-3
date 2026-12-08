@@ -1,0 +1,24 @@
+.protected-analysis[hidden],[hidden]{display:none!important}
+.page .protected-analysis h2{margin-top:56px}
+.page .protected-analysis h3{margin-top:48px}
+.page fieldset{min-width:0}
+.page .fields input[type="checkbox"]{width:20px!important;height:20px;min-height:20px;padding:0;flex:none}
+.page .notice a{text-decoration:underline}
+.page .panel+.panel{margin-top:16px}
+.page .button-row{gap:16px;flex-wrap:wrap}
+.page#sample .panel h2{margin-top:0}
+html,body{overflow-x:clip}
+/* Conventional wireframe image placeholder cross, without affecting content panels. */
+.market-image,
+.page#about .grid2 .panel {
+  background-image:
+    linear-gradient(to top right, transparent calc(50% - .5px), rgba(110,116,110,.28) 50%, transparent calc(50% + .5px)),
+    linear-gradient(to bottom right, transparent calc(50% - .5px), rgba(110,116,110,.28) 50%, transparent calc(50% + .5px));
+  background-repeat:no-repeat;
+}
+.market-image:not(.pale) {
+  background-image:
+    linear-gradient(to top right, transparent calc(50% - .5px), rgba(205,211,205,.18) 50%, transparent calc(50% + .5px)),
+    linear-gradient(to bottom right, transparent calc(50% - .5px), rgba(205,211,205,.18) 50%, transparent calc(50% + .5px));
+}
+@media(max-width:680px){.page.section>h1{font-size:clamp(36px,10vw,48px);overflow-wrap:anywhere}.page.section::before{height:300px}.page .subnav{gap:12px 20px}.page .subnav a{min-height:44px;display:inline-flex;align-items:center}.page .button-row .button{width:100%}}

@@ -1,0 +1,51 @@
+/* Shared spacing rhythm: 8 / 16 / 24 / 32 / 48 / 64 / 96. */
+:root{--layout-section:96px;--layout-block:48px;--layout-gap:24px}
+.tablet-cta{display:none}
+.page.section{padding-top:96px;padding-bottom:96px}
+.page.section>h1{margin-bottom:64px}
+.page>h2,.page .protected-analysis>h2{margin-top:64px;margin-bottom:24px}
+.page>h3{margin-top:48px;margin-bottom:16px}
+.page>.grid2,.page>.subnav{margin:32px 0 48px}
+.page>.notice{margin:32px 0}
+.page>.panel{margin:24px 0}
+.page form.fields{margin:32px 0;padding:32px}
+.page .panel{padding:32px;min-height:0}
+.page .panel h3{margin:0 0 16px}
+.page .panel p:last-child{margin-bottom:0}
+.page#dashboard .panel,.page#account .panel{min-height:0}
+.page#dashboard .grid2{margin:24px 0}
+.page#dashboard .notice{margin-top:32px}
+.page#channel .channel-identity{font-size:14px;color:#5e6961;margin:24px 0 16px}
+.page#channel>.subnav{margin:0 0 32px;padding:16px 0}
+.page#channel>.notice{margin:24px 0 48px}
+.page#channel>h2{margin-top:48px}
+.page#channel>.panel,.page#archive>.panel{padding:32px}
+.page#about>.about-intro{margin:32px 0 64px;gap:8%;align-items:center}
+.page#about .about-intro .eyebrow{margin-bottom:16px}
+.page#about .about-intro h2{margin:0 0 24px}
+.page#about .about-intro .panel{min-height:440px}
+.about-details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-bottom:48px}
+.about-details section{border-top:1px solid #d0d3cd;padding-top:24px}
+.page .about-details h2{font-size:clamp(25px,2.4vw,32px);margin:0 0 16px}
+.about-details p{color:#626963;line-height:1.65}
+/* Compact banners for workflows; editorial content keeps the larger hero. */
+.page:is(#package,#checkout,#payment,#signin,#register,#kyc,#status,#admin-review,#dashboard,#survey,#survey-confirmation,#account,#profile,#subscription,#billing-history,#contact,#contact-confirmation){padding-top:64px}
+.page:is(#package,#checkout,#payment,#signin,#register,#kyc,#status,#admin-review,#dashboard,#survey,#survey-confirmation,#account,#profile,#subscription,#billing-history,#contact,#contact-confirmation)::before{height:240px}
+.page:is(#package,#checkout,#payment,#signin,#register,#kyc,#status,#admin-review,#dashboard,#survey,#survey-confirmation,#account,#profile,#subscription,#billing-history,#contact,#contact-confirmation)>h1{font-size:clamp(42px,4.3vw,62px);min-height:88px;margin:0 0 64px}
+/* At tablet widths retain the main conversion action alongside navigation. */
+@media(min-width:681px) and (max-width:900px){.primary-nav{gap:12px;font-size:12px}.primary-nav .button-small{display:inline-flex;min-height:44px;padding:10px 12px;font-size:12px}.header-inner{gap:16px}.wordmark{flex:none}.about-details{gap:24px}}
+@media(min-width:681px) and (max-width:800px){.header-inner{min-height:72px}.menu-toggle{display:flex;align-items:center;gap:5px;border:0;background:transparent;color:var(--ink);padding:10px 0;font-size:11px}.menu-toggle span{width:16px;height:1px;background:var(--ink);display:block;position:absolute}.menu-toggle span:nth-child(1){margin-top:-10px}.menu-toggle span:nth-child(3){margin-top:10px}.menu-toggle b{font-weight:400;margin-left:58px}.primary-nav{display:none;position:absolute;left:0;right:0;top:72px;background:#fff;padding:22px 20px 28px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.primary-nav.is-open{display:flex}.primary-nav .nav-link{padding:13px 0}.primary-nav .button-small{margin-top:16px}}
+@media(min-width:681px) and (max-width:800px){.header-inner{justify-content:flex-start}.tablet-cta{display:inline-flex;order:1;margin-left:auto}.menu-toggle{order:2}}
+@media(max-width:680px){
+  .page.section{padding-top:64px;padding-bottom:72px}
+  .page.section>h1{margin-bottom:56px}
+  .page#channel>h1,.page#about>h1{margin-bottom:88px}
+  .page>h2,.page .protected-analysis>h2{margin-top:48px}
+  .page .panel,.page#channel>.panel,.page#archive>.panel,.page form.fields{padding:24px}
+  .page#about>.about-intro{grid-template-columns:1fr;gap:32px;margin:32px 0 48px}
+  .page#about .about-intro .panel{min-height:300px}
+  .about-details{grid-template-columns:1fr;gap:24px;margin-bottom:32px}
+  .page:is(#package,#checkout,#payment,#signin,#register,#kyc,#status,#admin-review,#dashboard,#survey,#survey-confirmation,#account,#profile,#subscription,#billing-history,#contact,#contact-confirmation){padding-top:48px}
+  .page:is(#package,#checkout,#payment,#signin,#register,#kyc,#status,#admin-review,#dashboard,#survey,#survey-confirmation,#account,#profile,#subscription,#billing-history,#contact,#contact-confirmation)::before{height:210px}
+  .page:is(#package,#checkout,#payment,#signin,#register,#kyc,#status,#admin-review,#dashboard,#survey,#survey-confirmation,#account,#profile,#subscription,#billing-history,#contact,#contact-confirmation)>h1{font-size:clamp(36px,9vw,44px);min-height:80px;margin-bottom:56px}
+}

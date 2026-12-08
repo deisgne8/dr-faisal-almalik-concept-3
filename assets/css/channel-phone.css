@@ -1,0 +1,72 @@
+/* Homepage sample-analysis phone, presented as a separate illustrative sample. */
+main#content .page#channel .channel-feature-visual {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 14px; min-height: 550px; padding: 32px 20px; overflow: hidden; background: #fff; color: #102b46;
+}
+main#content .page#channel .channel-sample-rings {
+  position: absolute; top: 50%; left: 50%; width: min(88%, 500px); aspect-ratio: 1;
+  transform: translate(-50%, -50%); border: 1px solid #e6ebf3; border-radius: 50%;
+  box-shadow: inset 0 0 0 40px #fff, inset 0 0 0 41px #e9edf4, inset 0 0 0 80px #fff, inset 0 0 0 81px #e9edf4;
+}
+main#content .page#channel .channel-sample-wave {
+  position: absolute; left: 0; right: 0; top: 46%; height: 38px;
+  background: repeating-linear-gradient(90deg, transparent 0 8px, #d5ad63 8px 11px, transparent 11px 18px);
+  mask-image: linear-gradient(90deg, transparent, #000 25%, #000 75%, transparent); opacity: .75;
+}
+main#content .page#channel .channel-sample-link {
+  position: relative; display: flex; flex-direction: column; align-items: center; gap: 12px;
+  color: #102b46; text-decoration: none;
+}
+main#content .page#channel .channel-sample-phone {
+  position: relative; width: 220px; height: 452px; overflow: hidden;
+  border: 6px solid #172132; border-radius: 36px; background: #102b46;
+  box-shadow: 0 0 0 2px #aeb5bd, 0 10px 24px rgba(16,43,70,.2);
+}
+main#content .page#channel .channel-sample-phone::before {
+  content: ''; position: absolute; z-index: 3; top: 9px; left: 50%; transform: translateX(-50%);
+  width: 60px; height: 16px; border-radius: 999px; background: #080c13;
+}
+main#content .page#channel .channel-sample-phone::after {
+  content: ''; position: absolute; inset: 0; background: linear-gradient(transparent 50%, rgba(0,0,0,.55)); pointer-events: none;
+}
+main#content .page#channel .channel-sample-phone img { display: block; width: 100%; height: 100%; object-fit: cover; }
+main#content .page#channel .channel-sample-phone .channel-phone-top {
+  position: absolute; z-index: 1; top: 34px; left: 15px; color: #fff; font-size: .65rem;
+}
+main#content .page#channel .channel-sample-phone .channel-phone-play {
+  position: absolute; z-index: 2; top: 48%; left: 50%; transform: translate(-50%, -50%);
+  display: grid; place-items: center; width: 52px; height: 52px; padding: 0;
+  border: 1px solid #fff; border-radius: 50%; background: rgba(16,43,70,.35); color: #fff; font-size: 1rem;
+}
+main#content .page#channel .channel-sample-phone .channel-phone-text {
+  position: absolute; z-index: 1; bottom: 42px; left: 12px; display: grid; gap: 4px;
+  color: #fff; font-size: .62rem; line-height: 1.3;
+}
+main#content .page#channel .channel-sample-phone .channel-phone-text span {
+  padding: 0; border: 0; border-radius: 0; background: transparent;
+  color: inherit; font: inherit; letter-spacing: normal;
+}
+main#content .page#channel .channel-sample-phone .channel-phone-nav {
+  position: absolute; z-index: 1; bottom: 0; left: 0; right: 0; padding: 10px;
+  background: #080b10; color: #fff; font-size: .7rem; line-height: 1; text-align: center; white-space: nowrap;
+}
+main#content .page#channel .channel-sample-link .channel-sample-caption {
+  padding: 10px 16px; border: 1px solid #e7d2ad; border-radius: 999px;
+  background: #fff; color: #102b46; font: 600 .78rem/1.4 Montserrat,system-ui,sans-serif;
+}
+main#content .page#channel .channel-sample-link:focus-visible { outline: 3px solid #b07818; outline-offset: 5px; border-radius: 12px; }
+@media(max-width:680px) {
+  main#content .page#channel .channel-feature-visual { min-height: 0; padding: 30px 16px; }
+  main#content .page#channel .channel-sample-phone { width: min(220px, 68vw); height: auto; aspect-ratio: 220 / 452; }
+  main#content .page#channel .channel-sample-rings { width: min(100%, 420px); }
+}
+
+/* The same animated waveform used behind the homepage phone. */
+main#content .page#channel .channel-sample-wave{left:50%;right:auto;top:calc(50% - 20px);z-index:1;display:flex;align-items:center;justify-content:space-between;gap:3px;width:min(660px,100%);height:110px;transform:translate(-50%,-50%);background:none;opacity:1;pointer-events:none;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+main#content .page#channel .channel-sample-wave i{display:block;flex:1 1 0;min-width:1px;max-width:4px;height:var(--wave-height);border-radius:8px;background:#d5ad63;transform-origin:center;animation:channel-sample-wave var(--wave-duration) ease-in-out var(--wave-delay) infinite;animation-play-state:paused;will-change:transform}
+main#content .page#channel .channel-feature-visual.wave-visible .channel-sample-wave i{animation-play-state:running}
+main#content .page#channel .channel-sample-rings{z-index:0;pointer-events:none}
+main#content .page#channel .channel-sample-link{z-index:2}
+@keyframes channel-sample-wave{0%,100%{transform:scaleY(.42)}30%{transform:scaleY(1)}65%{transform:scaleY(.58)}82%{transform:scaleY(.8)}}
+@media(max-width:760px){main#content .page#channel .channel-sample-wave i{max-width:3px}}
+@media(prefers-reduced-motion:reduce){main#content .page#channel .channel-sample-wave i{animation:none;will-change:auto;transform:none}}

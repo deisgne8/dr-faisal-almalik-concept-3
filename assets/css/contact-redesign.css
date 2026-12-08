@@ -1,0 +1,21 @@
+/* Contact view: editorial introduction and clear enquiry form. */
+.page#contact:target{display:grid;grid-template-columns:minmax(280px,.78fr) minmax(0,1.22fr);gap:0 clamp(24px,4vw,56px);align-items:stretch;max-width:none}
+.page#contact>.eyebrow{grid-column:1/-1;grid-row:1;justify-self:start}
+.page#contact>h1{grid-column:1/-1;grid-row:2}
+.page#contact>.breadcrumbs{grid-column:1/-1;grid-row:3}
+.page#contact>p:not(.eyebrow){grid-column:1;grid-row:4;align-self:stretch;max-width:none;min-height:480px;margin:0!important;padding:clamp(28px,4vw,48px);border:1px solid #d5ad634d;border-radius:24px;background:linear-gradient(180deg,rgba(16,43,70,.94) 0%,rgba(16,43,70,.88) 48%,rgba(16,43,70,.50) 100%),url('../faq-analysis.jpg') center/cover;color:#fff!important;box-shadow:0 20px 50px #102b461f;font-size:1.05rem;line-height:1.75}
+.page#contact form.fields.demo{grid-column:2;grid-row:4;display:grid;gap:10px;min-width:0;max-width:none;margin:0;padding:clamp(28px,4vw,48px);border:1px solid #dfe7eb;border-radius:24px;background:#fff;box-shadow:0 16px 44px #102b460d}
+.page#contact form.fields.demo>label{margin:16px 0 0;color:#102b46;font-size:.9rem;font-weight:700;letter-spacing:0;text-transform:none}
+.page#contact form.fields.demo>label:first-child{margin-top:0}
+.page#contact form.fields.demo>input,.page#contact form.fields.demo>textarea{width:100%;min-width:0;min-height:56px;padding:14px 16px;border:1px solid #b9c8d1;border-radius:12px;background:#fff;color:#102b46;font:inherit}
+.page#contact form.fields.demo>textarea{min-height:160px;resize:vertical}
+.page#contact form.fields.demo>.button{justify-self:start;min-height:52px;margin:16px 0 0}
+/* Separate the introduction from the pending contact details for readability. */
+main#content .page#contact>.contact-intro{position:relative;display:flex;flex-direction:column;align-items:flex-start;grid-column:1;grid-row:4;min-width:0;min-height:480px;padding:clamp(28px,4vw,48px);overflow:hidden;border:1px solid #d5ad634d;border-radius:24px;background:linear-gradient(180deg,rgba(16,43,70,.95) 0%,rgba(16,43,70,.88) 48%,rgba(16,43,70,.62) 100%),url('../faq-analysis.jpg') center/cover;color:#fff;box-shadow:0 20px 50px #102b461f}
+main#content .page#contact>.contact-intro::before{content:'';display:block;flex:none;width:44px;height:3px;margin-bottom:26px;background:#d5ad63;border-radius:3px}
+main#content .page#contact>.contact-intro h2{max-width:16ch;margin:0 0 18px;color:#fff;font:700 clamp(1.55rem,2.4vw,2.25rem)/1.18 Montserrat,system-ui,sans-serif;letter-spacing:-.035em}
+main#content .page#contact>.contact-intro p{max-width:42ch;margin:0;color:#e8eef3;font-size:.98rem;line-height:1.7}
+main#content .page#contact>.contact-intro .contact-pending{max-width:100%;margin-top:auto;padding:16px 18px;border:1px solid #d5ad6355;border-radius:12px;background:rgba(7,25,46,.72);color:#f1d7a7;font-size:.82rem;line-height:1.5}
+@media(max-width:900px){.page#contact:target{grid-template-columns:minmax(230px,.7fr) minmax(0,1fr);gap:0 22px}}
+@media(max-width:680px){.page#contact:target{grid-template-columns:1fr;gap:0}.page#contact>p:not(.eyebrow){grid-column:1;grid-row:4;min-height:0;padding:28px 24px}.page#contact form.fields.demo{grid-column:1;grid-row:5;margin:20px 0 0;padding:26px 22px}.page#contact form.fields.demo>.button{width:100%}}
+@media(max-width:680px){main#content .page#contact>.contact-intro{grid-column:1;grid-row:4;min-height:0;padding:30px 24px}main#content .page#contact>.contact-intro::before{margin-bottom:20px}main#content .page#contact>.contact-intro h2{max-width:none}main#content .page#contact>.contact-intro .contact-pending{margin-top:28px}}

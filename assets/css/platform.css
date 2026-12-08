@@ -1,0 +1,56 @@
+/* Shared platform views */
+body{background:#f6f6f2}.site-header{background:#f6f6f2;border-bottom:1px solid #d7ddda}.header-inner{min-height:76px}.appnav{border-top:1px solid #e2e5e1;border-bottom:0;gap:32px;padding:15px 0;overflow-x:auto;flex-wrap:nowrap;white-space:nowrap}.appnav a{text-decoration:none;color:#657170;padding:5px 0}.appnav a:hover,.appnav a:focus-visible{color:#1c3836;text-decoration:underline;text-underline-offset:8px}main.container{min-height:70vh}.page.section{padding:80px 0 120px}.page>h1{max-width:900px;line-height:1.03;margin-bottom:24px}.page>p:not(.eyebrow){font-size:18px;color:#667270;line-height:1.65}.page .eyebrow{color:#526c64;margin-bottom:24px}.page h2{font-size:clamp(32px,4vw,48px);margin-top:56px}.page h3{font-size:22px}.page .grid2{gap:24px;margin:32px 0 48px}.page .panel{background:#fff;border:1px solid #dce1dc;padding:32px;margin:0;min-height:170px}.page .panel h3{margin-top:20px}.page .panel p{color:#687674;font-size:15px}.page .notice{border-left:3px solid #729a8d;background:#e7eeea;padding:24px 28px;margin:36px 0;color:#314c44}.notice a,.page a:not(.button):not(.text-link){text-decoration:underline;text-underline-offset:4px}.page .subnav{border-top:1px solid #d4dcd6;border-bottom:1px solid #d4dcd6;padding:18px 0;margin:36px 0;gap:32px}.page .subnav a{font-size:13px}.page form.fields{max-width:720px;background:#fff;padding:40px;border:1px solid #dce1dc;margin:40px 0}.fields label{font-size:12px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;margin:24px 0 8px}.fields input,.fields select,.fields textarea{min-height:48px;border-color:#bdc9c2;background:#fafbf9}.fields fieldset{border:0;padding:0}.fields fieldset legend{font-size:18px;margin-bottom:8px}.fields fieldset label{display:flex;gap:12px;align-items:center;border-bottom:1px solid #e0e6e2;padding:12px 0;margin:0;letter-spacing:0;text-transform:none;font-size:15px;font-weight:normal}.fields input[type=checkbox]{min-height:auto;width:18px!important;height:18px;accent-color:#315e52}.fields input:focus-visible,.fields select:focus-visible,.fields textarea:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #548c7e;outline-offset:3px}.page table{background:#fff;margin-top:40px;font-size:14px}.page th{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#667270}.page th,.page td{padding:20px}.page .tag{color:#55796d}.page#about .grid2 .panel{min-height:420px;display:grid;place-items:center;background:#c9d4ce;color:#405a52}.page#dashboard .panel:first-child,.page#account .panel:first-child{background:#294641;color:white}.page#dashboard .panel:first-child p,.page#account .panel:first-child p{color:#c5d5ce}.page#analysis>h2:before{content:'—';display:block;color:#a3bcb1;margin-bottom:24px}.page#signin,.page#register,.page#profile,.page#contact{max-width:850px}.page#status .notice,.page#survey-confirmation p{font-size:18px}.site-footer{margin-top:0}@media(max-width:680px){.header-inner{min-height:72px}.appnav{gap:22px;margin-left:16px;width:calc(100% - 16px)}.page.section{padding:56px 0 80px}.page>h1{font-size:46px}.page>p:not(.eyebrow){font-size:16px}.page .panel{padding:24px}.page form.fields{padding:24px}.page .subnav{gap:16px}.page table{font-size:12px}.page th,.page td{padding:10px 5px}.page#about .grid2 .panel{min-height:280px}}
+/* Inner-page visual system: editorial headings, quiet surfaces and clear wayfinding. */
+body{background:#f5f4ef;color:#202220}
+.site-header{background:#fff;border-color:#dedfda;position:relative}
+.appnav{border-color:#ecece8;gap:30px}
+.appnav a{color:#5b625d;min-height:40px;display:flex;align-items:center}
+.appnav a:hover,.appnav a:focus-visible{color:#181a19}
+.page.section{padding-top:96px;padding-bottom:128px;min-height:70vh}
+.page>h1,.page h2,.page h3{font-family:Georgia,serif;font-weight:400;letter-spacing:-.04em}
+.page>h1{font-size:clamp(48px,6.5vw,82px);max-width:890px;line-height:1.05}
+.page>p:not(.eyebrow){color:#626963;max-width:660px;font-size:17px}
+.page .eyebrow{font-size:10px;letter-spacing:.16em;color:#7b817a}
+.page .panel{background:#eeefeb;border:1px solid #d8dbd5;padding:36px;min-height:190px}
+.page .grid2{gap:20px}
+.page .notice{background:#e5e7e2;border-left:2px solid #515b54;color:#303832;padding:24px 28px}
+.page .subnav{border-color:#d0d3cd;gap:28px;padding:20px 0}
+.page .subnav a{color:#414a43;font-weight:600}
+.page form.fields{background:#fafaf7;border:1px solid #d7dad4;padding:40px;max-width:760px}
+.page .fields input,.page .fields select,.page .fields textarea{background:#fff;border:1px solid #c8ccc5;min-height:52px;padding:14px}
+.page .fields label{font-size:11px;letter-spacing:.1em;color:#505952}
+.page .fields fieldset label{font-size:14px;letter-spacing:0}
+.page table{border:1px solid #d8dad5;background:#fafaf7}
+.page th{background:#ebede8}
+.page#about>.grid2{grid-template-columns:1fr 1fr;gap:10%;align-items:start;margin-top:64px}
+.page#about .grid2 h2{font-size:40px;margin-top:0}
+.page#about .grid2 .panel{min-height:520px;background:#dbddda;border:1px solid #c9cdc7;color:#747c75;text-transform:uppercase;font:10px Arial,sans-serif;letter-spacing:.13em;position:relative}
+.page#about .grid2 .panel:after{content:'';position:absolute;inset:18px;border:1px solid #c5c9c4;pointer-events:none}
+.page#channel>.notice,.page#analysis>.notice{margin-top:48px}
+.page#channel>.panel,.page#archive>.panel{padding:40px;border-top:2px solid #242b26;background:#f0f1ed}
+.page#analysis>h2{margin-top:88px;max-width:740px}
+.page#analysis>h3{margin-top:64px;border-top:1px solid #cdd1ca;padding-top:24px}
+.page#package form,.page#checkout .panel,.page#payment .notice{max-width:760px}
+.page#dashboard .panel:first-child,.page#account .panel:first-child{background:#252a27;color:#fff;border-color:#252a27}
+.page#dashboard .panel:first-child p,.page#account .panel:first-child p{color:#c2c9c2}
+.page#dashboard .panel,.page#account .panel{min-height:240px}
+.page#dashboard .notice{margin-top:48px}
+.page#kyc .panel h3{margin-top:0}
+.page#kyc .grid2{margin:48px 0}
+.page#terms,.page#privacy,.page#risk{max-width:900px}
+.page#terms>p:not(.eyebrow),.page#privacy>p:not(.eyebrow),.page#risk>p:not(.eyebrow){border-top:1px solid #d0d3cd;padding-top:32px;margin-top:40px}
+.site-footer{background:#202321}
+@media(max-width:900px){.page.section{padding:72px 0 96px}.page#about>.grid2{gap:40px}.page#about .grid2 .panel{min-height:380px}}
+@media(max-width:680px){.appnav{gap:20px}.page.section{padding:56px 0 80px}.page>h1{font-size:clamp(42px,12vw,54px)}.page>p:not(.eyebrow){font-size:16px}.page .panel{padding:24px}.page form.fields{padding:24px}.page#about>.grid2{grid-template-columns:1fr;gap:32px}.page#about .grid2 .panel{min-height:300px}.page#channel>.panel,.page#archive>.panel{padding:24px}.page#dashboard .panel,.page#account .panel{min-height:190px}.page table{font-size:12px}.page th,.page td{padding:12px 6px}}
+
+/* Editorial page banners: a restrained dark field and spacious serif titles. */
+.page.section{position:relative;isolation:isolate;padding-top:112px}
+.page.section::before{content:"";position:absolute;z-index:-1;top:0;left:50%;width:100vw;height:clamp(300px,28vw,400px);transform:translateX(-50%);background:#1d1e1d}
+.page.section>.eyebrow:first-child{color:#adb1ac;position:relative;z-index:1}
+.page.section>h1{color:#f7f7f3;min-height:180px;display:flex;align-items:center;margin:0 0 88px;max-width:900px}
+.page.section>h1 .tag{color:#bec4bd;margin-left:20px}
+.page#about>.grid2{margin-top:0}
+.page#analysis>h1,.page#channel>h1{align-items:center}
+.page#dashboard>h1,.page#account>h1,.page#signin>h1,.page#register>h1,.page#profile>h1,.page#subscription>h1,.page#billing-history>h1,.page#checkout>h1,.page#payment>h1,.page#survey>h1,.page#survey-confirmation>h1,.page#status>h1,.page#contact-confirmation>h1{min-height:140px}
+.page#dashboard::before,.page#account::before,.page#signin::before,.page#register::before,.page#profile::before,.page#subscription::before,.page#billing-history::before,.page#checkout::before,.page#payment::before,.page#survey::before,.page#survey-confirmation::before,.page#status::before,.page#contact-confirmation::before{height:clamp(270px,24vw,340px)}
+@media(max-width:680px){.page.section{padding-top:64px}.page.section::before{height:280px}.page.section>h1{min-height:130px;margin-bottom:72px}.page#dashboard::before,.page#account::before,.page#signin::before,.page#register::before,.page#profile::before,.page#subscription::before,.page#billing-history::before,.page#checkout::before,.page#payment::before,.page#survey::before,.page#survey-confirmation::before,.page#status::before,.page#contact-confirmation::before{height:250px}.page#dashboard>h1,.page#account>h1,.page#signin>h1,.page#register>h1,.page#profile>h1,.page#subscription>h1,.page#billing-history>h1,.page#checkout>h1,.page#payment>h1,.page#survey>h1,.page#survey-confirmation>h1,.page#status>h1,.page#contact-confirmation>h1{min-height:110px}}

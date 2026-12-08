@@ -1,0 +1,159 @@
+/* Dashboard workspace, using the homepage library as the visual reference. */
+main#content .page#dashboard .dashboard-layout {
+  grid-template-columns: 240px minmax(0, 1fr);
+  border-color: #e1e8ec;
+  border-radius: 22px;
+  box-shadow: 0 24px 70px rgba(16, 43, 70, .09);
+}
+main#content .page#dashboard .dashboard-workspace-header {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 72px;
+  padding: 12px clamp(22px, 3vw, 40px);
+  border-bottom: 1px solid #e5ebef;
+  background: #fff;
+}
+main#content .page#dashboard .dashboard-workspace-header strong {
+  display: block; padding-left: 13px; border-left: 3px solid #d5ad63;
+  color: #102b46; font-size: 1rem; line-height: 1.4;
+}
+main#content .page#dashboard .dashboard-workspace-header a {
+  display: inline-flex; align-items: center; gap: 12px; min-height: 40px;
+  padding: 9px 16px; border: 1px solid #ead9b8; border-radius: 999px;
+  background: #fbf7ef; color: #102b46; font-size: .8rem; font-weight: 700; text-decoration: none;
+  transition: background .2s, border-color .2s;
+}
+main#content .page#dashboard .dashboard-workspace-header a:hover { background: #f5ead5; border-color: #d5ad63; }
+main#content .page#dashboard .dashboard-workspace-header a span { color: #b38332; font-size: 1rem; }
+main#content .page#dashboard .dashboard-workspace-header a:focus-visible { outline: 3px solid #b07818; outline-offset: 4px; }
+main#content .page#dashboard .dashboard-library-nav { padding: 28px 14px; background: #f4f6f9; }
+main#content .page#dashboard .dashboard-main { gap: 34px; padding: clamp(28px, 3vw, 44px); }
+main#content .page#dashboard .dashboard-main > .dashboard-block:first-child { order: 0; }
+main#content .page#dashboard .dashboard-main > .dashboard-analysis { order: 1; }
+main#content .page#dashboard .dashboard-main > .dashboard-sidebar { order: 2; }
+main#content .page#dashboard .dashboard-heading { margin-bottom: 18px; }
+main#content .page#dashboard .dashboard-heading h2 { font-size: clamp(1.5rem, 2vw, 2rem) !important; }
+main#content .page#dashboard .dashboard-channels {
+  overflow: hidden; border: 1px solid #eadbc2; border-radius: 14px;
+  background: linear-gradient(110deg, #fbf8f3, #f5ead5);
+}
+main#content .page#dashboard .dashboard-channel-copy { gap: 20px; padding: 22px 24px; }
+main#content .page#dashboard #dashboard-channels { color: #38516a; }
+main#content .page#dashboard .dashboard-channel-list { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+main#content .page#dashboard .dashboard-channel-list li { max-width: 100%; margin: 0; padding: 0; border: 0; background: transparent; }
+main#content .page#dashboard .dashboard-channel-list a {
+  display: inline-flex; align-items: center; gap: 10px; max-width: 100%; min-height: 48px; padding: 9px 16px;
+  border: 1px solid #e5d3b0; border-inline-start: 3px solid #d5ad63; border-radius: 12px;
+  background: linear-gradient(100deg, #fffaf0, #fff); box-shadow: 0 4px 12px rgba(16,43,70,.05);
+  color: #102b46; font-size: .84rem; font-weight: 700; text-decoration: none; overflow-wrap: anywhere;
+}
+main#content .page#dashboard .dashboard-channel-list a::before {
+  content: '✓'; display: grid; place-items: center; flex: none; width: 24px; height: 24px;
+  border: 1px solid #e3c991; border-radius: 50%; background: #f5ead5; color: #102b46; font-size: .75rem; line-height: 1;
+}
+main#content .page#dashboard .dashboard-channel-list a:hover { border-color: #b38332; background: #fbf7ef; }
+main#content .page#dashboard .dashboard-channel-list a:focus-visible { outline: 3px solid #b07818; outline-offset: 3px; }
+main#content .page#dashboard .dashboard-feature,
+main#content .page#dashboard .dashboard-feature-copy { min-height: 300px; }
+main#content .page#dashboard .dashboard-feature { border-radius: 14px; }
+main#content .page#dashboard .dashboard-feature-visual {
+  background: linear-gradient(90deg, rgba(7,25,46,.95), rgba(7,25,46,.72) 38%, rgba(7,25,46,.24) 80%), url('../dashboard-podcast-01-saudi-grain.png') center 22% / cover;
+}
+main#content .page#dashboard .dashboard-feature-copy { padding: clamp(26px, 3vw, 38px); }
+main#content .page#dashboard .dashboard-feature-copy h3 { font-size: clamp(1.35rem, 2vw, 1.8rem) !important; }
+main#content .page#dashboard .dashboard-main > .dashboard-sidebar {
+  grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;
+}
+main#content .page#dashboard .dashboard-sidebar > .dashboard-side-block:last-child { grid-column: auto; }
+main#content .page#dashboard .dashboard-sidebar > .dashboard-side-block,
+main#content .page#dashboard .dashboard-sidebar > .dashboard-side-block:nth-child(n) {
+  display: flex; flex-direction: column; align-items: flex-start; min-height: 0;
+  padding: 24px; border-radius: 14px; background: #f8fafb;
+}
+main#content .page#dashboard .dashboard-sidebar > .dashboard-side-block:first-child {
+  grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center; column-gap: clamp(24px, 4vw, 56px); padding: 26px 28px; background: #102b46;
+}
+main#content .page#dashboard .dashboard-sidebar > .dashboard-side-block:first-child::before { grid-column: 1; }
+main#content .page#dashboard .dashboard-sidebar > .dashboard-side-block:first-child h2,
+main#content .page#dashboard .dashboard-sidebar > .dashboard-side-block:first-child p { grid-column: 1; }
+main#content .page#dashboard .dashboard-sidebar > .dashboard-side-block:first-child .dashboard-status { justify-self: start; }
+main#content .page#dashboard .dashboard-sidebar > .dashboard-side-block:first-child a {
+  grid-column: 2; grid-row: 2 / 5; align-self: center; margin: 0; white-space: nowrap;
+}
+main#content .page#dashboard .dashboard-sidebar > .dashboard-side-block::before { margin-bottom: 12px; }
+main#content .page#dashboard .dashboard-sidebar h2 { display: block; min-height: 0; margin: 0 0 10px; font-size: 1rem !important; }
+main#content .page#dashboard .dashboard-sidebar p:not(.dashboard-kicker) {
+  max-width: none; margin: 0 0 14px; font-size: .84rem; line-height: 1.55;
+}
+main#content .page#dashboard .dashboard-sidebar a.text-link { min-height: 0; margin-top: auto; padding: 6px 0; }
+main#content .page#dashboard .dashboard-question-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin-top: auto; }
+main#content .page#dashboard .dashboard-question-links a.text-link { flex: 0 0 auto; margin: 0; white-space: nowrap; }
+@media (max-width: 1100px) {
+  main#content .page#dashboard .dashboard-main > .dashboard-sidebar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  main#content .page#dashboard .dashboard-sidebar > .dashboard-side-block:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 900px) {
+  main#content .page#dashboard .dashboard-layout { grid-template-columns: 195px minmax(0,1fr); }
+  main#content .page#dashboard .dashboard-main { padding: 28px 24px; }
+  main#content .page#dashboard .dashboard-main > .dashboard-sidebar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+  main#content .page#dashboard .dashboard-layout { grid-template-columns: 1fr; }
+  main#content .page#dashboard .dashboard-workspace-header { min-height: 64px; padding: 10px 18px; }
+  main#content .page#dashboard .dashboard-library-nav { padding: 12px 14px; }
+  main#content .page#dashboard .dashboard-main { gap: 28px; padding: 24px 18px; }
+  main#content .page#dashboard .dashboard-channel-copy { padding: 20px; }
+  main#content .page#dashboard .dashboard-feature, main#content .page#dashboard .dashboard-feature-copy { min-height: 300px; }
+  main#content .page#dashboard .dashboard-feature-copy { padding: 65px 22px 24px; }
+  main#content .page#dashboard .dashboard-main > .dashboard-sidebar { grid-template-columns: 1fr; }
+  main#content .page#dashboard .dashboard-sidebar > .dashboard-side-block:last-child { grid-column: auto; }
+  main#content .page#dashboard .dashboard-sidebar > .dashboard-side-block:first-child { grid-template-columns: 1fr; }
+  main#content .page#dashboard .dashboard-sidebar > .dashboard-side-block:first-child a {
+    grid-column: 1; grid-row: auto; justify-self: start; white-space: normal;
+  }
+}
+
+/* Decorative podcast callout, matching the homepage preview. */
+main#content .page#dashboard .dashboard-podcast-callout{position:absolute;right:18px;bottom:18px;z-index:2;display:flex;align-items:center;gap:12px;max-width:calc(100% - 36px);padding:15px 17px;border:1px solid #577086;border-radius:14px;background:#102b46;color:#fff;box-shadow:0 12px 30px rgba(7,25,46,.2);pointer-events:none}
+main#content .page#dashboard .dashboard-podcast-icon{display:grid;place-items:center;flex:none;width:39px;height:39px;border:1px solid #d5ad6370;border-radius:50%;color:#e1c38c}
+main#content .page#dashboard .dashboard-podcast-icon svg{width:18px;height:18px}
+main#content .page#dashboard .dashboard-podcast-label{display:block;margin:0 0 7px;color:#a8b6d4;font:500 8px/1.2 Montserrat,system-ui,sans-serif;letter-spacing:.1em}
+main#content .page#dashboard .dashboard-podcast-callout strong{display:block;color:#fff;font:600 14px/1.25 Montserrat,system-ui,sans-serif;letter-spacing:-.02em}
+main#content .page#dashboard .dashboard-podcast-bars{display:flex;align-items:center;gap:3px;height:17px;margin-top:8px}
+main#content .page#dashboard .dashboard-podcast-bars i{display:block;width:3px;height:6px;border-radius:3px;background:#d5ad63;transform-origin:center;animation:dashboard-podcast-beat 1.2s ease-in-out infinite}
+main#content .page#dashboard .dashboard-podcast-bars i:nth-child(2n){height:11px;animation-delay:-.25s;animation-duration:1s}
+main#content .page#dashboard .dashboard-podcast-bars i:nth-child(3n){height:17px;animation-delay:-.55s;animation-duration:1.4s}
+main#content .page#dashboard .dashboard-podcast-bars i:nth-child(4n){animation-delay:-.8s;animation-duration:1.1s}
+@keyframes dashboard-podcast-beat{0%,100%{transform:scaleY(.4)}35%{transform:scaleY(1)}70%{transform:scaleY(.65)}}
+@media(min-width:1101px){main#content .page#dashboard .dashboard-feature-copy{padding-right:260px}}
+@media(max-width:1100px){main#content .page#dashboard .dashboard-podcast-callout{position:relative;right:auto;bottom:auto;justify-self:end;margin:0 18px 18px}}
+@media(max-width:680px){main#content .page#dashboard .dashboard-podcast-callout{max-width:calc(100% - 36px);padding:12px 14px}main#content .page#dashboard .dashboard-podcast-icon{width:34px;height:34px}main#content .page#dashboard .dashboard-podcast-callout strong{font-size:13px}}
+@media(prefers-reduced-motion:reduce){main#content .page#dashboard .dashboard-podcast-bars i{animation:none}}
+
+/* Selected channels: compact and easy to scan. */
+main#content .page#dashboard .dashboard-main { gap: 40px; }
+main#content .page#dashboard .dashboard-channels { background: #fbf8f2; }
+main#content .page#dashboard .dashboard-channel-copy { padding: 18px 22px; }
+main#content .page#dashboard #dashboard-channels { min-width: 0; }
+main#content .page#dashboard .dashboard-channel-list a {
+  min-height: 46px; padding: 9px 14px; border: 1px solid #e5d3b0;
+  border-radius: 10px; background: #fff; box-shadow: none; font-size: .92rem;
+}
+main#content .page#dashboard .dashboard-channel-copy:has(.dashboard-channel-list) > .button {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 12px 22px; border: 1px solid #102b46;
+  border-radius: 999px; background: transparent; color: #102b46;
+  transition: background .2s, color .2s, border-color .2s;
+}
+main#content .page#dashboard .dashboard-channel-copy:has(.dashboard-channel-list) > .button:hover {
+  background: #102b46; color: #fff;
+}
+@media (max-width: 680px) {
+  main#content .page#dashboard .dashboard-main { gap: 30px; }
+  main#content .page#dashboard .dashboard-channel-copy { padding: 18px; }
+  main#content .page#dashboard .dashboard-channel-copy:has(.dashboard-channel-list) > .button { width: auto; max-width: 100%; }
+}

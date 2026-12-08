@@ -1,0 +1,11 @@
+/* Forward arrows use the homepage's glyph, inherited typography and motion. */
+main#content .page :is(a,button) .direction-arrow,
+.site-header :is(a,button) .direction-arrow{display:inline-block;flex:none;margin:0;font:inherit;line-height:1;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+main#content .page :is(a,button):hover .direction-arrow,
+.site-header :is(a,button):hover .direction-arrow{transform:translateX(5px)}
+main#content .page#channel .channel-nav a::after{content:'→';font:inherit;color:#9a732e;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+main#content .page#channel .channel-nav a:is([aria-current="true"],[aria-selected="true"])::after{color:#d5ad63}
+main#content .page#channel .channel-nav a:hover::after{transform:translateX(5px)}
+main#content .page :is(a,button).button::after,.site-header a.button::after{font:inherit;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+main#content .page :is(a,button).button:not(:disabled):hover::after,.site-header a.button:hover::after{transform:translateX(5px)}
+@media(prefers-reduced-motion:reduce){main#content .page :is(a,button) .direction-arrow,.site-header :is(a,button) .direction-arrow,main#content .page#channel .channel-nav a::after,main#content .page .button::after,.site-header .button::after{transition:none!important}main#content .page :is(a,button):hover .direction-arrow,.site-header :is(a,button):hover .direction-arrow,main#content .page#channel .channel-nav a:hover::after,main#content .page .button:hover::after,.site-header .button:hover::after{transform:none!important}}

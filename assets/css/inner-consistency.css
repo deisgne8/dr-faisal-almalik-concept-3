@@ -1,0 +1,8 @@
+/* Section markers use the updated homepage's gold-edged label treatment. */
+main#content .page :is(.application-label,.checkout-label,.subscription-label,.review-label,.clarifications-label,.archive-kicker,.analysis-kicker,.package-summary-kicker){border:0;border-inline-start:3px solid #d5ad63;border-radius:0 6px 6px 0;letter-spacing:.06em}
+/* Keep fieldset titles inside the cards while retaining semantic legends. */
+main#content .page#package #package-form .package-step>legend,
+main#content .page#kyc .kyc-workspace #kyc-form>fieldset>legend{float:left;width:100%;max-width:100%;margin:0 0 24px;padding:0}
+main#content .page#package #package-form .package-step>legend+*,
+main#content .page#kyc .kyc-workspace #kyc-form>fieldset>legend+*{clear:both}
+@media(max-width:680px){main#content .page#package #package-form .package-step>legend,main#content .page#kyc .kyc-workspace #kyc-form>fieldset>legend{margin-bottom:20px}}

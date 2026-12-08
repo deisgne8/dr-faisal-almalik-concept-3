@@ -1,0 +1,6 @@
+/* Outlined secondary return action for admin workspaces. */
+main#content .page .admin-return-button { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:12px 22px; border:1px solid #102b46; border-radius:999px; background:transparent; color:#102b46; font:700 .9rem/1.2 Montserrat,system-ui,sans-serif; text-align:center; text-decoration:none; transition:background-color .25s,color .25s,transform .25s; }
+main#content .page .admin-return-button:hover { background:#102b46; color:#fff; transform:translateY(-2px); }
+main#content .page .admin-return-button:focus-visible { outline:3px solid #b07818; outline-offset:3px; }
+@media(max-width:480px) { main#content .page .admin-return-button { width:100%; } }
+@media(prefers-reduced-motion:reduce) { main#content .page .admin-return-button { transition:none; } main#content .page .admin-return-button:hover { transform:none; } }

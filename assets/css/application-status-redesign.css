@@ -1,0 +1,58 @@
+/* Application status: prominent current state, review details and journey cards. */
+.page#status>.status-intro{max-width:760px;margin:0;color:#40566b;font-size:1.05rem;line-height:1.65}
+.page#status .application-layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(300px,.68fr);align-items:stretch;gap:24px;margin:36px 0 0}
+.page#status .application-main{display:contents}
+.page#status .application-card{grid-column:1;grid-row:1;min-width:0;margin:0;padding:clamp(28px,4vw,52px);border:1px solid #dfe7eb;border-radius:24px;background:#fff;box-shadow:0 16px 44px #102b460d}
+.page#status .application-label{display:inline-flex;margin:0 0 18px;padding:7px 13px;border:1px solid #d5ad6380;border-radius:999px;background:#f5ead5;color:#102b46;font:700 .72rem/1.3 Montserrat,system-ui,sans-serif;letter-spacing:.07em}
+.page#status .application-card h2,.page#status .application-aside h2,.page#status .application-steps h2{margin:0 0 18px;color:#102b46;font:700 clamp(1.8rem,3vw,2.7rem)/1.12 Montserrat,system-ui,sans-serif!important;letter-spacing:-.035em}
+.page#status .application-current{display:flex;align-items:center;gap:14px;margin:24px 0 20px;padding:20px 22px;border:1px solid #e5d6b9;border-left:4px solid #d5ad63;border-radius:14px;background:#f5ead5;color:#102b46;font-size:1rem;font-weight:700;line-height:1.55}
+.page#status .application-card>p:not(.application-label){max-width:620px;margin:0;color:#40566b;font-size:1rem;line-height:1.65}
+.page#status .application-card>.button{margin:24px 0 0;min-height:52px}
+.page#status .application-actions{margin-top:16px}.page#status .application-actions .text-link{color:#102b46;border-color:#d5ad63;font-weight:700}
+.page#status .application-aside{grid-column:2;grid-row:1;min-width:0;margin:0;padding:clamp(28px,3vw,42px);border:1px solid #d5ad634d;border-radius:24px;background:radial-gradient(ellipse at 88% 0%,#d5ad6328,transparent 55%),#102b46;color:#fff;box-shadow:0 20px 50px #102b4621}
+.page#status .application-aside .application-label{background:#ffffff0d;border-color:#d5ad6373;color:#d5ad63}
+.page#status .application-aside h2{color:#fff!important;font-size:clamp(1.6rem,2.3vw,2.1rem)!important}
+.page#status .application-aside>p:not(.application-label){margin:0;color:#e7edf1!important;font-size:.95rem;line-height:1.7}
+.page#status .application-aside .text-link{display:inline-flex;margin-top:24px;color:#fff;border-color:#d5ad63;font-weight:700}
+.page#status .application-steps{grid-column:1/-1;grid-row:2;margin:clamp(38px,5vw,70px) 0 0}
+.page#status .application-steps h2{font-size:clamp(2rem,3.5vw,3.4rem)!important}
+.page#status .application-steps ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:28px 0 0;padding:0;border:0;list-style:none}
+.page#status .application-steps li,.page#status .application-steps li+li{display:flex;flex-direction:column;gap:24px;min-width:0;min-height:240px;margin:0;padding:28px;border:1px solid #dfe7eb;border-radius:20px;background:#fff;box-shadow:0 12px 32px #102b4609}
+.page#status .application-steps li:first-child{background:#f5ead5;border-color:#f0e1c6}
+.page#status .application-step-number{display:grid;place-items:center;flex:none;width:44px;height:44px;margin:0;border:1px solid #d5ad63;border-radius:50%;background:#102b46;color:#d5ad63;font:700 .8rem Montserrat,system-ui,sans-serif}
+.page#status .application-steps li h3{margin:0 0 10px;color:#102b46;font:700 1.2rem/1.25 Montserrat,system-ui,sans-serif!important;letter-spacing:-.02em}
+.page#status .application-steps li p{margin:0;color:#40566b;font-size:.92rem;line-height:1.65}
+@media(max-width:900px){.page#status .application-layout{grid-template-columns:minmax(0,1fr) minmax(250px,.7fr);gap:20px}.page#status .application-steps ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.page#status .application-layout{grid-template-columns:1fr;gap:20px;margin-top:28px}.page#status .application-card,.page#status .application-aside{grid-column:1;grid-row:auto;padding:26px}.page#status .application-steps{grid-column:1;grid-row:auto;margin-top:36px}.page#status .application-steps ol{grid-template-columns:1fr;gap:12px}.page#status .application-steps li,.page#status .application-steps li+li{min-height:0;gap:18px;padding:24px}.page#status .application-card>.button{width:100%}}
+
+/* Application status workspace */
+main#content .page#status .application-layout{grid-template-columns:minmax(0,1.35fr) minmax(300px,.65fr);gap:22px;margin-top:42px}
+main#content .page#status .application-card{position:relative;overflow:hidden;padding:clamp(30px,4vw,54px);border-radius:20px;background:linear-gradient(135deg,#fff 65%,#f9f4ea);box-shadow:0 18px 48px rgba(16,43,70,.07)}
+main#content .page#status .application-card:before{content:"";display:block;width:44px;height:3px;margin-bottom:26px;background:#d5ad63;border-radius:2px}
+main#content .page#status .application-label{padding:8px 14px;border:0;border-left:3px solid #d5ad63;border-radius:0 5px 5px 0;background:#f5ead5;letter-spacing:.04em}
+main#content .page#status .application-current{max-width:680px;margin:26px 0 20px;padding:20px 22px;border:1px solid #ead8b6;border-left:3px solid #d5ad63;border-radius:0 12px 12px 0;background:#fbf5e9}
+main#content .page#status .application-card>.button{display:inline-flex;vertical-align:middle;margin:28px 12px 0 0}
+main#content .page#status .application-actions{display:inline-flex;align-items:center;flex-wrap:wrap;gap:12px;margin:28px 0 0;vertical-align:middle}
+main#content .page#status .application-actions .text-link,main#content .page#status .application-aside .text-link{display:inline-flex;align-items:center;justify-content:center;min-height:48px;margin:0;padding:11px 23px;border:1px solid #102b46;border-radius:999px;color:#102b46;text-decoration:none;transition:background .2s,color .2s}
+main#content .page#status .application-actions .text-link:hover{background:#102b46;color:#fff}
+main#content .page#status .application-aside{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:340px;padding:clamp(30px,3vw,44px);border-radius:20px;background:linear-gradient(0deg,rgba(7,25,46,.96),rgba(16,43,70,.79)),url('../next-step-meeting.png') center/cover;box-shadow:0 18px 48px rgba(16,43,70,.15)}
+main#content .page#status .application-aside .application-label{background:#ffffff1c;color:#e1b76c;border-left-color:#d5ad63}
+main#content .page#status .application-aside .text-link{margin-top:28px;border-color:#fff;color:#fff}
+main#content .page#status .application-aside .text-link:hover{background:#fff;color:#102b46}
+main#content .page#status .application-steps{margin-top:clamp(36px,4vw,58px)}
+main#content .page#status .application-steps ol{gap:18px;margin-top:30px}
+main#content .page#status .application-steps li,main#content .page#status .application-steps li+li{position:relative;min-height:210px;gap:22px;padding:30px;border:1px solid #dce5ea;border-radius:18px;background:#f7f9fa;box-shadow:none}
+main#content .page#status .application-steps li:first-child{border-color:#ead8b6;background:#fbf5e9}
+main#content .page#status .application-step-number{width:44px;height:44px;background:#102b46;color:#e2b86e}
+@media(max-width:800px){main#content .page#status .application-layout{grid-template-columns:1fr}main#content .page#status .application-card,main#content .page#status .application-aside,main#content .page#status .application-steps{grid-column:1;grid-row:auto}main#content .page#status .application-aside{min-height:270px}}
+@media(max-width:680px){main#content .page#status .application-layout{margin-top:28px}main#content .page#status .application-card,main#content .page#status .application-aside{padding:26px}main#content .page#status .application-card>.button{width:100%;margin-right:0}main#content .page#status .application-actions{display:flex;margin-top:12px}main#content .page#status .application-actions>a{width:100%}main#content .page#status .application-steps ol{grid-template-columns:1fr}main#content .page#status .application-steps li,main#content .page#status .application-steps li+li{min-height:0;padding:24px}}
+
+/* Application journey reflects the current demonstration state. */
+main#content .page#status .application-steps ol{position:relative;gap:24px}
+main#content .page#status .application-steps li,main#content .page#status .application-steps li+li{min-height:190px;gap:18px;background:#f7f9fa;border-color:#dce5ea}
+main#content .page#status .application-steps li[data-step-state="current"]{background:#fbf5e9;border-color:#d5ad63}
+main#content .page#status .application-steps li[data-step-state="complete"]{background:#fff;border-color:#dce5ea}
+main#content .page#status .application-steps li[data-step-state="upcoming"] .application-step-number{background:#e5ebef;border-color:#cdd8df;color:#526b80}
+main#content .page#status .application-step-state{display:block;margin:0 0 8px;color:#926728;font:700 .7rem/1.3 Montserrat,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+main#content .page#status li[data-step-state="upcoming"] .application-step-state{color:#667c8e}
+@media(max-width:900px){main#content .page#status .application-steps ol{grid-template-columns:1fr}main#content .page#status .application-steps li,main#content .page#status .application-steps li+li{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:start;min-height:0;padding:24px}}

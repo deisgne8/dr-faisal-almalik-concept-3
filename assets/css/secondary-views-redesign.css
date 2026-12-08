@@ -1,0 +1,137 @@
+/* Secondary views: shared surfaces based on the updated homepage. */
+main#content .page:is(#survey,#admin-pricing,#admin)>p:not(.eyebrow){max-width:850px;color:#40566b;font:400 1.02rem/1.7 Montserrat,system-ui,sans-serif}
+main#content .page:is(#upgrade-payment,#upgrade-confirmation,#cancel-renewal,#nonrenewal-survey,#admin-feedback,#admin-portability)>.wf-card{max-width:none;margin:0;padding:clamp(28px,4vw,52px);border:1px solid #dfe7eb;border-radius:24px;background:#fff;box-shadow:0 18px 50px #102b460e}
+main#content .page:is(#upgrade-payment,#upgrade-confirmation,#cancel-renewal,#nonrenewal-survey,#admin-feedback,#admin-portability)>.wf-card::before{content:'';display:block;width:42px;height:4px;margin:0 0 28px;border-radius:4px;background:#d5ad63}
+main#content .page:is(#upgrade-payment,#upgrade-confirmation,#cancel-renewal,#nonrenewal-survey,#admin-feedback,#admin-portability)>.wf-card>h2{max-width:800px;margin:0 0 16px;color:#102b46;font:700 clamp(1.9rem,3vw,2.8rem)/1.15 Montserrat,system-ui,sans-serif!important;letter-spacing:-.035em}
+main#content .page:is(#upgrade-payment,#upgrade-confirmation,#cancel-renewal,#nonrenewal-survey,#admin-feedback,#admin-portability)>.wf-card>p:not(.wf-note){max-width:800px;margin:0 0 22px;color:#40566b;font:400 .97rem/1.7 Montserrat,system-ui,sans-serif}
+main#content .page:is(#upgrade-payment,#upgrade-confirmation,#cancel-renewal,#nonrenewal-survey,#admin-feedback,#admin-portability) .wf-note{max-width:800px;margin:22px 0;padding:16px 18px;border-inline-start:3px solid #d5ad63;border-radius:0 10px 10px 0;background:#f5ead5;color:#30475c;font:500 .9rem/1.65 Montserrat,system-ui,sans-serif}
+main#content .page:is(#upgrade-payment,#upgrade-confirmation,#cancel-renewal,#nonrenewal-survey,#admin-feedback,#admin-portability) .button-row{display:flex;align-items:center;flex-wrap:wrap;gap:14px 24px;margin:26px 0 0}
+main#content .page:is(#upgrade-payment,#upgrade-confirmation,#cancel-renewal,#nonrenewal-survey,#admin-feedback,#admin-portability) .text-link{min-height:44px;color:#102b46;border-color:#d5ad63;font-weight:700}
+main#content .page:is(#upgrade-payment,#upgrade-confirmation,#cancel-renewal,#nonrenewal-survey,#admin-feedback,#admin-portability) :is(input:not([type=radio]),select,textarea){width:100%;min-width:0;min-height:52px;padding:12px 14px;border:1px solid #bdcbd4;border-radius:10px;background:#fff;color:#102b46;font:400 .95rem Montserrat,system-ui,sans-serif}
+main#content .page:is(#upgrade-payment,#upgrade-confirmation,#cancel-renewal,#nonrenewal-survey,#admin-feedback,#admin-portability) label{color:#102b46;font:700 .86rem/1.45 Montserrat,system-ui,sans-serif}
+main#content .page:is(#upgrade-payment,#upgrade-confirmation,#cancel-renewal,#nonrenewal-survey,#admin-feedback,#admin-portability) [hidden]{display:none!important}
+/* Illustrative channel-addition payment. */
+main#content .page#upgrade-payment .wf-stat{display:flex;justify-content:space-between;gap:16px;max-width:800px;margin:0;padding:18px 20px;border:1px solid #e0e8ec;background:#f8fafb;color:#40566b;line-height:1.5}
+main#content .page#upgrade-payment .wf-stat+ .wf-stat{border-top:0}
+main#content .page#upgrade-payment .wf-stat strong{color:#102b46;text-align:right}
+main#content .page#upgrade-payment .payment-methods{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 0;padding:0;border:0}
+main#content .page#upgrade-payment .payment-methods legend{float:left;width:100%;margin:0 0 14px;color:#102b46;font:700 1.1rem/1.4 Montserrat,system-ui,sans-serif}
+main#content .page#upgrade-payment .payment-methods label{display:flex;align-items:center;gap:9px;min-height:48px;margin:0;padding:12px 15px;border:1px solid #d7e1e6;border-radius:10px;background:#fff}
+main#content .page#upgrade-payment .payment-methods input{accent-color:#102b46}
+main#content .page#upgrade-payment #upgrade-payment-message:empty{display:none}
+main#content .page#upgrade-confirmation>.wf-card{background:radial-gradient(ellipse at 85% 0%,#d5ad6320,transparent 55%),#102b46;border-color:#d5ad634d}
+main#content .page#upgrade-confirmation>.wf-card>h2{color:#fff}
+main#content .page#upgrade-confirmation>.wf-card>p:not(.wf-note),main#content .page#upgrade-confirmation>.wf-card>.text-link{color:#e7eef3}
+main#content .page#upgrade-confirmation>.wf-card>.text-link{display:inline-flex;margin:14px 20px 0 0}
+/* Preference survey and results. */
+main#content .page#survey>#survey-form{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.72fr);gap:0 clamp(30px,4vw,60px);max-width:none;margin:30px 0 0;padding:clamp(28px,4vw,52px);border:1px solid #dfe7eb;border-radius:24px;background:#fff;box-shadow:0 18px 50px #102b460e}
+main#content .page#survey>#survey-form::after{content:'';grid-column:2;grid-row:1 / span 2;align-self:stretch;min-height:400px;border-radius:18px;background:linear-gradient(135deg,rgba(16,43,70,.18),rgba(16,43,70,.58)),url('../next-step-meeting.png') center/cover}
+main#content .page#survey #survey-form>fieldset{grid-column:1;grid-row:1;min-width:0;margin:0;padding:0;border:0}
+main#content .page#survey #survey-form legend{float:left;width:100%;margin:0 0 16px;padding:0;color:#102b46;font:700 clamp(1.8rem,2.8vw,2.5rem)/1.2 Montserrat,system-ui,sans-serif!important;letter-spacing:-.03em}
+main#content .page#survey #survey-form fieldset>p{clear:both;margin:0 0 20px;color:#40566b;font:400 .94rem/1.65 Montserrat,system-ui,sans-serif}
+main#content .page#survey #survey-rank-fields{display:grid;gap:9px}
+main#content .page#survey #survey-rank-fields label{margin:12px 0 0;color:#102b46;font:700 .85rem/1.4 Montserrat,system-ui,sans-serif;text-transform:none;letter-spacing:0}
+main#content .page#survey #survey-rank-fields select{width:100%;min-height:52px;padding:12px 14px;border:1px solid #bdcbd4;border-radius:10px;background:#fff;color:#102b46;font:400 .95rem Montserrat,system-ui,sans-serif}
+main#content .page#survey #survey-form>button{grid-column:1;grid-row:2;justify-self:start;margin:24px 0 0}
+main#content .page#survey #rank-error:not(:empty){padding:14px;border-inline-start:3px solid #b07818;background:#f5ead5;color:#102b46;line-height:1.5}
+main#content .page#survey-confirmation .preference-confirmation{max-width:none;margin:0;padding:clamp(28px,4vw,52px);border:1px solid #d5ad634d;border-radius:24px;background:radial-gradient(ellipse at 85% 0%,#d5ad6328,transparent 55%),#102b46;color:#fff;box-shadow:0 20px 50px #102b461b}
+main#content .page#survey-confirmation .preference-kicker{display:inline-flex;margin:0 0 20px;padding:8px 13px;border-inline-start:3px solid #d5ad63;border-radius:0 6px 6px 0;background:#d5ad631f;color:#f0d39d;font:700 .7rem/1.4 Montserrat,system-ui,sans-serif;letter-spacing:.07em}
+main#content .page#survey-confirmation .preference-confirmation h2{margin:0 0 14px;color:#fff;font:700 clamp(1.9rem,3vw,2.8rem)/1.15 Montserrat,system-ui,sans-serif!important;letter-spacing:-.035em}
+main#content .page#survey-confirmation .preference-confirmation-header>p:not(.preference-kicker){max-width:700px;color:#e7eef3;font:400 .97rem/1.7 Montserrat,system-ui,sans-serif}
+main#content .page#survey-confirmation .preference-summary-list{max-width:760px;border-color:#ffffff30}
+main#content .page#survey-confirmation .preference-summary-list li{border-color:#ffffff30;color:#fff;font:600 .95rem/1.5 Montserrat,system-ui,sans-serif}
+main#content .page#survey-confirmation .preference-summary-list li::before{border-radius:50%;background:#f5ead5;color:#765923}
+main#content .page#survey-confirmation .preference-actions .text-link{color:#fff;border-color:#d5ad63}
+/* Legal placeholders and contact confirmation remain explicitly provisional. */
+main#content .page:is(#terms,#privacy,#risk)>p:not(.eyebrow){max-width:none;margin:0;padding:clamp(28px,4vw,52px);border:1px solid #e6dac6;border-inline-start:4px solid #d5ad63;border-radius:0 20px 20px 0;background:#f8f3ea;color:#30475c;font:400 1rem/1.75 Montserrat,system-ui,sans-serif}
+main#content .page#contact-confirmation>p:not(.eyebrow){max-width:none;margin:0;padding:clamp(30px,4vw,52px) clamp(30px,4vw,52px) 20px;border:1px solid #d5ad634d;border-bottom:0;border-radius:24px 24px 0 0;background:#102b46;color:#fff;font:500 clamp(1.1rem,1.5vw,1.35rem)/1.7 Montserrat,system-ui,sans-serif}
+main#content .page#contact-confirmation>a:not(.button){display:flex;align-items:center;gap:10px;min-height:70px;margin:0;padding:0 clamp(30px,4vw,52px) 26px;border:1px solid #d5ad634d;border-top:0;border-radius:0 0 24px 24px;background:#102b46;color:#f0d39d;font-weight:700;text-decoration:none}
+
+/* Enquiry confirmation: a clear message and a focused next step. */
+main#content .page#contact-confirmation .enquiry-confirmation { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(240px,.65fr); overflow:hidden; border:1px solid #dce5eb; border-radius:24px; background:#fff; box-shadow:0 24px 70px rgba(16,43,70,.09); }
+main#content .page#contact-confirmation .enquiry-confirmation-copy { display:flex; flex-direction:column; align-items:flex-start; justify-content:center; padding:clamp(28px,4vw,64px); }
+main#content .page#contact-confirmation .enquiry-confirmation-label { margin:0 0 22px; padding:8px 14px; border-left:3px solid #d5ad63; border-radius:0 5px 5px 0; background:#f5ead5; color:#765923; font:700 .72rem/1.3 Montserrat,system-ui,sans-serif; letter-spacing:.06em; text-transform:uppercase; }
+main#content .page#contact-confirmation .enquiry-confirmation h2 { max-width:16ch; margin:0 0 18px; color:#102b46; font:700 clamp(1.8rem,3vw,2.6rem)/1.14 Montserrat,system-ui,sans-serif; letter-spacing:-.035em; }
+main#content .page#contact-confirmation .enquiry-confirmation-copy > p:not(.enquiry-confirmation-label) { max-width:48ch; margin:0; color:#40566b; font:400 1rem/1.7 Montserrat,system-ui,sans-serif; }
+main#content .page#contact-confirmation .enquiry-confirmation-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:30px; }
+main#content .page#contact-confirmation .enquiry-confirmation-actions .enquiry-secondary { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:12px 22px; border:1px solid #102b46; border-radius:999px; color:#102b46; font-weight:700; text-decoration:none; transition:background-color .2s,color .2s; }
+main#content .page#contact-confirmation .enquiry-confirmation-actions .enquiry-secondary:hover { background:#102b46; color:#fff; }
+main#content .page#contact-confirmation .enquiry-confirmation-visual { display:grid; place-items:center; min-height:300px; padding:36px; background:radial-gradient(circle at 75% 25%,rgba(213,173,99,.16),transparent 46%),linear-gradient(135deg,#163855,#0b2039); }
+main#content .page#contact-confirmation .enquiry-wave { display:flex; align-items:center; justify-content:center; gap:7px; width:min(100%,280px); height:150px; border-block:1px solid rgba(213,173,99,.2); background:radial-gradient(circle,rgba(255,255,255,.14) 1px,transparent 1.5px) center/18px 18px; }
+main#content .page#contact-confirmation .enquiry-wave i { display:block; width:4px; height:var(--wave-height); border-radius:8px; background:#dfb566; opacity:.9; }
+@media(max-width:700px){main#content .page#contact-confirmation .enquiry-confirmation { grid-template-columns:1fr; } main#content .page#contact-confirmation .enquiry-confirmation-visual { min-height:180px; grid-row:1; } main#content .page#contact-confirmation .enquiry-wave { height:100px; }}
+/* Admin overview, questions and feedback. */
+main#content .page#admin>.wf-lead{max-width:850px;margin:0 0 16px;color:#40566b;font:400 1.02rem/1.7 Montserrat,system-ui,sans-serif}
+main#content .page#admin>.wf-note{max-width:920px;margin:0 0 32px;padding:16px 18px;border-inline-start:3px solid #d5ad63;border-radius:0 10px 10px 0;background:#f5ead5;color:#30475c;line-height:1.65}
+main#content .page#admin>.wf-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0}
+main#content .page#admin>.wf-grid .wf-link-card{display:flex;flex-direction:column;min-width:0;min-height:220px;padding:28px;border:1px solid #dfe7eb;border-radius:20px;background:#fff;box-shadow:0 12px 32px #102b460b;transition:transform .25s,border-color .25s,box-shadow .25s}
+main#content .page#admin>.wf-grid .wf-link-card:nth-child(3n+1){background:#f8f3ea;border-color:#ecdfc9}
+main#content .page#admin>.wf-grid .wf-link-card::before{color:#92713d;font-family:Montserrat,system-ui,sans-serif;font-weight:700}
+main#content .page#admin>.wf-grid .wf-link-card:hover{transform:translateY(-3px);border-color:#d5ad63;box-shadow:0 18px 40px #102b4619}
+main#content .page#admin>.wf-grid .wf-link-card h2{margin:0 0 12px;color:#102b46;font:700 clamp(1.3rem,1.7vw,1.6rem)/1.2 Montserrat,system-ui,sans-serif!important}
+main#content .page#admin>.wf-grid .wf-link-card p{color:#40566b;font:400 .9rem/1.65 Montserrat,system-ui,sans-serif}
+main#content .page#admin>.wf-grid .wf-link-card span{margin-top:auto;color:#102b46;border-color:#d5ad63;font-weight:700}
+main#content .page#admin-questions>.wf-layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,.7fr);gap:clamp(20px,3vw,40px);align-items:start}
+main#content .page#admin-questions .wf-card{min-width:0;padding:clamp(28px,4vw,52px);border:1px solid #dfe7eb;border-radius:24px;background:#fff;box-shadow:0 18px 50px #102b460e}
+main#content .page#admin-questions .wf-card h2,main#content .page#admin-questions .wf-aside h2{margin:0 0 16px;color:#102b46;font:700 clamp(1.8rem,2.8vw,2.5rem)/1.15 Montserrat,system-ui,sans-serif!important;letter-spacing:-.035em}
+main#content .page#admin-questions .wf-card>p{max-width:700px;color:#40566b;font:400 .95rem/1.65 Montserrat,system-ui,sans-serif}
+main#content .page#admin-questions .wf-card>label{display:block;margin:22px 0 9px;color:#102b46;font:700 .85rem/1.4 Montserrat,system-ui,sans-serif}
+main#content .page#admin-questions .wf-card>select,main#content .page#admin-questions .wf-card>input{display:block;width:100%;min-height:52px;padding:12px 14px;border:1px solid #bdcbd4;border-radius:10px;background:#fff;color:#102b46;font:400 .95rem Montserrat,system-ui,sans-serif}
+main#content .page#admin-questions #admin-question-list{margin:18px 0}
+main#content .page#admin-questions #admin-question-list .wf-empty{margin:0;padding:20px;border:1px solid #dfe7eb;border-radius:12px;background:#f8fafb;color:#40566b}
+main#content .page#admin-questions #admin-question-list .wf-row{padding:18px;border:1px solid #dfe7eb;border-radius:12px;background:#f8fafb}
+main#content .page#admin-questions #group-questions{margin:20px 0 0}
+main#content .page#admin-questions .wf-aside{min-width:0;min-height:320px;padding:clamp(28px,3vw,42px);border:1px solid #d5ad634d;border-radius:24px;background:linear-gradient(0deg,rgba(7,25,46,.98),rgba(16,43,70,.8)),url('../index-insights-podcast-hq-faisal.png') center/cover;color:#fff}
+main#content .page#admin-questions .wf-aside h2{color:#fff;font-size:clamp(1.6rem,2.2vw,2.1rem)!important}
+main#content .page#admin-questions .wf-aside p{color:#e7eef3;font:400 .95rem/1.7 Montserrat,system-ui,sans-serif}
+main#content .page#admin-questions .wf-aside a{display:inline-flex;margin-top:20px;color:#fff;border-color:#d5ad63;font-weight:700}
+main#content .page#admin-feedback #feedback-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:1000px;margin:28px 0}
+main#content .page#admin-feedback #feedback-stats>p{grid-column:1/-1;margin:0;padding:16px 18px;border-inline-start:3px solid #d5ad63;background:#f5ead5;color:#30475c}
+main#content .page#admin-feedback #feedback-stats>.wf-stat{display:flex;justify-content:space-between;gap:16px;min-width:0;padding:18px;border:1px solid #dfe7eb;border-radius:12px;background:#f8fafb;color:#40566b}
+main#content .page#admin-feedback #feedback-stats>.wf-stat strong{flex:none;color:#102b46}
+main#content .page#admin-portability .wf-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:1000px;margin:26px 0;padding:0;list-style:none}
+main#content .page#admin-portability .wf-list li{min-width:0;padding:18px 20px;border:1px solid #dfe7eb;border-inline-start:3px solid #d5ad63;border-radius:0 12px 12px 0;background:#f8fafb;color:#30475c;line-height:1.6}
+/* Demo pricing settings. */
+main#content .page#admin-pricing .admin-pricing-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.65fr);gap:clamp(20px,3vw,40px);margin:30px 0 0;padding:0;border:0;background:transparent}
+main#content .page#admin-pricing .admin-pricing-layout form.fields{min-width:0;margin:0;padding:clamp(28px,4vw,52px);border:1px solid #dfe7eb;border-radius:24px;background:#fff;box-shadow:0 18px 50px #102b460e}
+main#content .page#admin-pricing form fieldset{min-width:0;margin:0;padding:0;border:0}
+main#content .page#admin-pricing form fieldset+fieldset{margin-top:28px;padding-top:28px;border-top:1px solid #dfe7eb}
+main#content .page#admin-pricing form legend{float:left;width:100%;margin:0 0 14px;padding:0;color:#102b46;font:700 clamp(1.35rem,2vw,1.8rem)/1.2 Montserrat,system-ui,sans-serif!important;letter-spacing:-.03em}
+main#content .page#admin-pricing form legend+*{clear:both}
+main#content .page#admin-pricing form label{display:block;margin:16px 0 8px;color:#102b46;font:700 .85rem/1.4 Montserrat,system-ui,sans-serif;text-transform:none;letter-spacing:0}
+main#content .page#admin-pricing form input{width:100%;min-height:50px;padding:12px 14px;border:1px solid #bdcbd4;border-radius:10px;background:#fff;color:#102b46;font:400 .95rem Montserrat,system-ui,sans-serif}
+main#content .page#admin-pricing .admin-help{color:#60778a;font:400 .86rem/1.6 Montserrat,system-ui,sans-serif}
+main#content .page#admin-pricing .admin-pricing-aside{min-width:0;padding:clamp(28px,3vw,42px);border:1px solid #d5ad634d;border-radius:24px;background:linear-gradient(0deg,rgba(7,25,46,.98),rgba(16,43,70,.84)),url('../next-step-meeting.png') center/cover;color:#fff}
+main#content .page#admin-pricing .admin-pricing-aside .checkout-label{display:inline-flex;padding:8px 13px;border-inline-start:3px solid #d5ad63;background:#d5ad631f;color:#f0d39d;font-weight:700}
+main#content .page#admin-pricing .admin-pricing-aside h2{margin:0 0 16px;color:#fff;font:700 clamp(1.6rem,2.2vw,2.1rem)/1.2 Montserrat,system-ui,sans-serif!important}
+main#content .page#admin-pricing .admin-pricing-aside>p:not(.checkout-label){color:#e7eef3;font:400 .9rem/1.7 Montserrat,system-ui,sans-serif}
+main#content .page#admin-pricing .admin-pricing-aside a{color:#fff;border-color:#d5ad63;font-weight:700}
+main#content .page:is(#survey,#survey-confirmation,#upgrade-payment,#upgrade-confirmation,#cancel-renewal,#nonrenewal-survey,#admin,#admin-pricing,#admin-questions,#admin-feedback,#admin-portability) :is(a,button,input,select,textarea):focus-visible{outline:3px solid #b07818;outline-offset:3px}
+@media(max-width:900px){main#content .page#survey>#survey-form{grid-template-columns:minmax(0,1fr) minmax(220px,.62fr);gap:0 24px}main#content .page#admin>.wf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}main#content .page#admin-questions>.wf-layout,main#content .page#admin-pricing .admin-pricing-layout{grid-template-columns:minmax(0,1fr) minmax(230px,.65fr);gap:20px}main#content .page#admin-pricing .admin-period-grid{grid-template-columns:1fr}}
+@media(max-width:680px){main#content .page#survey>#survey-form{grid-template-columns:1fr;padding:26px 22px}main#content .page#survey>#survey-form::after{grid-column:1;grid-row:3;min-height:200px;margin-top:26px}main#content .page#survey #survey-form>button{width:100%;justify-self:stretch}main#content .page#admin>.wf-grid,main#content .page#admin-questions>.wf-layout,main#content .page#admin-pricing .admin-pricing-layout,main#content .page#admin-feedback #feedback-stats,main#content .page#admin-portability .wf-list{grid-template-columns:1fr}main#content .page#admin-feedback #feedback-stats>p{grid-column:1}main#content .page#admin-pricing .admin-discount-grid{grid-template-columns:repeat(2,minmax(0,1fr))}main#content .page:is(#upgrade-payment,#upgrade-confirmation,#cancel-renewal,#nonrenewal-survey,#admin-feedback,#admin-portability)>.wf-card,main#content .page#admin-questions .wf-card{padding:26px 22px}main#content .page#admin-questions .wf-aside,main#content .page#admin-pricing .admin-pricing-aside{padding:28px 24px}main#content .page:is(#upgrade-payment,#upgrade-confirmation,#cancel-renewal,#nonrenewal-survey) .button-row{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){main#content .page#admin>.wf-grid .wf-link-card{transition:none}main#content .page#admin>.wf-grid .wf-link-card:hover{transform:none}}
+/* Keep secondary button actions and survey labels consistent with the homepage. */
+main#content .page:is(#upgrade-payment,#upgrade-confirmation,#cancel-renewal,#nonrenewal-survey) button.text-link{display:inline-flex;align-items:center;gap:10px;padding:8px 0;border:0;border-bottom:1px solid #d5ad63;background:transparent;color:#102b46;font:700 .9rem/1.4 Montserrat,system-ui,sans-serif;cursor:pointer}
+main#content .page#survey #survey-rank-fields label{display:block;padding:0;border:0}
+
+/* Primary action in the clarifications panel. */
+main#content .page#admin-questions .wf-aside a.button { color:#102b46; margin-top:24px; }
+main#content .page#admin-questions .wf-aside a.button:hover { color:#102b46; }
+/* Secondary action for the related clarifications step. */
+main#content .page#admin-questions .wf-aside a.button { border-color:#fff; background:transparent; color:#fff; }
+main#content .page#admin-questions .wf-aside a.button:hover { border-color:#fff; background:#fff; color:#102b46; }
+main#content .page#admin-questions .wf-aside a.button:focus-visible { outline-color:#f3d59a; }
+/* Keep the clarifications card content aligned as one balanced group. */
+main#content .page#admin-questions .wf-aside { display:flex; flex-direction:column; justify-content:center; align-items:flex-start; gap:0; }
+main#content .page#admin-questions .wf-aside h2 { max-width:100%; margin:0 0 14px; }
+main#content .page#admin-questions .wf-aside p { max-width:38ch; margin:0; }
+main#content .page#admin-questions .wf-aside a.button { align-self:flex-start; margin:24px 0 0; }
+/* Make the outlined action's hover and keyboard states clear on the dark card. */
+main#content .page#admin-questions .wf-aside a.button { transition:background-color .25s,border-color .25s,color .25s,transform .25s,box-shadow .25s; }
+main#content .page#admin-questions .wf-aside a.button:hover { background:#fff; border-color:#fff; color:#102b46; transform:translateY(-2px); box-shadow:0 6px 18px rgba(0,0,0,.18); }
+main#content .page#admin-questions .wf-aside a.button:focus-visible { outline:3px solid #f3d59a; outline-offset:4px; }
+@media(prefers-reduced-motion:reduce) { main#content .page#admin-questions .wf-aside a.button { transition:none; } main#content .page#admin-questions .wf-aside a.button:hover { transform:none; } }
+
+
+/* Market preferences banner uses the homepage's market analysis image. */
+main#content .page#survey { --banner-photo: url('../market-insights-studio.png'); }

@@ -1,0 +1,16 @@
+/* Floating podcast callout on the homepage dashboard preview. */
+#dashboard .podcast-story-callout{position:absolute;right:0;bottom:-30px;z-index:3;display:flex;align-items:center;gap:12px;min-width:225px;padding:17px 19px;border:1px solid #577086;border-radius:14px;background:#102b46;color:#fff;box-shadow:0 14px 35px rgba(7,25,46,.18);pointer-events:none}
+#dashboard .podcast-story-play{display:grid;place-items:center;flex:none;width:39px;height:39px;border:1px solid #d5ad6370;border-radius:50%;color:#e1c38c}
+#dashboard .podcast-story-play svg{display:block;width:18px;height:18px}
+#dashboard .podcast-story-content{min-width:0}
+#dashboard .podcast-story-label{display:block;margin:0 0 7px;color:#a8b6d4;font:500 8px/1.2 Montserrat,system-ui,sans-serif;letter-spacing:.1em}
+#dashboard .podcast-story-content strong{display:block;color:#fff;font:600 15px/1.25 Montserrat,system-ui,sans-serif;letter-spacing:-.02em;white-space:nowrap}
+#dashboard .podcast-story-bars{display:flex;align-items:center;gap:3px;height:17px;margin-top:9px}
+#dashboard .podcast-story-bars i{display:block;width:3px;height:6px;border-radius:3px;background:#d5ad63;transform-origin:center;animation:home-podcast-beat 1.2s ease-in-out infinite}
+#dashboard .podcast-story-bars i:nth-child(2n){height:11px;animation-delay:-.25s;animation-duration:1s}
+#dashboard .podcast-story-bars i:nth-child(3n){height:17px;animation-delay:-.55s;animation-duration:1.4s}
+#dashboard .podcast-story-bars i:nth-child(4n){animation-delay:-.8s;animation-duration:1.1s}
+@keyframes home-podcast-beat{0%,100%{transform:scaleY(.4)}35%{transform:scaleY(1)}70%{transform:scaleY(.65)}}
+@media(max-width:1100px){#dashboard .podcast-story-callout{right:0;min-width:210px}}
+@media(max-width:600px){#dashboard .podcast-preview-wrap{padding-bottom:40px}#dashboard .podcast-story-callout{right:8px;bottom:8px;min-width:0;padding:12px 14px}#dashboard .podcast-story-play{width:34px;height:34px}#dashboard .podcast-story-content strong{font-size:13px}}
+@media(prefers-reduced-motion:reduce){#dashboard .podcast-story-bars i{animation:none}}

@@ -1,0 +1,31 @@
+/* Homepage CTA treatment, shared by inner-page actions. */
+main#content .page .button:not(.voice-secondary),
+.site-header .button{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:13px 24px;border:1px solid #d5ad63;border-radius:999px;background:#d5ad63;color:#102b46;font:700 .95rem/1.2 Montserrat,system-ui,sans-serif;letter-spacing:-.01em;text-align:center;text-decoration:none;box-shadow:none;transition:transform .3s cubic-bezier(.2,.8,.2,1),background .3s,border-color .3s,color .3s,box-shadow .3s}
+main#content .page .button:not(.voice-secondary):not(:disabled):hover,
+.site-header .button:hover{background:#e5c889;border-color:#e5c889;color:#102b46;transform:translateY(-2px);box-shadow:0 6px 18px #d5ad6333}
+main#content .page .button:not(.voice-secondary):focus-visible,
+.site-header .button:focus-visible{outline:3px solid #b07818;outline-offset:3px}
+main#content .page .button:disabled{opacity:.5;cursor:not-allowed;transform:none}
+main#content .page a.button:not(:has(.direction-arrow))::after,
+main#content .page button.button:not(.voice-secondary):not(:has(.direction-arrow))::after,
+.site-header a.button:not(:has(.direction-arrow))::after{content:'→';display:inline-block;font:700 1.1em/1 Montserrat,system-ui,sans-serif;transition:transform .2s;flex:none}
+main#content .page :is(a,button).button:not(:disabled):hover::after,
+.site-header a.button:hover::after{transform:translateX(3px)}
+@media (max-width:680px){main#content .page form .button{max-width:100%}}
+@media (prefers-reduced-motion:reduce){main#content .page .button,.site-header .button,main#content .page .button::after,.site-header .button::after{transition:none!important}main#content .page .button:hover,.site-header .button:hover{transform:none!important}}
+/* About page's closing CTA follows the homepage's image-led next step. */
+main#content .page#about .about-next{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:36px;min-height:360px;padding:clamp(32px,5vw,64px);border:1px solid #d5ad634d;border-radius:24px;background:linear-gradient(90deg,rgba(16,43,70,.97) 0%,rgba(16,43,70,.88) 55%,rgba(16,43,70,.48) 100%),url('../next-step-meeting.png') center/cover;box-shadow:0 18px 45px #102b461a}
+main#content .page#about .about-next>div{position:relative;max-width:640px}
+main#content .page#about .about-next .eyebrow{padding:9px 16px;border:0;border-inline-start:3px solid #d5ad63;border-radius:0 6px 6px 0;background:#d5ad631f;color:#d5ad63}
+main#content .page#about .about-next h2{color:#fff}
+main#content .page#about .about-next p:not(.eyebrow){color:#e4ebf0}
+main#content .page#about .about-next .button{position:relative;flex:none}
+@media(max-width:680px){main#content .page#about .about-next{display:flex;align-items:flex-start;flex-direction:column;gap:24px;min-height:0;padding:32px 24px;background:linear-gradient(90deg,rgba(16,43,70,.97),rgba(16,43,70,.8)),url('../next-step-meeting.png') center/cover}main#content .page#about .about-next .button{margin:0;max-width:100%}}
+/* About CTA mirrors the full-bleed homepage next-step section. */
+main#content .page#about{padding-bottom:0!important}
+main#content .page#about .about-next{width:100vw;max-width:none;min-height:486px;margin-left:calc(50% - 50vw);padding:36px max(20px,calc((100vw - 1650px)/2));display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:24px;border:0;border-top:1px solid #d5ad63;border-bottom:1px solid #d5ad63;border-radius:0;box-shadow:none;background:linear-gradient(90deg,rgba(16,43,70,.99) 0%,rgba(16,43,70,.94) 30%,rgba(16,43,70,.58) 67%,rgba(16,43,70,.50) 100%),url('../next-step-meeting.png') center/cover}
+main#content .page#about .about-next>div{max-width:610px}
+main#content .page#about .about-next h2{max-width:530px;margin:20px 0 20px;font-size:clamp(2.6rem,4vw,4.5rem);line-height:1.08}
+main#content .page#about .about-next p:not(.eyebrow){margin:0;max-width:600px}
+main#content .page#about .about-next .button{margin:0}
+@media(max-width:680px){main#content .page#about .about-next{width:100vw;min-height:430px;padding:56px 20px;gap:22px;background:linear-gradient(90deg,rgba(16,43,70,.97),rgba(16,43,70,.72)),url('../next-step-meeting.png') center/cover}main#content .page#about .about-next h2{font-size:clamp(2.3rem,9vw,3.2rem)}}
